@@ -1,0 +1,3026 @@
+{
+  "schema": 1,
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+  "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+  "voices": {
+    "zh": "Vivian",
+    "en": "Vivian"
+  },
+  "instructions": {
+    "zh": "用温暖、自然、轻柔的语气讲儿童故事。保持清晰的发音和自然的句间停顿，不要夸张表演，也不要耳语。",
+    "en": "Tell this children's story in a warm, gentle and natural voice. Speak clearly with natural pauses. Avoid exaggerated acting or whispering."
+  },
+  "status": "ready",
+  "entries": {
+    "909ff37b02802f64157b2d8bdd9bd05cbf0efbe0056d19604ce5e42c47fd985a": {
+      "file": "909ff37b02802f64157b2d8bdd9bd05cbf0efbe0056d19604ce5e42c47fd985a.wav",
+      "sha256": "de25735308cb121df291f69742598eaa1e73d0549b1e4a7ec7df7ae00148ad26",
+      "size": 1102124,
+      "sampleRate": 24000,
+      "duration": 22.96,
+      "mobile": {
+        "file": "909ff37b02802f64157b2d8bdd9bd05cbf0efbe0056d19604ce5e42c47fd985a.mp3",
+        "size": 184364,
+        "sha256": "1b1e2690dd77441060609cd0c38e8e1e54b98ed427d6adc85a1b8cafa9a8d31e"
+      }
+    },
+    "9a3ce67374bc41b903bca46782a8d5ecdda6dc12e61c50d4691739684ac98f71": {
+      "file": "9a3ce67374bc41b903bca46782a8d5ecdda6dc12e61c50d4691739684ac98f71.wav",
+      "sha256": "34b053291fc632c6e842eadd1a4f0458f20d2c65c96bbe915ff6ababee194aa7",
+      "size": 829484,
+      "sampleRate": 24000,
+      "duration": 17.28,
+      "mobile": {
+        "file": "9a3ce67374bc41b903bca46782a8d5ecdda6dc12e61c50d4691739684ac98f71.mp3",
+        "size": 138860,
+        "sha256": "e68f9e64322def3ddb024a315533d14eb7b51e8f27e0236f8a414a29c801d69b"
+      }
+    },
+    "3bd1d1a4a5a8b6aed93217fc4d2792ed4f8198c159eb52258e59e2db398ae273": {
+      "file": "3bd1d1a4a5a8b6aed93217fc4d2792ed4f8198c159eb52258e59e2db398ae273.wav",
+      "sha256": "9c916e43620ae002a27052d55020b7be1f7ed0369d1127a45ffef66b8d21be7b",
+      "size": 579884,
+      "sampleRate": 24000,
+      "duration": 12.08,
+      "mobile": {
+        "file": "3bd1d1a4a5a8b6aed93217fc4d2792ed4f8198c159eb52258e59e2db398ae273.mp3",
+        "size": 97388,
+        "sha256": "2769793c38b42e4a579c9781c89fbefb38835399f2d9516f4e97dc271392eacd"
+      }
+    },
+    "fdcfb562e89551a7c3f38f910a13449b7d828f3cd0f9e6d2f185d97c3beba05d": {
+      "file": "fdcfb562e89551a7c3f38f910a13449b7d828f3cd0f9e6d2f185d97c3beba05d.wav",
+      "sha256": "9d18bd7af168aa88b0ef3181145faa9a8a67780679599870eb9f791bdb76f357",
+      "size": 787244,
+      "sampleRate": 24000,
+      "duration": 16.4,
+      "mobile": {
+        "file": "fdcfb562e89551a7c3f38f910a13449b7d828f3cd0f9e6d2f185d97c3beba05d.mp3",
+        "size": 131948,
+        "sha256": "7535ff46b5d5f71f66310145490f3bf98e6dd798600e551e2034bb5ac73358a3"
+      }
+    },
+    "60023d46c82097b932a162a75b130e85372b81d6bc45562cba961f22ffbd2a19": {
+      "file": "60023d46c82097b932a162a75b130e85372b81d6bc45562cba961f22ffbd2a19.wav",
+      "sha256": "74086421afe11375e3d3677478415eda561af034eeb385a41faaeabd82161165",
+      "size": 572204,
+      "sampleRate": 24000,
+      "duration": 11.92,
+      "mobile": {
+        "file": "60023d46c82097b932a162a75b130e85372b81d6bc45562cba961f22ffbd2a19.mp3",
+        "size": 96044,
+        "sha256": "9387c00dd809683d47554b1a010ed0800b8625ca4a03d9dd628878357081ef59"
+      }
+    },
+    "eb5c0c071c0fec01e7eaec6127450c76360d0fdb888feb12cf10004c24b84d8c": {
+      "file": "eb5c0c071c0fec01e7eaec6127450c76360d0fdb888feb12cf10004c24b84d8c.wav",
+      "sha256": "876bfccb86ecd5fb6d4e62b9246bceeef57c0fad4f5be1f9cecb348c59fa1993",
+      "size": 698924,
+      "sampleRate": 24000,
+      "duration": 14.56,
+      "mobile": {
+        "file": "eb5c0c071c0fec01e7eaec6127450c76360d0fdb888feb12cf10004c24b84d8c.mp3",
+        "size": 117164,
+        "sha256": "297ceb2bf1022f87b73d27e3b34736f29511412c39b77e5650d24774e62e5c19"
+      }
+    },
+    "89ad684158f87c6fe0c891585f71cf12449de1dc5af30722262790a50c1e3cc6": {
+      "file": "89ad684158f87c6fe0c891585f71cf12449de1dc5af30722262790a50c1e3cc6.wav",
+      "sha256": "163db39ca9f4e84ae338343d8e0acf70313faed4bc6601ec497e35458d947cbe",
+      "size": 963884,
+      "sampleRate": 24000,
+      "duration": 20.08,
+      "mobile": {
+        "file": "89ad684158f87c6fe0c891585f71cf12449de1dc5af30722262790a50c1e3cc6.mp3",
+        "size": 161324,
+        "sha256": "a97d63f512013f68c2885f3a527dfb5bd99358f3e864ce8f45ab4256b913fef1"
+      }
+    },
+    "22e9741ea4663b971129d5bba976d6eadb7db329b6baf4c66b9707c73138a060": {
+      "file": "22e9741ea4663b971129d5bba976d6eadb7db329b6baf4c66b9707c73138a060.wav",
+      "sha256": "6053ea3b4f24821a9d43d37dcdc4a4edb8fc91294d223bc6d6c958682aa91be1",
+      "size": 645164,
+      "sampleRate": 24000,
+      "duration": 13.44,
+      "mobile": {
+        "file": "22e9741ea4663b971129d5bba976d6eadb7db329b6baf4c66b9707c73138a060.mp3",
+        "size": 108140,
+        "sha256": "1c892e0a8ae88530ab12e506c67bf4a530a35153cd314bc55ed0283fb141ed92"
+      }
+    },
+    "80934da3f493cc28d327c27059d5dd2619b9e138a742f651d447b13529179658": {
+      "file": "80934da3f493cc28d327c27059d5dd2619b9e138a742f651d447b13529179658.wav",
+      "sha256": "4bd4e85bf4b32971001ba827a1fed928c92ea600ae59021d9958010da5883c51",
+      "size": 622124,
+      "sampleRate": 24000,
+      "duration": 12.96,
+      "mobile": {
+        "file": "80934da3f493cc28d327c27059d5dd2619b9e138a742f651d447b13529179658.mp3",
+        "size": 104300,
+        "sha256": "2085026f7a89be048a5f915ddda5f1a0c776526a4f9cf2fc78d9d7e9aef6e661"
+      }
+    },
+    "07440ab08412d3c18d927fabde2b6648f14ea77bcef95da64c8b9c6c6869cbce": {
+      "file": "07440ab08412d3c18d927fabde2b6648f14ea77bcef95da64c8b9c6c6869cbce.wav",
+      "sha256": "7532720b8625abee8cc86438303dd83ba8ebbf2ad7be6970cf1b6f020f434655",
+      "size": 960044,
+      "sampleRate": 24000,
+      "duration": 20.0,
+      "mobile": {
+        "file": "07440ab08412d3c18d927fabde2b6648f14ea77bcef95da64c8b9c6c6869cbce.mp3",
+        "size": 160748,
+        "sha256": "1af4fae10900b9cafbe3d422b1eb8e9c60a36bdab3597bea405e112318a8c789"
+      }
+    },
+    "2fd35055f6f661f7ed571e284ddb4f2e161100959c25839ea96d8394fa4df4d5": {
+      "file": "2fd35055f6f661f7ed571e284ddb4f2e161100959c25839ea96d8394fa4df4d5.wav",
+      "sha256": "1e3e2afa7c2704cd1baf357fbbc9e9a3fe0c25a9a97a5f4174c6da8ece03ffb0",
+      "size": 848684,
+      "sampleRate": 24000,
+      "duration": 17.68,
+      "mobile": {
+        "file": "2fd35055f6f661f7ed571e284ddb4f2e161100959c25839ea96d8394fa4df4d5.mp3",
+        "size": 142124,
+        "sha256": "d8c2a9de486d626e2a2d6a8358173a67d38d14c12a9093be8c8550ed8f27c57f"
+      }
+    },
+    "6459e86f5a6bbc6b1e3051bc75dea2db6a750f44489438cc9fa33fd5c96afc82": {
+      "file": "6459e86f5a6bbc6b1e3051bc75dea2db6a750f44489438cc9fa33fd5c96afc82.wav",
+      "sha256": "6ae63a1f0d012079534f08ef3a6c81f08b90d3f1cb67e18b660198afd2053557",
+      "size": 960044,
+      "sampleRate": 24000,
+      "duration": 20.0,
+      "mobile": {
+        "file": "6459e86f5a6bbc6b1e3051bc75dea2db6a750f44489438cc9fa33fd5c96afc82.mp3",
+        "size": 160748,
+        "sha256": "0a52ba23c54c5f27e102a0dc443b1b8f6e1af8aa6350f8291d8380f957f7ae11"
+      }
+    },
+    "f4ab43eb15d692ae2fc30a75fad8b5706ef8f4f7eb18e20a3e31b482b49a8669": {
+      "file": "f4ab43eb15d692ae2fc30a75fad8b5706ef8f4f7eb18e20a3e31b482b49a8669.wav",
+      "sha256": "7a4180ceba71989d548d30f7d9ab89a2c7d563d3d98abe35eaf7b53f84009fa6",
+      "size": 752684,
+      "sampleRate": 24000,
+      "duration": 15.68,
+      "mobile": {
+        "file": "f4ab43eb15d692ae2fc30a75fad8b5706ef8f4f7eb18e20a3e31b482b49a8669.mp3",
+        "size": 126188,
+        "sha256": "8c66a2c406fd5912a5574a89bc45210c042da01f1642c5af02e7bfb7dca0a1f7"
+      }
+    },
+    "518250fa955d732bbb448606b4c9803d26368e9dd65a54c4de4da472bba66ed0": {
+      "file": "518250fa955d732bbb448606b4c9803d26368e9dd65a54c4de4da472bba66ed0.wav",
+      "sha256": "cdac695a32cb8659a0ee61aa0bdc80c25fbbc9547c1db47c2fa8b9acd6052381",
+      "size": 764204,
+      "sampleRate": 24000,
+      "duration": 15.92,
+      "mobile": {
+        "file": "518250fa955d732bbb448606b4c9803d26368e9dd65a54c4de4da472bba66ed0.mp3",
+        "size": 128108,
+        "sha256": "b4c2876d16c58b1303aac6eec8bea10dd731c9553d976cdd85321a8cefc5f82f"
+      }
+    },
+    "08fcd21b5180ae0ea9140148c3962ce017019a544e92c2f2a3c6f51709b89e34": {
+      "file": "08fcd21b5180ae0ea9140148c3962ce017019a544e92c2f2a3c6f51709b89e34.wav",
+      "sha256": "ed055d0040a0c3d1904ba42ea7f28840252193f64acfd2f9909e01b88db18f6c",
+      "size": 1178924,
+      "sampleRate": 24000,
+      "duration": 24.56,
+      "mobile": {
+        "file": "08fcd21b5180ae0ea9140148c3962ce017019a544e92c2f2a3c6f51709b89e34.mp3",
+        "size": 197228,
+        "sha256": "6ff707f42c362d9488fa3ec526ae30d8ddfbefd39fad138a25a1ea438f4c5022"
+      }
+    },
+    "854f2bd0a0244ae4206e248aba0677ead87d07168ac864d4083ae3233f649e58": {
+      "file": "854f2bd0a0244ae4206e248aba0677ead87d07168ac864d4083ae3233f649e58.wav",
+      "sha256": "9c3b713661507c28148017d5222743909900021e374faed86283d2d03f871950",
+      "size": 745004,
+      "sampleRate": 24000,
+      "duration": 15.52,
+      "mobile": {
+        "file": "854f2bd0a0244ae4206e248aba0677ead87d07168ac864d4083ae3233f649e58.mp3",
+        "size": 124844,
+        "sha256": "e4909982e3c25161a3bbaa1aa641929f9dacbfa821418a40acf31ab75edb44c4"
+      }
+    },
+    "ff725a286d22f612920ca701b9248db588e71a26bb126c775d961f3e8e8628ff": {
+      "file": "ff725a286d22f612920ca701b9248db588e71a26bb126c775d961f3e8e8628ff.wav",
+      "sha256": "b97c7cace090b8356a11bf328a1802ca17932565501c98484fb3c6320682127e",
+      "size": 867884,
+      "sampleRate": 24000,
+      "duration": 18.08,
+      "mobile": {
+        "file": "ff725a286d22f612920ca701b9248db588e71a26bb126c775d961f3e8e8628ff.mp3",
+        "size": 145388,
+        "sha256": "477bc1153613770e82dfc8f95e10ffd838b7c947e58ff102f731d963428854bc"
+      }
+    },
+    "671c7467c0ff58025707e1e46da93ea3a94bf30b4e6709af375f6fff235ffe9e": {
+      "file": "671c7467c0ff58025707e1e46da93ea3a94bf30b4e6709af375f6fff235ffe9e.wav",
+      "sha256": "e23343e4ad5812ad622f52e23ed85732cba4743de4ca0671a3a3519249275a6e",
+      "size": 902444,
+      "sampleRate": 24000,
+      "duration": 18.8,
+      "mobile": {
+        "file": "671c7467c0ff58025707e1e46da93ea3a94bf30b4e6709af375f6fff235ffe9e.mp3",
+        "size": 151148,
+        "sha256": "bcb968e4b096f84572974a6204453d575ac7dcffada81173a06b3173c91ce9ed"
+      }
+    },
+    "61f6baef5f4d68c4646c7fe61b20ef48be606f305c3c3719d415b7c8632c2970": {
+      "file": "61f6baef5f4d68c4646c7fe61b20ef48be606f305c3c3719d415b7c8632c2970.wav",
+      "sha256": "a25e4fdca04d2fb7f67c7af00369a2e4ca68263d5d6f538580330549873a735e",
+      "size": 576044,
+      "sampleRate": 24000,
+      "duration": 12.0,
+      "mobile": {
+        "file": "61f6baef5f4d68c4646c7fe61b20ef48be606f305c3c3719d415b7c8632c2970.mp3",
+        "size": 96620,
+        "sha256": "1189d6f9f2b4afd69b3e4a805b518e73273bf4eb2bcc7270ccc9d8b75193cfa3"
+      }
+    },
+    "51e4375459f501f124961b42745d4a0f9fbec5ff371380cdabd116179f4a5dbf": {
+      "file": "51e4375459f501f124961b42745d4a0f9fbec5ff371380cdabd116179f4a5dbf.wav",
+      "sha256": "f2b52320d518a33cf6a81a2c7c9b2233626eee61813b40e3eea2647521e6834d",
+      "size": 1171244,
+      "sampleRate": 24000,
+      "duration": 24.4,
+      "mobile": {
+        "file": "51e4375459f501f124961b42745d4a0f9fbec5ff371380cdabd116179f4a5dbf.mp3",
+        "size": 195884,
+        "sha256": "0c9c5979c9dbd75970ea6c5b5d70959979a15f83d6b62a3856d2568f8241584a"
+      }
+    },
+    "0f6e496dcd8a526b8b36f651c234a202ba7847f6aa22ee475bc4c5a50075a650": {
+      "file": "0f6e496dcd8a526b8b36f651c234a202ba7847f6aa22ee475bc4c5a50075a650.wav",
+      "sha256": "ba827e7a7938c8552c81ee38727689726a8dd8e52fb88d0d82efb581bcbb1a89",
+      "size": 848684,
+      "sampleRate": 24000,
+      "duration": 17.68,
+      "mobile": {
+        "file": "0f6e496dcd8a526b8b36f651c234a202ba7847f6aa22ee475bc4c5a50075a650.mp3",
+        "size": 142124,
+        "sha256": "fcb29915aa0224bf82d99360affce7c04976fcaa03a5c57db82c5054ff889bb9"
+      }
+    },
+    "0225285c1974a1b0dae0984f127a17b2ce026a120b2d72d3b64d82a6d505d39c": {
+      "file": "0225285c1974a1b0dae0984f127a17b2ce026a120b2d72d3b64d82a6d505d39c.wav",
+      "sha256": "6814a02c08ea90f564b3b31189fe8b033ba9240199c808357966f74f96c44ddf",
+      "size": 710444,
+      "sampleRate": 24000,
+      "duration": 14.8,
+      "mobile": {
+        "file": "0225285c1974a1b0dae0984f127a17b2ce026a120b2d72d3b64d82a6d505d39c.mp3",
+        "size": 119084,
+        "sha256": "f7669367518e136ffa0c3c90742662a7cb4f6958cf88285871975008f908ed36"
+      }
+    },
+    "382308329aa7360c9f788dbcf96fbfc5a5d15aabad298105700c65f581aad353": {
+      "file": "382308329aa7360c9f788dbcf96fbfc5a5d15aabad298105700c65f581aad353.wav",
+      "sha256": "635148e7224cc102d495b2e7ef7199fa9ad5b6a88f285d72a61dcefcff69bf8a",
+      "size": 1205804,
+      "sampleRate": 24000,
+      "duration": 25.12,
+      "mobile": {
+        "file": "382308329aa7360c9f788dbcf96fbfc5a5d15aabad298105700c65f581aad353.mp3",
+        "size": 201644,
+        "sha256": "33f09ff4741a869a2627bb72ca9e28859a58e6471afa3db44aebc20ca7088963"
+      }
+    },
+    "43cacaa59154b2196b7476ec23e848b1749b5274a4c4a94f5bdf160dafa3fb6e": {
+      "file": "43cacaa59154b2196b7476ec23e848b1749b5274a4c4a94f5bdf160dafa3fb6e.wav",
+      "sha256": "449aa453a0aec8baa905ad4de58378b2cf16e081bb1a436737cafec4cb3ea8e6",
+      "size": 710444,
+      "sampleRate": 24000,
+      "duration": 14.8,
+      "mobile": {
+        "file": "43cacaa59154b2196b7476ec23e848b1749b5274a4c4a94f5bdf160dafa3fb6e.mp3",
+        "size": 119084,
+        "sha256": "c9845da68c797cc113c79e1edcfcc0ec61a0db10342c10c7d48983da7205c517"
+      }
+    },
+    "c3a184b19c19fde3a09a16df18e15fb9fcfd0c9d67b45f033e414572b1aaafca": {
+      "file": "c3a184b19c19fde3a09a16df18e15fb9fcfd0c9d67b45f033e414572b1aaafca.wav",
+      "sha256": "f1b9fba8b873d9a0996b51eec48132fea21223475e38150bfbf0b432774b629d",
+      "size": 952364,
+      "sampleRate": 24000,
+      "duration": 19.84,
+      "mobile": {
+        "file": "c3a184b19c19fde3a09a16df18e15fb9fcfd0c9d67b45f033e414572b1aaafca.mp3",
+        "size": 159404,
+        "sha256": "424b4a482e540716c0f06dab769914e5ec4070b634c318edf7a0dbaa81a49be8"
+      }
+    },
+    "ec91a17aa9911bd2d5d78035bf47bac1f5cf33823182c06d0a62cad050d1c8b1": {
+      "file": "ec91a17aa9911bd2d5d78035bf47bac1f5cf33823182c06d0a62cad050d1c8b1.wav",
+      "sha256": "21775c9dfa03f54fa391db9a0ad8b518702eb015170b6f8769b72bc1c5c5f9a8",
+      "size": 768044,
+      "sampleRate": 24000,
+      "duration": 16.0,
+      "mobile": {
+        "file": "ec91a17aa9911bd2d5d78035bf47bac1f5cf33823182c06d0a62cad050d1c8b1.mp3",
+        "size": 128684,
+        "sha256": "ef72b5bf0d0b5ad4bffeeda668c1fc367ad7ad00a06beff3b0ef958603d3a8a5"
+      }
+    },
+    "fe169231b4b3998e7cdb42e85f618a0086608c4fc2199e02c254be1c539c29c2": {
+      "file": "fe169231b4b3998e7cdb42e85f618a0086608c4fc2199e02c254be1c539c29c2.wav",
+      "sha256": "4864abec5340bd059d3c142b7339373033f49a6dce1d195517db077bd6ad5933",
+      "size": 710444,
+      "sampleRate": 24000,
+      "duration": 14.8,
+      "mobile": {
+        "file": "fe169231b4b3998e7cdb42e85f618a0086608c4fc2199e02c254be1c539c29c2.mp3",
+        "size": 119084,
+        "sha256": "b908e232213604d62f3011d7faecda9bc1650ff62ebbd364948285449f197215"
+      }
+    },
+    "a8b93746ef9dd94eb6aad9fbdfb2bc5649416be1b7118881af6a726a9c080649": {
+      "file": "a8b93746ef9dd94eb6aad9fbdfb2bc5649416be1b7118881af6a726a9c080649.wav",
+      "sha256": "9ce95130dbb94acfc84ac8e694a1be745aad6f51967c6fb2913d97b140e40412",
+      "size": 691244,
+      "sampleRate": 24000,
+      "duration": 14.4,
+      "mobile": {
+        "file": "a8b93746ef9dd94eb6aad9fbdfb2bc5649416be1b7118881af6a726a9c080649.mp3",
+        "size": 115820,
+        "sha256": "dd1c77e525c8076b1de4e5c2f5b57bb95198e60c053b9ef2292373c80f39e58f"
+      }
+    },
+    "924e3a96e956c6f1c50e106252936fb4e7a521de8a9877a8f1b4144ff34b6c55": {
+      "file": "924e3a96e956c6f1c50e106252936fb4e7a521de8a9877a8f1b4144ff34b6c55.wav",
+      "sha256": "7f332eecc2b6e612d8e3546290ce26f2056c478be0e4e737125a9e1cfdd3eea9",
+      "size": 745004,
+      "sampleRate": 24000,
+      "duration": 15.52,
+      "mobile": {
+        "file": "924e3a96e956c6f1c50e106252936fb4e7a521de8a9877a8f1b4144ff34b6c55.mp3",
+        "size": 124844,
+        "sha256": "248ed5d39aeba8f20b13397c32f1442496c28006105c032ccaec813ffed40e93"
+      }
+    },
+    "08a93cc5e51a4383d8384c6a5c85b899299c4d9821da8787739b0876446a6e69": {
+      "file": "08a93cc5e51a4383d8384c6a5c85b899299c4d9821da8787739b0876446a6e69.wav",
+      "sha256": "9e8897d1fd54223d200e71f615bd96cf109132666cb3f9547c1a1b219f2f9ac9",
+      "size": 998444,
+      "sampleRate": 24000,
+      "duration": 20.8,
+      "mobile": {
+        "file": "08a93cc5e51a4383d8384c6a5c85b899299c4d9821da8787739b0876446a6e69.mp3",
+        "size": 167084,
+        "sha256": "88a16f63bc7f1368a4231e4781f0427f0bc8989c582fa525a1f3ba8fb1599186"
+      }
+    },
+    "9d3681dbbacb6d1bde5d16155889a6ed6dbee6ab43957fa7d8ac9cc30174f8af": {
+      "file": "9d3681dbbacb6d1bde5d16155889a6ed6dbee6ab43957fa7d8ac9cc30174f8af.wav",
+      "sha256": "4da510682a24c7e2ec03da310a03497ead9f074c3ad094293510736faad86035",
+      "size": 867884,
+      "sampleRate": 24000,
+      "duration": 18.08,
+      "mobile": {
+        "file": "9d3681dbbacb6d1bde5d16155889a6ed6dbee6ab43957fa7d8ac9cc30174f8af.mp3",
+        "size": 145388,
+        "sha256": "0f3fb80ebbd5be6102b5ad231b53c7f9107dd6e786de180d5aca72bf4de72a9c"
+      }
+    },
+    "9a53a2a11e1e2c05ec3ab2df52573dc9d6b2b30d5b4f188464aa2c33b25649af": {
+      "file": "9a53a2a11e1e2c05ec3ab2df52573dc9d6b2b30d5b4f188464aa2c33b25649af.wav",
+      "sha256": "944b9faf010b571368284c0fcf6d496b3df1aced8ab07342d4c703182927abf9",
+      "size": 864044,
+      "sampleRate": 24000,
+      "duration": 18.0,
+      "mobile": {
+        "file": "9a53a2a11e1e2c05ec3ab2df52573dc9d6b2b30d5b4f188464aa2c33b25649af.mp3",
+        "size": 144620,
+        "sha256": "d6f30bde9d053dd9666f3eeeaff69c6feaa112ac067032ab6c1bf531b036364f"
+      }
+    },
+    "9a3d523f8c367724e51cbedd3825a14e9eb8d6d236a70a5c7add29542ff6c1c6": {
+      "file": "9a3d523f8c367724e51cbedd3825a14e9eb8d6d236a70a5c7add29542ff6c1c6.wav",
+      "sha256": "6d4503cdb8a0a94f09f433f5eb4209651211eba85f8e3e5b5c9105ff3198a341",
+      "size": 641324,
+      "sampleRate": 24000,
+      "duration": 13.36,
+      "mobile": {
+        "file": "9a3d523f8c367724e51cbedd3825a14e9eb8d6d236a70a5c7add29542ff6c1c6.mp3",
+        "size": 107564,
+        "sha256": "9c0405d037d728e39ca5159fd55e6485487fe4e51a0b5cccf5dc9c6f2b4d1e55"
+      }
+    },
+    "ca07f4282a82cd5e9f83be9cae3e4f0e027021c8c676e457ea22b68dcb667ae5": {
+      "file": "ca07f4282a82cd5e9f83be9cae3e4f0e027021c8c676e457ea22b68dcb667ae5.wav",
+      "sha256": "e726bb1dd3f8cfc21334501b860b7965d50c6bc53513ae9cae1f5cbb5801a24c",
+      "size": 798764,
+      "sampleRate": 24000,
+      "duration": 16.64,
+      "mobile": {
+        "file": "ca07f4282a82cd5e9f83be9cae3e4f0e027021c8c676e457ea22b68dcb667ae5.mp3",
+        "size": 133868,
+        "sha256": "f1b17d2b84857e3759df0bb9df05c1d9dfd919e49188ba453b0d0d790703264a"
+      }
+    },
+    "f1ddc7832094f00d17269e54b5af1a4235b8ade2e840960dbc7a872636f450dd": {
+      "file": "f1ddc7832094f00d17269e54b5af1a4235b8ade2e840960dbc7a872636f450dd.wav",
+      "sha256": "d817cc497f45477686b347a6c57293f3c13125380bedca45095a5d50024ed6f3",
+      "size": 990764,
+      "sampleRate": 24000,
+      "duration": 20.64,
+      "mobile": {
+        "file": "f1ddc7832094f00d17269e54b5af1a4235b8ade2e840960dbc7a872636f450dd.mp3",
+        "size": 165740,
+        "sha256": "f1b57fdaabf8b31d6a063feee98b0c4c5d64b4190b39e054ae65db5daecff613"
+      }
+    },
+    "ed0094b8353856c7c2a33a139cada0acf7de4ebf290453537461e58664faa886": {
+      "file": "ed0094b8353856c7c2a33a139cada0acf7de4ebf290453537461e58664faa886.wav",
+      "sha256": "05d1867f7fb36374fc3a33a93fdbdba80a65c7614d81c28fa17230fc4635e7dd",
+      "size": 779564,
+      "sampleRate": 24000,
+      "duration": 16.24,
+      "mobile": {
+        "file": "ed0094b8353856c7c2a33a139cada0acf7de4ebf290453537461e58664faa886.mp3",
+        "size": 130604,
+        "sha256": "f7bdd8a1d8546d72c080cbb9bb3e2027d8fc3726d5222697a44345f3e83b4b46"
+      }
+    },
+    "6ae1a57dda89ace993fed2a0656a6ae31dae037cb4d392a12f5d1de9094d2ac5": {
+      "file": "6ae1a57dda89ace993fed2a0656a6ae31dae037cb4d392a12f5d1de9094d2ac5.wav",
+      "sha256": "8e95e2851482961736d1ef9d1e935bce198a6d42ae0a28bb9697d85324c2d42c",
+      "size": 614444,
+      "sampleRate": 24000,
+      "duration": 12.8,
+      "mobile": {
+        "file": "6ae1a57dda89ace993fed2a0656a6ae31dae037cb4d392a12f5d1de9094d2ac5.mp3",
+        "size": 103148,
+        "sha256": "b68123f1d6b529d4a888619013dad99c126e9fe39f853030cde4b198fffd8655"
+      }
+    },
+    "4738a613163c273a279b779a67db1482492de8856dee8d22e8ea0ba6f77791e3": {
+      "file": "4738a613163c273a279b779a67db1482492de8856dee8d22e8ea0ba6f77791e3.wav",
+      "sha256": "16816053f6d83c840a58ffdabfe60f1314694d4a9264b00b45892b2f0bcbae5d",
+      "size": 1962284,
+      "sampleRate": 24000,
+      "duration": 40.88,
+      "mobile": {
+        "file": "4738a613163c273a279b779a67db1482492de8856dee8d22e8ea0ba6f77791e3.mp3",
+        "size": 327788,
+        "sha256": "93a598dbb507fc5f20c2cd0f38596b0d9ee3f03fa48dc2256b1383c0d723273e"
+      }
+    },
+    "e71f810af275f44d7f5f6ba7d051d675d18fef43ccd8616958fe958c3c461073": {
+      "file": "e71f810af275f44d7f5f6ba7d051d675d18fef43ccd8616958fe958c3c461073.wav",
+      "sha256": "b58875f44d4904d30e38ed68391f7fbd02824834c7605eae0e10751e66cbf636",
+      "size": 752684,
+      "sampleRate": 24000,
+      "duration": 15.68,
+      "mobile": {
+        "file": "e71f810af275f44d7f5f6ba7d051d675d18fef43ccd8616958fe958c3c461073.mp3",
+        "size": 126188,
+        "sha256": "ee1eb401033b55c3c7bb8c2629c6d9a3de97b99479bb24d7a7b8eb23ffb4e3d5"
+      }
+    },
+    "477defc9084ebeb6d6e2ebc8bb8b6ee01e891be0e3a5454c8a7bfb50343ea001": {
+      "file": "477defc9084ebeb6d6e2ebc8bb8b6ee01e891be0e3a5454c8a7bfb50343ea001.wav",
+      "sha256": "dd8327f6255cec704ba53524f405a6ccaaf63d30702d0dab08e75a1f09840bf8",
+      "size": 656684,
+      "sampleRate": 24000,
+      "duration": 13.68,
+      "mobile": {
+        "file": "477defc9084ebeb6d6e2ebc8bb8b6ee01e891be0e3a5454c8a7bfb50343ea001.mp3",
+        "size": 110060,
+        "sha256": "d45b843bc6ceabfa0ba6461122ce5ddeaf007cda93209ce1176646b40f511968"
+      }
+    },
+    "922f5a395dd545e2692900ca2ccb8bf0487d4bd3df682542541abf60a2cc958f": {
+      "file": "922f5a395dd545e2692900ca2ccb8bf0487d4bd3df682542541abf60a2cc958f.wav",
+      "sha256": "58a626cb19419040a18bbd45f4c6bc785dc9e27d10692265c6bd9d08f77425ef",
+      "size": 910124,
+      "sampleRate": 24000,
+      "duration": 18.96,
+      "mobile": {
+        "file": "922f5a395dd545e2692900ca2ccb8bf0487d4bd3df682542541abf60a2cc958f.mp3",
+        "size": 152300,
+        "sha256": "4707a5f6c9d139a874208f94d6ba3e946cebfd1fd309d9abaebca437fe5eec8e"
+      }
+    },
+    "cac06ba8a1b8a305fa6fd5cf3fa61bb608fb6972811698ea7db735db8150c517": {
+      "file": "cac06ba8a1b8a305fa6fd5cf3fa61bb608fb6972811698ea7db735db8150c517.wav",
+      "sha256": "90abccef44ffc5a342deeab5c4509d7bdab8d9ec1e18380c53855bca64be8120",
+      "size": 983084,
+      "sampleRate": 24000,
+      "duration": 20.48,
+      "mobile": {
+        "file": "cac06ba8a1b8a305fa6fd5cf3fa61bb608fb6972811698ea7db735db8150c517.mp3",
+        "size": 164588,
+        "sha256": "7efec3d5302771955c54f8905726ff65ab12d1ade3db80547f3ad1625ca7bd7b"
+      }
+    },
+    "8cd649d0613cb48fb99382ddb23be20c8ab4612e0cf8be4bfd9835da19f486d3": {
+      "file": "8cd649d0613cb48fb99382ddb23be20c8ab4612e0cf8be4bfd9835da19f486d3.wav",
+      "sha256": "350c2666fb8b2a8325ad3b8d399cd998a8132279b54ac00803806015b5a76fd5",
+      "size": 1094444,
+      "sampleRate": 24000,
+      "duration": 22.8,
+      "mobile": {
+        "file": "8cd649d0613cb48fb99382ddb23be20c8ab4612e0cf8be4bfd9835da19f486d3.mp3",
+        "size": 183020,
+        "sha256": "644ba1d02678289e991bef79e4e516167e4b7e5248b41163c83383e3baf6b7a1"
+      }
+    },
+    "9df896a0d8331a5e304ad1962eac8f6e3ee4266dd2cb00fb6f9c4f9507aaea7b": {
+      "file": "9df896a0d8331a5e304ad1962eac8f6e3ee4266dd2cb00fb6f9c4f9507aaea7b.wav",
+      "sha256": "35b3235e37d1d413a3c3dfeb9cf7712489b107f82e7977106752afc65002541d",
+      "size": 986924,
+      "sampleRate": 24000,
+      "duration": 20.56,
+      "mobile": {
+        "file": "9df896a0d8331a5e304ad1962eac8f6e3ee4266dd2cb00fb6f9c4f9507aaea7b.mp3",
+        "size": 165164,
+        "sha256": "111f910b8a6ec197f382b65271cbe82c37b0ecd8314becc6c913adf8c5e5cb00"
+      }
+    },
+    "22580b88988a52b6fda6d8f6fccca1f76540b33a1d610b535d4a8393ed121c51": {
+      "file": "22580b88988a52b6fda6d8f6fccca1f76540b33a1d610b535d4a8393ed121c51.wav",
+      "sha256": "a5ad724f57fba7f10cd1051be6f499bfeddfc2bf9b042a0c49cb4fc5eda13881",
+      "size": 1056044,
+      "sampleRate": 24000,
+      "duration": 22.0,
+      "mobile": {
+        "file": "22580b88988a52b6fda6d8f6fccca1f76540b33a1d610b535d4a8393ed121c51.mp3",
+        "size": 176684,
+        "sha256": "9491e8614b95353db2cbb9814956f6f2a5d9b07208773c11b30807aaabbd0bf1"
+      }
+    },
+    "44d0a48ed75b6c3f4f4d06f3cdf2ee9cd3f2dd41461f264c0beea91fa7a6446c": {
+      "file": "44d0a48ed75b6c3f4f4d06f3cdf2ee9cd3f2dd41461f264c0beea91fa7a6446c.wav",
+      "sha256": "9d9e1eda7c7b4f4d4cb770edac8340060bc078bb84ab1b465521fb62ee1f96b2",
+      "size": 983084,
+      "sampleRate": 24000,
+      "duration": 20.48,
+      "mobile": {
+        "file": "44d0a48ed75b6c3f4f4d06f3cdf2ee9cd3f2dd41461f264c0beea91fa7a6446c.mp3",
+        "size": 164588,
+        "sha256": "766d8f7e3d35ce7c79b37521991576d384d04335ec71f469c5e4b59df211f008"
+      }
+    },
+    "973bef40f03f0d0351f750733f3d7414281101099212edc74e3faf9e3a25628f": {
+      "file": "973bef40f03f0d0351f750733f3d7414281101099212edc74e3faf9e3a25628f.wav",
+      "sha256": "c5988d46bee4df6bb4351be6617ded68e30223be688819915a20f7950a076536",
+      "size": 1574444,
+      "sampleRate": 24000,
+      "duration": 32.8,
+      "mobile": {
+        "file": "973bef40f03f0d0351f750733f3d7414281101099212edc74e3faf9e3a25628f.mp3",
+        "size": 263084,
+        "sha256": "d379549c83613cb8d2a93175e725ad75efcca39054abbbf57b68b5c988dbadb2"
+      }
+    },
+    "9226d3e7a7b940a812a44bb2cae8345a338cc2db12f12bf7e184cc2c17aeda17": {
+      "file": "9226d3e7a7b940a812a44bb2cae8345a338cc2db12f12bf7e184cc2c17aeda17.wav",
+      "sha256": "48e2320dd5e1209f3ef8678af002be00ac8618cbbc2b91f7f9b5b737985b9d13",
+      "size": 994604,
+      "sampleRate": 24000,
+      "duration": 20.72,
+      "mobile": {
+        "file": "9226d3e7a7b940a812a44bb2cae8345a338cc2db12f12bf7e184cc2c17aeda17.mp3",
+        "size": 166508,
+        "sha256": "8f2c082d1244f2e1b959760d7dbe8ad82a5ad95f9c9c210d669dfb0a333c75d5"
+      }
+    },
+    "acb31ab0e307f693d6fe7264708867b52f70fcac43ca46c26e5d6cac7a9cdc2f": {
+      "file": "acb31ab0e307f693d6fe7264708867b52f70fcac43ca46c26e5d6cac7a9cdc2f.wav",
+      "sha256": "3eaf0e3bc87500182ec6b63bf1eff7da6c69859c5413a6339b1706084f37cf59",
+      "size": 940844,
+      "sampleRate": 24000,
+      "duration": 19.6,
+      "mobile": {
+        "file": "acb31ab0e307f693d6fe7264708867b52f70fcac43ca46c26e5d6cac7a9cdc2f.mp3",
+        "size": 157484,
+        "sha256": "fd522848f41633f450a468264823cbdec1584374fd2b424b233cb0a652ca3db3"
+      }
+    },
+    "abc106b6f4739fc2449e63701f868cbf0c02651ae6039c3adc4accad569c84a4": {
+      "file": "abc106b6f4739fc2449e63701f868cbf0c02651ae6039c3adc4accad569c84a4.wav",
+      "sha256": "c1b39aeaa3aa4191363d89683781979a6e3b989c27623a7ff6d86ee8a8580b5e",
+      "size": 1159724,
+      "sampleRate": 24000,
+      "duration": 24.16,
+      "mobile": {
+        "file": "abc106b6f4739fc2449e63701f868cbf0c02651ae6039c3adc4accad569c84a4.mp3",
+        "size": 193964,
+        "sha256": "54cad99080dc382f39ebe937f76f606477b5e0dd2db313a74a8289e652265897"
+      }
+    },
+    "cdea5bc0d7b2085eb27994e6e86237ef937c23ced4a899824cd96f4f39878dcd": {
+      "file": "cdea5bc0d7b2085eb27994e6e86237ef937c23ced4a899824cd96f4f39878dcd.wav",
+      "sha256": "10518a675b3df9d9f08a173c1bdf0e50048e0cd9d7e09f2af917aa755bb0e4c7",
+      "size": 672044,
+      "sampleRate": 24000,
+      "duration": 14.0,
+      "mobile": {
+        "file": "cdea5bc0d7b2085eb27994e6e86237ef937c23ced4a899824cd96f4f39878dcd.mp3",
+        "size": 112748,
+        "sha256": "ad298b96b574c04a99124fcdb91c2c44edfed91d87092d4236e3353462c6f013"
+      }
+    },
+    "f8ab127934f460e566aa04e3e22bc61286d614dc57fb59f5cb0050b725343e06": {
+      "file": "f8ab127934f460e566aa04e3e22bc61286d614dc57fb59f5cb0050b725343e06.wav",
+      "sha256": "2df81c7a483e06918c49ba3815652b931cd78c95955f55796dce42b0723d8e33",
+      "size": 794924,
+      "sampleRate": 24000,
+      "duration": 16.56,
+      "mobile": {
+        "file": "f8ab127934f460e566aa04e3e22bc61286d614dc57fb59f5cb0050b725343e06.mp3",
+        "size": 133100,
+        "sha256": "30d2ad88dbeaf9c3d7098f3689c4e6cc712bc1a15deae0e34361e9bb30299cd6"
+      }
+    },
+    "b502eb9a584c80523709be2c467708fc462c93962e29676b2842e00603ae2324": {
+      "file": "b502eb9a584c80523709be2c467708fc462c93962e29676b2842e00603ae2324.wav",
+      "sha256": "713aeb6f3fd1b82136fcad8db7a02aab480513769a4a60180fbbec7510876e8a",
+      "size": 971564,
+      "sampleRate": 24000,
+      "duration": 20.24,
+      "mobile": {
+        "file": "b502eb9a584c80523709be2c467708fc462c93962e29676b2842e00603ae2324.mp3",
+        "size": 162668,
+        "sha256": "f7a092687a3c4e1f0b926da1e4ef889b2518eaca5a0ed4fb5cd5036bee03b7c9"
+      }
+    },
+    "690f88cd2cf4eaad799ddf3f2e18da126d039cf09c58de680071be70d3cc720e": {
+      "file": "690f88cd2cf4eaad799ddf3f2e18da126d039cf09c58de680071be70d3cc720e.wav",
+      "sha256": "03f0129c739b86b4ddd0261d6cf225749f01a521ef223a34bdf407eaae95fffc",
+      "size": 1052204,
+      "sampleRate": 24000,
+      "duration": 21.92,
+      "mobile": {
+        "file": "690f88cd2cf4eaad799ddf3f2e18da126d039cf09c58de680071be70d3cc720e.mp3",
+        "size": 176108,
+        "sha256": "877baddd071e9bbb213bc4a2f6cc0fd54f6e224535da3d025da186d8c281b809"
+      }
+    },
+    "0b86ed624853e0d528c905991e683496a391c91c8eb69ceb21cc6c05e8f6c8a9": {
+      "file": "0b86ed624853e0d528c905991e683496a391c91c8eb69ceb21cc6c05e8f6c8a9.wav",
+      "sha256": "8ff29e8d87943fbd5b3c9972b9d2823b2ebd7c35d01e909d4aa8914558901ecf",
+      "size": 940844,
+      "sampleRate": 24000,
+      "duration": 19.6,
+      "mobile": {
+        "file": "0b86ed624853e0d528c905991e683496a391c91c8eb69ceb21cc6c05e8f6c8a9.mp3",
+        "size": 157484,
+        "sha256": "8f024151a001627d28caf7a5e9e2047971a3b5085f69ab74262dfa1fa89853ac"
+      }
+    },
+    "94e2301b9c5d9ee423b59a33b8b735999b16a61e6cde21262443228803fd3c19": {
+      "file": "94e2301b9c5d9ee423b59a33b8b735999b16a61e6cde21262443228803fd3c19.wav",
+      "sha256": "94369faae96538bd8aec2a480533705c9ada5942261e4ac5fb7f7276df7a05d1",
+      "size": 737324,
+      "sampleRate": 24000,
+      "duration": 15.36,
+      "mobile": {
+        "file": "94e2301b9c5d9ee423b59a33b8b735999b16a61e6cde21262443228803fd3c19.mp3",
+        "size": 123500,
+        "sha256": "b1c1850674354648bd92a8a894dfa2527103841835507a888a22f64ab9160885"
+      }
+    },
+    "56f656a2b2af44fa1e8b05ae503bd44e9a9be1162eac76b89dac816c8d37b85c": {
+      "file": "56f656a2b2af44fa1e8b05ae503bd44e9a9be1162eac76b89dac816c8d37b85c.wav",
+      "sha256": "6c20a3cdccefdf48b5cd90c3090a74bc1f2867f1957346287bc2f6f9d551b633",
+      "size": 971564,
+      "sampleRate": 24000,
+      "duration": 20.24,
+      "mobile": {
+        "file": "56f656a2b2af44fa1e8b05ae503bd44e9a9be1162eac76b89dac816c8d37b85c.mp3",
+        "size": 162668,
+        "sha256": "b5daf66fd238a6f52768ad931ef3e62bcf84a0c5b801c7f930343ce006f3e970"
+      }
+    },
+    "a4deb4ac1b673a2a403b045296b120e0e4dd1ce1f928dc1dd787dcf6b9db5758": {
+      "file": "a4deb4ac1b673a2a403b045296b120e0e4dd1ce1f928dc1dd787dcf6b9db5758.wav",
+      "sha256": "fcd878b8c4273d6b0f85ffa1ec55a03541e425dc978757108d686330d91daeeb",
+      "size": 1059884,
+      "sampleRate": 24000,
+      "duration": 22.08,
+      "mobile": {
+        "file": "a4deb4ac1b673a2a403b045296b120e0e4dd1ce1f928dc1dd787dcf6b9db5758.mp3",
+        "size": 177260,
+        "sha256": "d5fc80c9791407d03c1ea67ffea01720c38cce75b04929776bcad317edf237e1"
+      }
+    },
+    "4e195493dbcffdaef8c989707306e63b27dda00ad682cc59cdff61fc68883450": {
+      "file": "4e195493dbcffdaef8c989707306e63b27dda00ad682cc59cdff61fc68883450.wav",
+      "size": 798764,
+      "sha256": "8bb762e07c4fdd1b133c6b29d76d5bfd5cef0c53978edfb8c55ce7a07227117b",
+      "mobile": {
+        "file": "4e195493dbcffdaef8c989707306e63b27dda00ad682cc59cdff61fc68883450.mp3",
+        "size": 100461,
+        "sha256": "3900b1493183f3703ea4fefac0e63e32db070cfd66e04c29c412ae528649c40c"
+      },
+      "storyId": "fable-firefly-door",
+      "language": "zh",
+      "paragraph": 3
+    },
+    "9ee42340db3d80b9b1f92c0d614b1b291157b83ac2e268c6b94c2b9b284202eb": {
+      "file": "9ee42340db3d80b9b1f92c0d614b1b291157b83ac2e268c6b94c2b9b284202eb.wav",
+      "size": 871724,
+      "sha256": "9d0c41caf36e4eff9765ba0910ad015d145faaa8c3c6f0cdc2c0f43940d8d64b",
+      "mobile": {
+        "file": "9ee42340db3d80b9b1f92c0d614b1b291157b83ac2e268c6b94c2b9b284202eb.mp3",
+        "size": 109533,
+        "sha256": "a612075adccb786c457896862d5ba2cd36edb37deaeb096b1ebe72735ba897c7"
+      },
+      "storyId": "fable-firefly-door",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "54964181c207d74b86d53a0f14c173623b17fd951054e3be4b4aa24146245f6c": {
+      "file": "54964181c207d74b86d53a0f14c173623b17fd951054e3be4b4aa24146245f6c.wav",
+      "size": 879404,
+      "sha256": "cfb17645d66a586bd8ab6026009b66e9a88d796551136d4d116c67fc32387768",
+      "mobile": {
+        "file": "54964181c207d74b86d53a0f14c173623b17fd951054e3be4b4aa24146245f6c.mp3",
+        "size": 110541,
+        "sha256": "21e69f978a4f907d6a2a7745e8493fcd12562ae91873d47d3f3c9ad00921a69c"
+      },
+      "storyId": "fable-clay-bell",
+      "language": "zh",
+      "paragraph": 3
+    },
+    "cf4f5635eb6c592dff91bc4e6a56c59dd5973e1e297f4d706ee7ad636b0eac31": {
+      "file": "cf4f5635eb6c592dff91bc4e6a56c59dd5973e1e297f4d706ee7ad636b0eac31.wav",
+      "size": 898604,
+      "sha256": "3c6dac28d5670ce587bfa8925a43370adf95940316f8d8dbf6119ff65b6fc70c",
+      "mobile": {
+        "file": "cf4f5635eb6c592dff91bc4e6a56c59dd5973e1e297f4d706ee7ad636b0eac31.mp3",
+        "size": 112845,
+        "sha256": "74542d6f116acafa3fcdd0f4a884906e290313d3453abd60d577e605c7d2a188"
+      },
+      "storyId": "fable-clay-bell",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "4508f7d156e2cdb110099b33fcafbb271cf2dcbbe16a65415f6b62f9d919c5b1": {
+      "file": "4508f7d156e2cdb110099b33fcafbb271cf2dcbbe16a65415f6b62f9d919c5b1.wav",
+      "size": 1013804,
+      "sha256": "3ad5706b1e7aa585a0da3d73e9e87bb47abc1f7a8242ff7ec407a31deb258f92",
+      "mobile": {
+        "file": "4508f7d156e2cdb110099b33fcafbb271cf2dcbbe16a65415f6b62f9d919c5b1.mp3",
+        "size": 127245,
+        "sha256": "4477826a4bb9e27df419d6cd0c61561d79253f71bf718f7ecded644ededf6331"
+      },
+      "storyId": "fable-clay-bell",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "91cf6a2805dc1e61c9f68e204df2635b5626b06d283fccd9f76cb0cab0f0fa97": {
+      "file": "91cf6a2805dc1e61c9f68e204df2635b5626b06d283fccd9f76cb0cab0f0fa97.wav",
+      "size": 1048364,
+      "sha256": "2417c07a0165031c663be3eb50126b1f3d6af6581329675d255f671a25d1e52c",
+      "mobile": {
+        "file": "91cf6a2805dc1e61c9f68e204df2635b5626b06d283fccd9f76cb0cab0f0fa97.mp3",
+        "size": 131565,
+        "sha256": "cecb7b7c3015c5c504cb613717546446213cec1354308c0d066f86c9bd978010"
+      },
+      "storyId": "fable-clay-bell",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "872c013fc5fac7a7156c30c5ebfba3d365ee19e413e27a64891331071cf9c7e8": {
+      "file": "872c013fc5fac7a7156c30c5ebfba3d365ee19e413e27a64891331071cf9c7e8.wav",
+      "size": 1148204,
+      "sha256": "76fd8d7ed394056a0a367c25d765b50c250b624f49bcebed539306823e2e18a9",
+      "mobile": {
+        "file": "872c013fc5fac7a7156c30c5ebfba3d365ee19e413e27a64891331071cf9c7e8.mp3",
+        "size": 144093,
+        "sha256": "7a844c0619cedd7beb6114407ac03356908eb3461bdfbbe3288552451e999d26"
+      },
+      "storyId": "fable-firefly-door",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "e07cd38dc1b36ee062fb86f7860800dab19a77e62bdd85a9b31e7047e2520264": {
+      "file": "e07cd38dc1b36ee062fb86f7860800dab19a77e62bdd85a9b31e7047e2520264.wav",
+      "size": 1297964,
+      "sha256": "31387a5e446a9b0d7db645226861f119b8d59d98cad699e69bf100c831d5da5d",
+      "mobile": {
+        "file": "e07cd38dc1b36ee062fb86f7860800dab19a77e62bdd85a9b31e7047e2520264.mp3",
+        "size": 162813,
+        "sha256": "05bb910b3d076563796bb36f4250809b0a1db6c4816c9b48928176aaead7a8c4"
+      },
+      "storyId": "fable-firefly-door",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "81a5470799f6a5f05735617322f5cd7dbc707c3141d951b60cd1140a38754f5c": {
+      "file": "81a5470799f6a5f05735617322f5cd7dbc707c3141d951b60cd1140a38754f5c.wav",
+      "size": 645164,
+      "sha256": "d14ce450160919544b78ce02d6b5b9ab0593d1c0d333612b7bbd6e50424d89a7",
+      "mobile": {
+        "file": "81a5470799f6a5f05735617322f5cd7dbc707c3141d951b60cd1140a38754f5c.mp3",
+        "size": 81165,
+        "sha256": "4e778d349791eca3731f489a65c00a2496a50721cb9552e051c6da1a62269c39"
+      },
+      "storyId": "fable-floating-egg",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "259688f0bb75cc1de7f5079670beae2831bd138e32df0a3b71fb557682eae48e": {
+      "file": "259688f0bb75cc1de7f5079670beae2831bd138e32df0a3b71fb557682eae48e.wav",
+      "size": 729644,
+      "sha256": "9fbe296ce22d2480a8d10586b945208e94ea9f03f74cad5ebdc5bfa4dbbbf936",
+      "mobile": {
+        "file": "259688f0bb75cc1de7f5079670beae2831bd138e32df0a3b71fb557682eae48e.mp3",
+        "size": 91821,
+        "sha256": "e483b6fd921bf41330d4a756e363cdbccb8f8af0f70f4238676d575f8ccd4367"
+      },
+      "storyId": "fable-new-window-print",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "4364cec1e4057b19bd0e63f08c4859d7ca5dd297d79d3776dc6e896f51481c52": {
+      "file": "4364cec1e4057b19bd0e63f08c4859d7ca5dd297d79d3776dc6e896f51481c52.wav",
+      "size": 745004,
+      "sha256": "70ec6ab4f94a172e0256fc5f70e9c9d365128de0da364611b9e3cfa0d00ab521",
+      "mobile": {
+        "file": "4364cec1e4057b19bd0e63f08c4859d7ca5dd297d79d3776dc6e896f51481c52.mp3",
+        "size": 93693,
+        "sha256": "e2bbcb3e4dfa89f83ed8531c251e3161f866b8afb51ba68ccdc79731f10121e2"
+      },
+      "storyId": "fable-blue-seat",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "a7197c8a726e7e50e9a40e7bb6cffb6750bf928b64711d8fcb2407deb7df382b": {
+      "file": "a7197c8a726e7e50e9a40e7bb6cffb6750bf928b64711d8fcb2407deb7df382b.wav",
+      "size": 760364,
+      "sha256": "a293b0fcb31bbd9b7b194a39bdc3bf4f64df7f14ad148553387003da6dfc89d1",
+      "mobile": {
+        "file": "a7197c8a726e7e50e9a40e7bb6cffb6750bf928b64711d8fcb2407deb7df382b.mp3",
+        "size": 95565,
+        "sha256": "2c3e3bd642da88be085e39e9355baf562e232a792a1dc5364273b868960c177a"
+      },
+      "storyId": "fable-pine-cones",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "ae809320a6c1fe50ba33e8a1a0ea21be0c72997c6196f280cb627836e5fcd373": {
+      "file": "ae809320a6c1fe50ba33e8a1a0ea21be0c72997c6196f280cb627836e5fcd373.wav",
+      "size": 825644,
+      "sha256": "6d032ddfbb6eee512ff70f80a29e1419f5fcbc8538cd7e72b3f9afad0e5b5615",
+      "mobile": {
+        "file": "ae809320a6c1fe50ba33e8a1a0ea21be0c72997c6196f280cb627836e5fcd373.mp3",
+        "size": 103773,
+        "sha256": "d21baeb1c97a295fc6de9b23968112a2a709e6efec84dc0eb8c501468115150e"
+      },
+      "storyId": "fable-empty-chair",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "1d1d774146d80fbf77caf8a6ecaaa5cab911162ef61dca8fe42d1f22d1609f7d": {
+      "file": "1d1d774146d80fbf77caf8a6ecaaa5cab911162ef61dca8fe42d1f22d1609f7d.wav",
+      "size": 910124,
+      "sha256": "d5f0916e3d3b24c5066711db5b3bf341f8733a82547f9d9eb497934b8d76ef17",
+      "mobile": {
+        "file": "1d1d774146d80fbf77caf8a6ecaaa5cab911162ef61dca8fe42d1f22d1609f7d.mp3",
+        "size": 114285,
+        "sha256": "f20a8f63cd8f09b5197d4d9bbe7fe08e3cb7d2179c89a34554cbe69e9fcc8512"
+      },
+      "storyId": "fable-paper-drum",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "7944402240d679093d9610702c292671044e7a11e6378e9564fae94f77cb9b55": {
+      "file": "7944402240d679093d9610702c292671044e7a11e6378e9564fae94f77cb9b55.wav",
+      "size": 940844,
+      "sha256": "ddc8ded073497ed57e13b61559cfa0acc554c9ece50520d0ad0bad82a257398f",
+      "mobile": {
+        "file": "7944402240d679093d9610702c292671044e7a11e6378e9564fae94f77cb9b55.mp3",
+        "size": 118173,
+        "sha256": "3d3df141d7887ffe9695dddf71ff213df82797c3114294c3e059f6fd1a5aa441"
+      },
+      "storyId": "fable-pine-cones",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "b844e6533caee687be8b18e16d5bc56ba560a8709e428cf5e32ecd950d63f0f6": {
+      "file": "b844e6533caee687be8b18e16d5bc56ba560a8709e428cf5e32ecd950d63f0f6.wav",
+      "size": 983084,
+      "sha256": "833f2da541c8925401f0c59a446bed21bfc916772e79922af58aa89d7d9a6e4f",
+      "mobile": {
+        "file": "b844e6533caee687be8b18e16d5bc56ba560a8709e428cf5e32ecd950d63f0f6.mp3",
+        "size": 123501,
+        "sha256": "d421fe0a9ee1d713028f1472337234b464bd663e4c8ba851fb3df4c49c950590"
+      },
+      "storyId": "fable-blue-seat",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "5f4b5c576f045635dac88c66d934e54d047b14d905f573e834fc85583afe2026": {
+      "file": "5f4b5c576f045635dac88c66d934e54d047b14d905f573e834fc85583afe2026.wav",
+      "size": 710444,
+      "sha256": "067179d26ae79a6fb4a9374645d4ab5d60d878fa1c104c2beebd31a4fc4b2624",
+      "mobile": {
+        "file": "5f4b5c576f045635dac88c66d934e54d047b14d905f573e834fc85583afe2026.mp3",
+        "size": 89373,
+        "sha256": "22ab93c1c66a3bd61f4429db75e330ac0187b53a4ac2c00f55264062f7168a1e"
+      },
+      "storyId": "fable-empty-chair",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "1c404bdc508b01fa1bab8b140119e2c78475f3f3b03ebf9bb21f03bff4c496e7": {
+      "file": "1c404bdc508b01fa1bab8b140119e2c78475f3f3b03ebf9bb21f03bff4c496e7.wav",
+      "size": 745004,
+      "sha256": "4a34c78e340a12813cc9877c229a0b3879c81918d4ce28cecb34b815a4924470",
+      "mobile": {
+        "file": "1c404bdc508b01fa1bab8b140119e2c78475f3f3b03ebf9bb21f03bff4c496e7.mp3",
+        "size": 93693,
+        "sha256": "15814b3a6897b0e3b24df74d11f044f193a2c7f7a88e686391075721a1e86632"
+      },
+      "storyId": "fable-repair-boat",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "6da8802376496b0d38843941c2fcb1060124acff2cd525e3c797abc6f632ea05": {
+      "file": "6da8802376496b0d38843941c2fcb1060124acff2cd525e3c797abc6f632ea05.wav",
+      "size": 783404,
+      "sha256": "a9f9c415a309dc5a467c2937e3840d943e4ce1d3d72461ca5a86659d0908cd0c",
+      "mobile": {
+        "file": "6da8802376496b0d38843941c2fcb1060124acff2cd525e3c797abc6f632ea05.mp3",
+        "size": 98445,
+        "sha256": "bf71115f519e8ee52bfe4d8118faf689d29365938d7096e66e834bc8bf5700c1"
+      },
+      "storyId": "fable-fallen-tree",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "bb92bc584a321c9ef531f6f0046ae84616207d0601d8beacb062ea309aabdea9": {
+      "file": "bb92bc584a321c9ef531f6f0046ae84616207d0601d8beacb062ea309aabdea9.wav",
+      "size": 798764,
+      "sha256": "edaaf4cc9dbdfa29fccdefc1f8b0aac3466e030ec70ae28315fdc2b6949cafef",
+      "mobile": {
+        "file": "bb92bc584a321c9ef531f6f0046ae84616207d0601d8beacb062ea309aabdea9.mp3",
+        "size": 100461,
+        "sha256": "668065d6f79bc0975b9c1fe67c8c051bb8e6e58b1f34afcec2593dfbfacda230"
+      },
+      "storyId": "fable-paper-drum",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "ade825845d4b5e03a1bd14a26d158f0bc066b039aa1fe5d3fd6ba05c1bd1b0f3": {
+      "file": "ade825845d4b5e03a1bd14a26d158f0bc066b039aa1fe5d3fd6ba05c1bd1b0f3.wav",
+      "size": 898604,
+      "sha256": "9390462a7dedb175650e356138bb8f19300dcb0139b3222fa4cf96d275231007",
+      "mobile": {
+        "file": "ade825845d4b5e03a1bd14a26d158f0bc066b039aa1fe5d3fd6ba05c1bd1b0f3.mp3",
+        "size": 112845,
+        "sha256": "7a2d3d60bf3f9a8219eb18c419951f1400782baec90c111fae05576691c3caee"
+      },
+      "storyId": "fable-fallen-tree",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "d67389901882b173058be28dbdc5eca1680ab9b251ba1e4341b36eefd450b10e": {
+      "file": "d67389901882b173058be28dbdc5eca1680ab9b251ba1e4341b36eefd450b10e.wav",
+      "size": 925484,
+      "sha256": "520268bbc34315ec55ea73f77a17ab66df570745ccf811a9dac288538f09f1f4",
+      "mobile": {
+        "file": "d67389901882b173058be28dbdc5eca1680ab9b251ba1e4341b36eefd450b10e.mp3",
+        "size": 116301,
+        "sha256": "e6b607c622d9d5aaaf85a0e03f6a8b85abe5f72b1ae151a41a8a595f7118483d"
+      },
+      "storyId": "fable-blue-seat",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "6f44ceee9ec96052d5aee8eda0d3b8460f7c68dadb450d614690ea8a46e3c8a8": {
+      "file": "6f44ceee9ec96052d5aee8eda0d3b8460f7c68dadb450d614690ea8a46e3c8a8.wav",
+      "size": 1006124,
+      "sha256": "2c90be16e9f8130a225bae3e14e02acb59381fb3bb9dd995d172cb6b4019270f",
+      "mobile": {
+        "file": "6f44ceee9ec96052d5aee8eda0d3b8460f7c68dadb450d614690ea8a46e3c8a8.mp3",
+        "size": 126381,
+        "sha256": "194a8c63927bb018696d5edefa23dc6b93480625030affa81471607eccf8bdf6"
+      },
+      "storyId": "fable-repair-boat",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "66e0e473697d8bb9ccf0918a934f27218e4f6dc28591491726832893f5b5f71a": {
+      "file": "66e0e473697d8bb9ccf0918a934f27218e4f6dc28591491726832893f5b5f71a.wav",
+      "size": 1033004,
+      "sha256": "85c5d565e1e553e775ed71dd29584f634c8078c8513e8e716b2d0950bef21838",
+      "mobile": {
+        "file": "66e0e473697d8bb9ccf0918a934f27218e4f6dc28591491726832893f5b5f71a.mp3",
+        "size": 129693,
+        "sha256": "c0a3621a4fc6cae7f75000d91fca1e795139721f110d1cb30c6d8640f34b8877"
+      },
+      "storyId": "fable-pine-cones",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "3dc5e52c117ecbd63ab8909e34a1446cb5f1c4c691bd39a3e2de494299c7ad78": {
+      "file": "3dc5e52c117ecbd63ab8909e34a1446cb5f1c4c691bd39a3e2de494299c7ad78.wav",
+      "size": 760364,
+      "sha256": "f2c089accfbf77bd769679ff7c3dd466325cb837f645c1424788cae2b76f6425",
+      "mobile": {
+        "file": "3dc5e52c117ecbd63ab8909e34a1446cb5f1c4c691bd39a3e2de494299c7ad78.mp3",
+        "size": 95565,
+        "sha256": "360d29a83273c3e1cb917a6dd45e21384a4fc7f474ecdccde55dbb89e2fe9752"
+      },
+      "storyId": "fable-two-soups",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "a2833f3a7924776ed0631c992289d7f937b8adf05267e0602ffe2d5a4bf27f48": {
+      "file": "a2833f3a7924776ed0631c992289d7f937b8adf05267e0602ffe2d5a4bf27f48.wav",
+      "size": 775724,
+      "sha256": "c522ff45543098d3d12ba1ea7c68ee958c776cd28f291897c86946cd1fbf9e2e",
+      "mobile": {
+        "file": "a2833f3a7924776ed0631c992289d7f937b8adf05267e0602ffe2d5a4bf27f48.mp3",
+        "size": 97581,
+        "sha256": "e107578e48cb978a65da4e1d141aa2485deca47b31e8fb9a05e25fc73e370df4"
+      },
+      "storyId": "fable-three-names",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "d5bc6409088d37553cf3971f872155d477e5f612bc6d750b769e4152935699c5": {
+      "file": "d5bc6409088d37553cf3971f872155d477e5f612bc6d750b769e4152935699c5.wav",
+      "size": 810284,
+      "sha256": "9e483ab50f63ae6c4d99c6b3e775c0a3200570da5440714275e8ac4a4c25ab8d",
+      "mobile": {
+        "file": "d5bc6409088d37553cf3971f872155d477e5f612bc6d750b769e4152935699c5.mp3",
+        "size": 101901,
+        "sha256": "9e555f3b9ca1d914ae2df034f420aec330b4b2c8d1da06251831f35a048d7f24"
+      },
+      "storyId": "fable-three-names",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "c4ac8618d11779b4e4496782b53d788c969823fb2489181c4d78aa8283b470b5": {
+      "file": "c4ac8618d11779b4e4496782b53d788c969823fb2489181c4d78aa8283b470b5.wav",
+      "size": 829484,
+      "sha256": "a0e4ed30cb110a4714d248024e15b7097528bf3801f3f91ebda950796e4a8c79",
+      "mobile": {
+        "file": "c4ac8618d11779b4e4496782b53d788c969823fb2489181c4d78aa8283b470b5.mp3",
+        "size": 104205,
+        "sha256": "209e43dac94c48ad244e62f8a2570ce5b68679d3f23e8a398163b4698b049fd9"
+      },
+      "storyId": "fable-turning-bridge",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "60c93758332ed3108ba6db1e052c42d4ce510683e6ed5c2d4a67cec03b106ec7": {
+      "file": "60c93758332ed3108ba6db1e052c42d4ce510683e6ed5c2d4a67cec03b106ec7.wav",
+      "size": 833324,
+      "sha256": "f7616fd703aad86601ca0f3b5bd9bdac7cd3c9d8ff5680628a16840d6b61f31a",
+      "mobile": {
+        "file": "60c93758332ed3108ba6db1e052c42d4ce510683e6ed5c2d4a67cec03b106ec7.mp3",
+        "size": 104781,
+        "sha256": "73079bcab62caec1a4957f83c3b6526eb36c86c448280d71a2c686f6c808c16e"
+      },
+      "storyId": "fable-paper-drum",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "7ab719071974f763d127133cc6e48117ba076fe6d06f60088016342eb170d0c7": {
+      "file": "7ab719071974f763d127133cc6e48117ba076fe6d06f60088016342eb170d0c7.wav",
+      "size": 867884,
+      "sha256": "4c7c74df11f399b4cfa8c4c3363503f949616c310cb1a046389c3072c2dd41a5",
+      "mobile": {
+        "file": "7ab719071974f763d127133cc6e48117ba076fe6d06f60088016342eb170d0c7.mp3",
+        "size": 109101,
+        "sha256": "e1a413a31ffc03f8b387d10ceca0322480af4f71b6fb4f8382d32870b32bdf08"
+      },
+      "storyId": "fable-new-window-print",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "bb39579ce09a06f328036bd338d640068671442b0982a3079a6339c60e0330a9": {
+      "file": "bb39579ce09a06f328036bd338d640068671442b0982a3079a6339c60e0330a9.wav",
+      "size": 921644,
+      "sha256": "cd34a2f3502b0ca6c72f5378d620641ce36611ad9d0f0d502f739e103410d7d8",
+      "mobile": {
+        "file": "bb39579ce09a06f328036bd338d640068671442b0982a3079a6339c60e0330a9.mp3",
+        "size": 115725,
+        "sha256": "2de3d849efc18d8dd37fb67752058b13bd49c6f25cfe8e220739db393dbbc2ff"
+      },
+      "storyId": "fable-unsigned-tile",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "b1a0e41b1dacbee7f86bcbbdef85550ef521da1e8731ef8b6ba540dcce37e5aa": {
+      "file": "b1a0e41b1dacbee7f86bcbbdef85550ef521da1e8731ef8b6ba540dcce37e5aa.wav",
+      "size": 1082924,
+      "sha256": "eea0e771da7a1f1e36fb9a909ddf4928b8ae6a41f6047174337d0f5097262731",
+      "mobile": {
+        "file": "b1a0e41b1dacbee7f86bcbbdef85550ef521da1e8731ef8b6ba540dcce37e5aa.mp3",
+        "size": 135885,
+        "sha256": "e7b010ede74351e44b16f50a50425a989cf49efc421bc888ab4ddc4896549d97"
+      },
+      "storyId": "fable-repair-boat",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "6cea445b689962df9aa3ee5a0e3aeac02e0b6444c04c2b40bed76a68bb1900f9": {
+      "file": "6cea445b689962df9aa3ee5a0e3aeac02e0b6444c04c2b40bed76a68bb1900f9.wav",
+      "size": 752684,
+      "sha256": "64e69150e9d90ac7d55ba4b7dfffde461cf9242fa91c25ac52b73a8cc9d8c777",
+      "mobile": {
+        "file": "6cea445b689962df9aa3ee5a0e3aeac02e0b6444c04c2b40bed76a68bb1900f9.mp3",
+        "size": 94701,
+        "sha256": "1acb97c1cd63c4fb13b76a9e0164f986c085a64cb4e85c3ee1c1d9ed95c29fdd"
+      },
+      "storyId": "fable-empty-chair",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "8eb8125561a65899ff20d4fc09502cdb4663c6d2e6cbf010c7b0db182c307884": {
+      "file": "8eb8125561a65899ff20d4fc09502cdb4663c6d2e6cbf010c7b0db182c307884.wav",
+      "size": 756524,
+      "sha256": "f02507931e86c3e7f1efbf7cd246d062381ca82220e80cad4d4e6d982c467b6f",
+      "mobile": {
+        "file": "8eb8125561a65899ff20d4fc09502cdb4663c6d2e6cbf010c7b0db182c307884.mp3",
+        "size": 95133,
+        "sha256": "4ab3a613222671c12acc4b5b591b459c49a29421e58aa8206f712ef4bfbcaebe"
+      },
+      "storyId": "fable-turning-bridge",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "613e86ddab3aae5358d4f7f67b834a72c5b126fa85cbd8351e3d115ac0109c00": {
+      "file": "613e86ddab3aae5358d4f7f67b834a72c5b126fa85cbd8351e3d115ac0109c00.wav",
+      "size": 760364,
+      "sha256": "e00fbf971857961a13b96a0709356ebf11971981816cb6fbd70fa3f61f368009",
+      "mobile": {
+        "file": "613e86ddab3aae5358d4f7f67b834a72c5b126fa85cbd8351e3d115ac0109c00.mp3",
+        "size": 95565,
+        "sha256": "293f6f42e11684fb86b2466b775241e0b06a78925fb115ab7d8e6c79f41e56c6"
+      },
+      "storyId": "fable-two-soups",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "a50e2487ec64dad7f602970f889fe1f4af674b4b0ce4222e8f4632a15afa6be4": {
+      "file": "a50e2487ec64dad7f602970f889fe1f4af674b4b0ce4222e8f4632a15afa6be4.wav",
+      "size": 844844,
+      "sha256": "301d2ede5894a163c477fb00850cc04888444f9ceaab156353e248e90aa9034e",
+      "mobile": {
+        "file": "a50e2487ec64dad7f602970f889fe1f4af674b4b0ce4222e8f4632a15afa6be4.mp3",
+        "size": 106221,
+        "sha256": "01b9a73877238dbccca9f52340f9ad4662eebd1ee8c1ad23acfe19f9126e6bc3"
+      },
+      "storyId": "fable-two-soups",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "cf882290327fb267cb603692b3a104b58c3e5b6ccc9026e1ccd58a6cccc0219e": {
+      "file": "cf882290327fb267cb603692b3a104b58c3e5b6ccc9026e1ccd58a6cccc0219e.wav",
+      "size": 960044,
+      "sha256": "ecfb0ff13c6ee7256704e97cb93d2f3f8a2a5a371a2b879ca09e27c753ef6d42",
+      "mobile": {
+        "file": "cf882290327fb267cb603692b3a104b58c3e5b6ccc9026e1ccd58a6cccc0219e.mp3",
+        "size": 120621,
+        "sha256": "63b2b1bb1229d2c3526dbf0daf3690f271d66df1a07176379389f1e91e71346e"
+      },
+      "storyId": "fable-new-window-print",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "1cb517794691e5305a2f5282b08c9ab97f1cf12509cf3da2b451f88d6565e946": {
+      "file": "1cb517794691e5305a2f5282b08c9ab97f1cf12509cf3da2b451f88d6565e946.wav",
+      "size": 990764,
+      "sha256": "bcd673fbc0972885b6ce24e67a748f265030e3bc7aff4337d4a3cf376f509d78",
+      "mobile": {
+        "file": "1cb517794691e5305a2f5282b08c9ab97f1cf12509cf3da2b451f88d6565e946.mp3",
+        "size": 124365,
+        "sha256": "8f71a489ffdcef00b39e6903a361498fad3da18bd2e6e4d0845d65659e7d2b9f"
+      },
+      "storyId": "fable-unsigned-tile",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "358721833536169f56ea0c95b580cf5e1cbc6cfc011a392c7d230e15378070bd": {
+      "file": "358721833536169f56ea0c95b580cf5e1cbc6cfc011a392c7d230e15378070bd.wav",
+      "size": 1002284,
+      "sha256": "4a1acbac0923ce8c7dc9117e9dbb380b063ad96d94f545539a19d99d1f279050",
+      "mobile": {
+        "file": "358721833536169f56ea0c95b580cf5e1cbc6cfc011a392c7d230e15378070bd.mp3",
+        "size": 125805,
+        "sha256": "90b8790b2a525b443ed48a15e5916d7fb2ebfa062b005a78843c6da0c06eb679"
+      },
+      "storyId": "fable-floating-egg",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "94acdbfdbaabd00660d8de1637730e1411d0e87c95b1ad8f4bb4b365f0e56b38": {
+      "file": "94acdbfdbaabd00660d8de1637730e1411d0e87c95b1ad8f4bb4b365f0e56b38.wav",
+      "size": 1025324,
+      "sha256": "32d2eb947b28eb1b2909878d6487b1482de025b41b72e0449e062713406a1030",
+      "mobile": {
+        "file": "94acdbfdbaabd00660d8de1637730e1411d0e87c95b1ad8f4bb4b365f0e56b38.mp3",
+        "size": 128685,
+        "sha256": "4aa5cc989603fe85518f82c335f0d97669b40fd5cb7c540d8ffaf6bb868381b5"
+      },
+      "storyId": "fable-fallen-tree",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "5da5b992bcdef6d5c4ef54d378e79e0f8228a645f12ced37a8e9d1b09ad6787b": {
+      "file": "5da5b992bcdef6d5c4ef54d378e79e0f8228a645f12ced37a8e9d1b09ad6787b.wav",
+      "size": 729644,
+      "sha256": "36f96b73fc0e905a758762c8ba37d888fc16a49f8eee33df2b3968642409842b",
+      "mobile": {
+        "file": "5da5b992bcdef6d5c4ef54d378e79e0f8228a645f12ced37a8e9d1b09ad6787b.mp3",
+        "size": 91821,
+        "sha256": "3d8b37ed22f0f098af065e0c9080119c022e6f5e49793ae6a71b3671028bc768"
+      },
+      "storyId": "fable-hello-table",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "d38fb23c6de00ed43a4a5c982daf04bfe6f04b45d0dd2f0e0383e399d342fb08": {
+      "file": "d38fb23c6de00ed43a4a5c982daf04bfe6f04b45d0dd2f0e0383e399d342fb08.wav",
+      "size": 741164,
+      "sha256": "2f9e76d95c3d13d54d20cab436019e990a3f6691a9624ded312916dff1e2854b",
+      "mobile": {
+        "file": "d38fb23c6de00ed43a4a5c982daf04bfe6f04b45d0dd2f0e0383e399d342fb08.mp3",
+        "size": 93261,
+        "sha256": "fd0898ec851da046f2871d2149a073c0a2454e345ef67148ed818b2cff532ba1"
+      },
+      "storyId": "fable-floating-egg",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "94bf37dcde91e59f1bd791e94280b5424b66a2965c11b4a4659c3b2090393dd1": {
+      "file": "94bf37dcde91e59f1bd791e94280b5424b66a2965c11b4a4659c3b2090393dd1.wav",
+      "size": 768044,
+      "sha256": "d9ce8caa4ff71c5515ae1b7d30dc0d6fd3bb07b73204a062166598e53617924d",
+      "mobile": {
+        "file": "94bf37dcde91e59f1bd791e94280b5424b66a2965c11b4a4659c3b2090393dd1.mp3",
+        "size": 96573,
+        "sha256": "2934ec79c09cde62e4fa867f7b32dc7d166606790ac6e3548be2230720ecb6bc"
+      },
+      "storyId": "fable-three-names",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "16d31e63844bb01697fdb2f9abf9ba751bb5af4dff36aa324d6070a6c33eba7a": {
+      "file": "16d31e63844bb01697fdb2f9abf9ba751bb5af4dff36aa324d6070a6c33eba7a.wav",
+      "size": 814124,
+      "sha256": "36c4b78b8ba1b45a04b309f0f84354d4a2ce68406747df2dcb0a9d218adeaa79",
+      "mobile": {
+        "file": "16d31e63844bb01697fdb2f9abf9ba751bb5af4dff36aa324d6070a6c33eba7a.mp3",
+        "size": 102333,
+        "sha256": "51a6108d961f2391d90b4bbad4e2fcb7c50760201f5c4d8269bf25e0e670108b"
+      },
+      "storyId": "fable-turning-bridge",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "ac0b819a3f2930be54cdb0fb4030736b0d890d1a30f525d379986d8a8f8dfb78": {
+      "file": "ac0b819a3f2930be54cdb0fb4030736b0d890d1a30f525d379986d8a8f8dfb78.wav",
+      "size": 825644,
+      "sha256": "70a4ae20abc111c2dac51764b70b67f1caf3324c09700c3856805d851c629363",
+      "mobile": {
+        "file": "ac0b819a3f2930be54cdb0fb4030736b0d890d1a30f525d379986d8a8f8dfb78.mp3",
+        "size": 103773,
+        "sha256": "a148ff21175939dbed5c8f4be3412c787d0e07dfb3886cfba9a671154ea5e591"
+      },
+      "storyId": "fable-shadow-flag",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "0b95c6ab590dc7614c82ef8eb5f25f7a597d2f634807bff493036c9c3b926673": {
+      "file": "0b95c6ab590dc7614c82ef8eb5f25f7a597d2f634807bff493036c9c3b926673.wav",
+      "size": 963884,
+      "sha256": "22ba84ce6825e822fbbeef92a3456ce906460eba7674c235e71cd7ca2f5eb2e9",
+      "mobile": {
+        "file": "0b95c6ab590dc7614c82ef8eb5f25f7a597d2f634807bff493036c9c3b926673.mp3",
+        "size": 121053,
+        "sha256": "e1681ce1201f80d2ca069de380680e5c14aa1228acf0e49f70dc3ebc4b3bc4c9"
+      },
+      "storyId": "fable-hello-table",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "5f7696feac93ffabfd3ae683d077ca89d24f0a2522361cc18e9df10b5324ac68": {
+      "file": "5f7696feac93ffabfd3ae683d077ca89d24f0a2522361cc18e9df10b5324ac68.wav",
+      "size": 1013804,
+      "sha256": "8b2114e78d69028d7c961e2c19d156b928a3b594c491c569199fa6469a17366e",
+      "mobile": {
+        "file": "5f7696feac93ffabfd3ae683d077ca89d24f0a2522361cc18e9df10b5324ac68.mp3",
+        "size": 127245,
+        "sha256": "564f340b30db0aa646deb0e33e342cd0e8dd083bb4812a5c12f5c3caf5b3dca8"
+      },
+      "storyId": "fable-unsigned-tile",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "e957e5d55f997ae86a769dcc810969534876ce6e209475613c8e87b737d6b3b3": {
+      "file": "e957e5d55f997ae86a769dcc810969534876ce6e209475613c8e87b737d6b3b3.wav",
+      "size": 1021484,
+      "sha256": "fde852a91f4a55666e852b90a7981881340222cdf6e66e6506e9c208376dbd2f",
+      "mobile": {
+        "file": "e957e5d55f997ae86a769dcc810969534876ce6e209475613c8e87b737d6b3b3.mp3",
+        "size": 128253,
+        "sha256": "532c0441712d27aa5feef3bd188cfae898df9a972a518c2fcfbd04715a5f245f"
+      },
+      "storyId": "fable-shadow-flag",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "6ab43c15e43337036d226820a6a23940b1efc8a7dec3b6fff4aeeede1f15e8a8": {
+      "file": "6ab43c15e43337036d226820a6a23940b1efc8a7dec3b6fff4aeeede1f15e8a8.wav",
+      "size": 875564,
+      "sha256": "040f3eea049f82a76203abd3c1105cfba11236f8c8e3252b0e99ba13b2eb74a9",
+      "mobile": {
+        "file": "6ab43c15e43337036d226820a6a23940b1efc8a7dec3b6fff4aeeede1f15e8a8.mp3",
+        "size": 109965,
+        "sha256": "9fadd1db43a24477476a7b56a1159b037f32b317043c5305b42edcc2a3d1180e"
+      },
+      "storyId": "fable-unfinished-quilt",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "7f27c6bc6271e62bbaa43acd2805e5b25eb3d0a81aa8f8a7494677107e23a92e": {
+      "file": "7f27c6bc6271e62bbaa43acd2805e5b25eb3d0a81aa8f8a7494677107e23a92e.wav",
+      "size": 902444,
+      "sha256": "6965e066b8695f6edee23d8876e5a099f0b31f686ff0d24ce0fddb3c19af70d8",
+      "mobile": {
+        "file": "7f27c6bc6271e62bbaa43acd2805e5b25eb3d0a81aa8f8a7494677107e23a92e.mp3",
+        "size": 113421,
+        "sha256": "824f0561a54e49664e75c54a3224ad42b0e20b78f817eca7e2e4a97eca4d8417"
+      },
+      "storyId": "fable-unfinished-quilt",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "621666f93cb7255387995fe3d9bb3a8651346a82f771e0d611929729d31ea582": {
+      "file": "621666f93cb7255387995fe3d9bb3a8651346a82f771e0d611929729d31ea582.wav",
+      "size": 902444,
+      "sha256": "e6bb6edecc61edfb16ce7964e2f74573a19db903c6cb8351a88ef1e8d022ddcf",
+      "mobile": {
+        "file": "621666f93cb7255387995fe3d9bb3a8651346a82f771e0d611929729d31ea582.mp3",
+        "size": 113421,
+        "sha256": "0874b79e855ab324011c30b8a7317de5a3fe12e7598dc7abbe596596eda64c8f"
+      },
+      "storyId": "fable-hello-table",
+      "language": "zh",
+      "paragraph": 3
+    },
+    "84e50aa38c8bf7058a67053bb64c53fe78704da544f19aaf35cf604e60fd26de": {
+      "file": "84e50aa38c8bf7058a67053bb64c53fe78704da544f19aaf35cf604e60fd26de.wav",
+      "size": 933164,
+      "sha256": "79c8f68b4646b5729a24898cb58277a1ae2589157b8e9439fa9efbe517edeaef",
+      "mobile": {
+        "file": "84e50aa38c8bf7058a67053bb64c53fe78704da544f19aaf35cf604e60fd26de.mp3",
+        "size": 117165,
+        "sha256": "b0fba7ffc76365d0fa8ac25e4cfed3b90b1886ef1605f48803273db42fff1391"
+      },
+      "storyId": "fable-wooden-tally",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "7e6928f1a4ee25e5a09efd9421a6694d64e692ca1e55939b74ec7f36b2291ac0": {
+      "file": "7e6928f1a4ee25e5a09efd9421a6694d64e692ca1e55939b74ec7f36b2291ac0.wav",
+      "size": 937004,
+      "sha256": "1419ef6077f4a1414f5254a86f42984a0bb9dd7692815840026f317d84cb8591",
+      "mobile": {
+        "file": "7e6928f1a4ee25e5a09efd9421a6694d64e692ca1e55939b74ec7f36b2291ac0.mp3",
+        "size": 117741,
+        "sha256": "746c570e9adc19d99f6a2be88dd0f8f7584f0bf134a8ab60645b6b1e4517e6bf"
+      },
+      "storyId": "fable-wooden-tally",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "9b8e341bd042525f36a87f40ff597cb418786d6f16f9edeadaa1aa2a18909209": {
+      "file": "9b8e341bd042525f36a87f40ff597cb418786d6f16f9edeadaa1aa2a18909209.wav",
+      "size": 1063724,
+      "sha256": "ed8f9d766181b9e4decdcf00f40e77d9cd168dac614c14738cf4d261b05d1e69",
+      "mobile": {
+        "file": "9b8e341bd042525f36a87f40ff597cb418786d6f16f9edeadaa1aa2a18909209.mp3",
+        "size": 133581,
+        "sha256": "30af135abe94a7eb822accdaa27e0606dc4a21085fe00f302d98e1a4059b8db4"
+      },
+      "storyId": "fable-shadow-flag",
+      "language": "zh",
+      "paragraph": 0
+    },
+    "362db1def6c20ca3023126648b2f88993786afb3a53c944c591967709e1fdce7": {
+      "file": "362db1def6c20ca3023126648b2f88993786afb3a53c944c591967709e1fdce7.wav",
+      "size": 1340204,
+      "sha256": "20ece1fcf4dbaf339480dbaf3be6fa8a1a4335e759fc103f7d8eb19029e341b7",
+      "mobile": {
+        "file": "362db1def6c20ca3023126648b2f88993786afb3a53c944c591967709e1fdce7.mp3",
+        "size": 168141,
+        "sha256": "47877e01a8a2f44137fba27caf2f37735f86a6b857a3ce4b28331fc83aa2b2a9"
+      },
+      "storyId": "fable-unfinished-quilt",
+      "language": "zh",
+      "paragraph": 1
+    },
+    "6dffbfeda42f2baef1b9267c6ac7fd5886a8e16391c1a7c28a0b2837ad6bdab5": {
+      "file": "6dffbfeda42f2baef1b9267c6ac7fd5886a8e16391c1a7c28a0b2837ad6bdab5.wav",
+      "size": 1409324,
+      "sha256": "34e84b07f9c0f8a0807e7c57a622323b36b56fb9dc8b665f90e1e9e09a6f7e0d",
+      "mobile": {
+        "file": "6dffbfeda42f2baef1b9267c6ac7fd5886a8e16391c1a7c28a0b2837ad6bdab5.mp3",
+        "size": 176781,
+        "sha256": "5fc9498002323eecc69e41b9361293e0f88a35e5847892561db840a2451600a8"
+      },
+      "storyId": "fable-unfinished-quilt",
+      "language": "zh",
+      "paragraph": 3
+    },
+    "d892e7f94d5d5cb4a7731bf0e1ddd21c8f99d362ba810db88a279a37160f56a8": {
+      "file": "d892e7f94d5d5cb4a7731bf0e1ddd21c8f99d362ba810db88a279a37160f56a8.wav",
+      "size": 852524,
+      "sha256": "b083fabd6f170edc576194bb9931e5bf638ab0b40de7dcd80bcc9ab69ca1b86b",
+      "mobile": {
+        "file": "d892e7f94d5d5cb4a7731bf0e1ddd21c8f99d362ba810db88a279a37160f56a8.mp3",
+        "size": 107085,
+        "sha256": "242f17c48b113427b75e33189c12a8c0b354e377fb3bfe5d00f9f948a9ae7187"
+      },
+      "storyId": "fable-wooden-tally",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "93db873f8e1611bce889fc6390cdc6c71bd70fd701c3952664aac0339466587a": {
+      "file": "93db873f8e1611bce889fc6390cdc6c71bd70fd701c3952664aac0339466587a.wav",
+      "size": 1006124,
+      "sha256": "655ce601e8720ae0374d58bd347a540d9a6c64099a7f725e63d2a1c7c893b414",
+      "mobile": {
+        "file": "93db873f8e1611bce889fc6390cdc6c71bd70fd701c3952664aac0339466587a.mp3",
+        "size": 126381,
+        "sha256": "1709b1ab6415f33b29d45218fb318dd6e65d7959155f59080fcb3f59b46dd3c3"
+      },
+      "storyId": "fable-wooden-tally",
+      "language": "zh",
+      "paragraph": 3
+    },
+    "30229d7db36ba1c3c28a239d1eefb9c31d3bf176f838f1abc031ca9339acf860": {
+      "file": "30229d7db36ba1c3c28a239d1eefb9c31d3bf176f838f1abc031ca9339acf860.wav",
+      "size": 1109804,
+      "sha256": "5ecd4e2b4616512f1908bfa1f8ec6b1c4f2aa1f55e1eafb0e261e12853d04193",
+      "mobile": {
+        "file": "30229d7db36ba1c3c28a239d1eefb9c31d3bf176f838f1abc031ca9339acf860.mp3",
+        "size": 139341,
+        "sha256": "9ed91df3c367633ce98fac27e1f810534d303cb9e243ac546fb889b6c269e9e3"
+      },
+      "storyId": "fable-shadow-flag",
+      "language": "zh",
+      "paragraph": 3
+    },
+    "e7f94150d44b915786ca1297f74a50b4b5466cc5f31d5dd9f4d37ca2ee53c9b1": {
+      "file": "e7f94150d44b915786ca1297f74a50b4b5466cc5f31d5dd9f4d37ca2ee53c9b1.wav",
+      "size": 1117484,
+      "sha256": "dacf4ee56bd38680a53dcb4e2f439303fc55f46f9df6a2de585ba0ae5f3d7fb3",
+      "mobile": {
+        "file": "e7f94150d44b915786ca1297f74a50b4b5466cc5f31d5dd9f4d37ca2ee53c9b1.mp3",
+        "size": 140205,
+        "sha256": "46f9983160d01b316906625712d3ac8b3aafa396231865987aca21b2e556c80a"
+      },
+      "storyId": "fable-hello-table",
+      "language": "zh",
+      "paragraph": 2
+    },
+    "d0d8025ce601d9a59c72c479c4c3683b7c2d1ec9c7214038247ee7322b8a650f": {
+      "file": "d0d8025ce601d9a59c72c479c4c3683b7c2d1ec9c7214038247ee7322b8a650f.wav",
+      "size": 695084,
+      "sha256": "d2470aa1f6a73d61f250e75f2d99dd519be1f70dd03c6274f319ec5b6d8f572e",
+      "mobile": {
+        "file": "d0d8025ce601d9a59c72c479c4c3683b7c2d1ec9c7214038247ee7322b8a650f.mp3",
+        "size": 87501,
+        "sha256": "b83d8f7e25d902d91b2e3c8f7c72a05fc1efcf99b51291d2da8fe8275deba353"
+      },
+      "storyId": "fable-firefly-door",
+      "language": "en",
+      "paragraph": 2
+    },
+    "0f3be3913e9e55c054314f87ec77db22b7ba9d156c869d8cfc2c59796147576e": {
+      "file": "0f3be3913e9e55c054314f87ec77db22b7ba9d156c869d8cfc2c59796147576e.wav",
+      "size": 768044,
+      "sha256": "fe599e8cd68941d2f253910ba304438c5dc7fce77f0845a9cc306bbaa90d0165",
+      "mobile": {
+        "file": "0f3be3913e9e55c054314f87ec77db22b7ba9d156c869d8cfc2c59796147576e.mp3",
+        "size": 96573,
+        "sha256": "00ef2cf01a45aa602447e555daae4fd2f2aa980472626b0c41bf8a053674627d"
+      },
+      "storyId": "fable-clay-bell",
+      "language": "en",
+      "paragraph": 1
+    },
+    "89fcecd370d366755c043626f92d394d4e3de039a5fdc2c8c21f789f249ead61": {
+      "file": "89fcecd370d366755c043626f92d394d4e3de039a5fdc2c8c21f789f249ead61.wav",
+      "size": 848684,
+      "sha256": "c6430484c57c296d821106c7fdf545632bc7e6cfadcebc34cedc1ba7253fb68b",
+      "mobile": {
+        "file": "89fcecd370d366755c043626f92d394d4e3de039a5fdc2c8c21f789f249ead61.mp3",
+        "size": 106653,
+        "sha256": "1d6aff223b1489147861f97fb587af9ca51d8d121bf4f60044e098abe5ead7ca"
+      },
+      "storyId": "fable-clay-bell",
+      "language": "en",
+      "paragraph": 2
+    },
+    "f26acc0a0530d3215a29f694f7fcdf9d13b2114e5f22e3fd868056ff9a445630": {
+      "file": "f26acc0a0530d3215a29f694f7fcdf9d13b2114e5f22e3fd868056ff9a445630.wav",
+      "size": 894764,
+      "sha256": "ede745dd73ce40e0eb36ab044b7de193a9be6d86e26779ee935569f9b2a67efc",
+      "mobile": {
+        "file": "f26acc0a0530d3215a29f694f7fcdf9d13b2114e5f22e3fd868056ff9a445630.mp3",
+        "size": 112413,
+        "sha256": "67fce70c34c3a7c960af017d1f93e61bb6cfea2c7ec5809639d0f41b233591f3"
+      },
+      "storyId": "fable-firefly-door",
+      "language": "en",
+      "paragraph": 1
+    },
+    "9b8fe2814d71e4c64d59f15b0c5f289e209ca5b58a9759cee69a9bfef400f7d2": {
+      "file": "9b8fe2814d71e4c64d59f15b0c5f289e209ca5b58a9759cee69a9bfef400f7d2.wav",
+      "size": 902444,
+      "sha256": "6286cd54d4e8af106ed16927ff9068df28cfa0d5d7fe6966c0b89438479dabc6",
+      "mobile": {
+        "file": "9b8fe2814d71e4c64d59f15b0c5f289e209ca5b58a9759cee69a9bfef400f7d2.mp3",
+        "size": 113421,
+        "sha256": "28f55b3bc67c3f76e1ef97d3abf0f9110e355e073b53aacdfbd73e18de41ae24"
+      },
+      "storyId": "fable-firefly-door",
+      "language": "en",
+      "paragraph": 3
+    },
+    "f5fa186c3b51e8d23adbabc5b0905fc52aac32fb87ef233943c909c5f04418bd": {
+      "file": "f5fa186c3b51e8d23adbabc5b0905fc52aac32fb87ef233943c909c5f04418bd.wav",
+      "size": 921644,
+      "sha256": "dc915d83ccedfd4dd5494f6e0cda65e1861bde1aefd3d741e65cca5736bac8a6",
+      "mobile": {
+        "file": "f5fa186c3b51e8d23adbabc5b0905fc52aac32fb87ef233943c909c5f04418bd.mp3",
+        "size": 115725,
+        "sha256": "2071685ba190829a76fc10d1c6b3936fbb821b14150298a1a01a11e4ddb73cef"
+      },
+      "storyId": "fable-clay-bell",
+      "language": "en",
+      "paragraph": 0
+    },
+    "69173d3499d157cc11d80a29550799bbae0be0705ab29f56176c0503a29c4fe6": {
+      "file": "69173d3499d157cc11d80a29550799bbae0be0705ab29f56176c0503a29c4fe6.wav",
+      "size": 1079084,
+      "sha256": "b586a9e866d1feb5e80943905d940ec4fb43a35279b94b8b891bb5c3ef9db22f",
+      "mobile": {
+        "file": "69173d3499d157cc11d80a29550799bbae0be0705ab29f56176c0503a29c4fe6.mp3",
+        "size": 135453,
+        "sha256": "d8cfeb6c953e5eedffabb8706b664e95dec4104ae1dcb8a643b0080a01785e05"
+      },
+      "storyId": "fable-firefly-door",
+      "language": "en",
+      "paragraph": 0
+    },
+    "4918d093679e76fbd75da26fdd0f3382e82234ce8db5334f3a956915fec36a07": {
+      "file": "4918d093679e76fbd75da26fdd0f3382e82234ce8db5334f3a956915fec36a07.wav",
+      "size": 1382444,
+      "sha256": "daced91f24ef0b48a26114828a0b4d2782cfec44a4b6fe9c7456c5fd9bf5dc17",
+      "mobile": {
+        "file": "4918d093679e76fbd75da26fdd0f3382e82234ce8db5334f3a956915fec36a07.mp3",
+        "size": 173325,
+        "sha256": "948dfaba9c64105aa47a94b9a008d5b1b5ea26f629f21cd38c144cce5fad9e9d"
+      },
+      "storyId": "fable-clay-bell",
+      "language": "en",
+      "paragraph": 3
+    },
+    "f4e8a881feea3f472492a464e6a14ed499b92a51421c8bd3adab627800a4c786": {
+      "file": "f4e8a881feea3f472492a464e6a14ed499b92a51421c8bd3adab627800a4c786.wav",
+      "size": 476204,
+      "sha256": "8f745e0c2af6cff6b979509a07b0a3109598202085e12b38e77b8e2709c510dd",
+      "mobile": {
+        "file": "f4e8a881feea3f472492a464e6a14ed499b92a51421c8bd3adab627800a4c786.mp3",
+        "size": 60141,
+        "sha256": "3ba4acc8d072eed1095af3da7d41c391563d7ad3720569279cc865d628997884"
+      },
+      "storyId": "cloud",
+      "language": "en",
+      "paragraph": 3
+    },
+    "c00a16887ddb0fba6d869048aaf0eb73047523f42770a231e23555b9e27966c7": {
+      "file": "c00a16887ddb0fba6d869048aaf0eb73047523f42770a231e23555b9e27966c7.wav",
+      "size": 560684,
+      "sha256": "8ec402e01337615112c27cf25640c928ceb90ba8ce1b62b908431c382198b670",
+      "mobile": {
+        "file": "c00a16887ddb0fba6d869048aaf0eb73047523f42770a231e23555b9e27966c7.mp3",
+        "size": 70653,
+        "sha256": "56780ebbe673d0a3f7b889a67256290dfe18affb221e79fe6ae5f4bd8bd1fe16"
+      },
+      "storyId": "pocket",
+      "language": "en",
+      "paragraph": 1
+    },
+    "5c612f61018a69e9e3ca536b5e4f39798c5ac0f3ef9104a01d97935c8c74c8f1": {
+      "file": "5c612f61018a69e9e3ca536b5e4f39798c5ac0f3ef9104a01d97935c8c74c8f1.wav",
+      "size": 599084,
+      "sha256": "914675fa7840a0b80a529d145b5b9d311cd914dcb1ad6a34441dc5ca4c0184ab",
+      "mobile": {
+        "file": "5c612f61018a69e9e3ca536b5e4f39798c5ac0f3ef9104a01d97935c8c74c8f1.mp3",
+        "size": 75405,
+        "sha256": "565ff3babf1287ef9fa3ec8299d39c9ddb6e9011c24e6aafa683f08cc3426563"
+      },
+      "storyId": "fox",
+      "language": "en",
+      "paragraph": 2
+    },
+    "37fcf02f3a3ba8d29cd0db68e6d1abf8a3fa4a76e2fd25ef0d107b9835384e9a": {
+      "file": "37fcf02f3a3ba8d29cd0db68e6d1abf8a3fa4a76e2fd25ef0d107b9835384e9a.wav",
+      "size": 622124,
+      "sha256": "a7d7bbcb9659a346315e2870aea9d2b1a2342385db70a2920c92eb87299f8d02",
+      "mobile": {
+        "file": "37fcf02f3a3ba8d29cd0db68e6d1abf8a3fa4a76e2fd25ef0d107b9835384e9a.mp3",
+        "size": 78285,
+        "sha256": "f40eff01aee06a0cd1426c2ee8a999ae74942fb5606f3d1ba446d03f8c7f8b37"
+      },
+      "storyId": "seed",
+      "language": "en",
+      "paragraph": 0
+    },
+    "6ef98b53953900456fbc88e6d745e48487e21f6703f70e4f9ab4c56b9a140873": {
+      "file": "6ef98b53953900456fbc88e6d745e48487e21f6703f70e4f9ab4c56b9a140873.wav",
+      "size": 656684,
+      "sha256": "e552f271f44270f969c9cd31b08077cd8b6c9fe2c8de52964c6c614888951d45",
+      "mobile": {
+        "file": "6ef98b53953900456fbc88e6d745e48487e21f6703f70e4f9ab4c56b9a140873.mp3",
+        "size": 82605,
+        "sha256": "5fb858dd8723386e4628e2043cbbde71bf6008c1e4e9671635d06c2c2c22e856"
+      },
+      "storyId": "seed",
+      "language": "en",
+      "paragraph": 1
+    },
+    "fefeab6ede3e5f36c8cb116a5693c35b855a197bc686555f9e2fb977bac16f85": {
+      "file": "fefeab6ede3e5f36c8cb116a5693c35b855a197bc686555f9e2fb977bac16f85.wav",
+      "size": 679724,
+      "sha256": "6111a551ef59dc4261d5f30121884271cc87b08a2d2b3509df76d24c5b3a27bc",
+      "mobile": {
+        "file": "fefeab6ede3e5f36c8cb116a5693c35b855a197bc686555f9e2fb977bac16f85.mp3",
+        "size": 85485,
+        "sha256": "84eded9f06ecd2e122ec9710c6043dddb2db52ec8b53ce7d0a2eaed4f803cb32"
+      },
+      "storyId": "seed",
+      "language": "en",
+      "paragraph": 2
+    },
+    "0f510ac46b1dc6c3572a71083b14e99b6e46caa3f6c7018f1b8df881b3b9dbbc": {
+      "file": "0f510ac46b1dc6c3572a71083b14e99b6e46caa3f6c7018f1b8df881b3b9dbbc.wav",
+      "size": 706604,
+      "sha256": "458fb6435d219a71ea4f3a0d0788f48c9393163c3f0f7cdd82c2af240fb846a3",
+      "mobile": {
+        "file": "0f510ac46b1dc6c3572a71083b14e99b6e46caa3f6c7018f1b8df881b3b9dbbc.mp3",
+        "size": 88941,
+        "sha256": "930f4aa7248d94e9b3d6f75a0dbc08b26ed0335087d72764825a7495ec198492"
+      },
+      "storyId": "whale",
+      "language": "en",
+      "paragraph": 0
+    },
+    "850c897a3a7f9a49d4ee4b0ca2c1df726a36e02e915c075bdcfff2f35b2d51f7": {
+      "file": "850c897a3a7f9a49d4ee4b0ca2c1df726a36e02e915c075bdcfff2f35b2d51f7.wav",
+      "size": 748844,
+      "sha256": "f451d754a9261d399868b572dce534963f5509ec85eb24b891852e3e97027b06",
+      "mobile": {
+        "file": "850c897a3a7f9a49d4ee4b0ca2c1df726a36e02e915c075bdcfff2f35b2d51f7.mp3",
+        "size": 94125,
+        "sha256": "e535fbc28bb91bd6843246a90adde32597e35c1fbb76fb2c2c46c1e6d2c82a8a"
+      },
+      "storyId": "bear",
+      "language": "en",
+      "paragraph": 1
+    },
+    "31dcb4457be80fd7247d9568c09826f8643972bccff68b845ed4b445a1e228c4": {
+      "file": "31dcb4457be80fd7247d9568c09826f8643972bccff68b845ed4b445a1e228c4.wav",
+      "size": 445484,
+      "sha256": "ae76cffd2a2062062a76f9bdccc2020fae83043690c777dc27eeec07cc7614bc",
+      "mobile": {
+        "file": "31dcb4457be80fd7247d9568c09826f8643972bccff68b845ed4b445a1e228c4.mp3",
+        "size": 56253,
+        "sha256": "0d1caf7339bc78580c2edf772e3879b3b2e5367e844615ae427c789e6afcdcf9"
+      },
+      "storyId": "bear",
+      "language": "en",
+      "paragraph": 3
+    },
+    "09de2f0aea53990886f59ccb7565cb7f4e6d50dfa1d268495738f8f13bc6a617": {
+      "file": "09de2f0aea53990886f59ccb7565cb7f4e6d50dfa1d268495738f8f13bc6a617.wav",
+      "size": 564524,
+      "sha256": "3479ddcc9ce5b913c195f6c24ef422915cbf1da1bac246e902c03c41e4f4bac4",
+      "mobile": {
+        "file": "09de2f0aea53990886f59ccb7565cb7f4e6d50dfa1d268495738f8f13bc6a617.mp3",
+        "size": 71085,
+        "sha256": "a4ff5bb7c605076c4bc980ba8458c45ca42c0033fcfc3d93778fe981e1d83f0a"
+      },
+      "storyId": "cloud",
+      "language": "en",
+      "paragraph": 2
+    },
+    "a0fde7e8e6fb7fee3f4fbcec5834eb5bd3b00cfb866cf5d7e2957f7fa88a9f8f": {
+      "file": "a0fde7e8e6fb7fee3f4fbcec5834eb5bd3b00cfb866cf5d7e2957f7fa88a9f8f.wav",
+      "size": 599084,
+      "sha256": "07ced708d22d14d33458b71ad485751a22c89ccac9159fc1c851ee31850f14b8",
+      "mobile": {
+        "file": "a0fde7e8e6fb7fee3f4fbcec5834eb5bd3b00cfb866cf5d7e2957f7fa88a9f8f.mp3",
+        "size": 75405,
+        "sha256": "50a092c7d3f7bddbbdc7dbdd10eecc736e66f5cda164ef18fecc68184a08879d"
+      },
+      "storyId": "whale",
+      "language": "en",
+      "paragraph": 1
+    },
+    "f9b2d37c553e9fad73b56eb978f431f776241d89dcbb99784416f20ebe23033a": {
+      "file": "f9b2d37c553e9fad73b56eb978f431f776241d89dcbb99784416f20ebe23033a.wav",
+      "size": 652844,
+      "sha256": "f6c3276f7cda54a1092bb23cd1195b01eba7f84c520b965cdf3d1c491a419d9d",
+      "mobile": {
+        "file": "f9b2d37c553e9fad73b56eb978f431f776241d89dcbb99784416f20ebe23033a.mp3",
+        "size": 82173,
+        "sha256": "28145c0dd4fdc89efcd8ec1998aa7c357967bd8b7b6ba2758ebfe5b5373ceb58"
+      },
+      "storyId": "hedgehog",
+      "language": "en",
+      "paragraph": 4
+    },
+    "3bf2c4a43f7edac3a6865238b9977f5ca4ce9428af42733b2b50af708e0827ff": {
+      "file": "3bf2c4a43f7edac3a6865238b9977f5ca4ce9428af42733b2b50af708e0827ff.wav",
+      "size": 760364,
+      "sha256": "67da9da6ddeb1b4ef830409c4b6c57ea83900e9f6882c68ab72bffa6e889fcbc",
+      "mobile": {
+        "file": "3bf2c4a43f7edac3a6865238b9977f5ca4ce9428af42733b2b50af708e0827ff.mp3",
+        "size": 95565,
+        "sha256": "97a6c5d999c3c543ac952f902d2f922d5e856a8deaadc755fe55e756a58819d8"
+      },
+      "storyId": "moon",
+      "language": "en",
+      "paragraph": 3
+    },
+    "292081656da92ccc2764bebe8009ed2f6001e0c867f37f4fae3c3c3cccfe2026": {
+      "file": "292081656da92ccc2764bebe8009ed2f6001e0c867f37f4fae3c3c3cccfe2026.wav",
+      "size": 768044,
+      "sha256": "33b44c95515327b439a720b3da4636ccfc17a4fef1a31ac8878d8630c721f4da",
+      "mobile": {
+        "file": "292081656da92ccc2764bebe8009ed2f6001e0c867f37f4fae3c3c3cccfe2026.mp3",
+        "size": 96573,
+        "sha256": "e0690c573d1b396352a51eae1e59d996441446e5c8f6cf92415dae7345d94f48"
+      },
+      "storyId": "whale",
+      "language": "en",
+      "paragraph": 2
+    },
+    "5b402318a850eda1ad7fbdeedd3f435c67deeea9eda46c0c7b60302299cd6793": {
+      "file": "5b402318a850eda1ad7fbdeedd3f435c67deeea9eda46c0c7b60302299cd6793.wav",
+      "size": 787244,
+      "sha256": "c6a5f1d75280b9d98a00b7baaa282f07c4bdb50ff7463cd02fcce53a5d8d72e5",
+      "mobile": {
+        "file": "5b402318a850eda1ad7fbdeedd3f435c67deeea9eda46c0c7b60302299cd6793.mp3",
+        "size": 99021,
+        "sha256": "102872f0ea9cd6f3b077a76fdb2c9844ce497cad3a33b2e06e83868e26b56a2c"
+      },
+      "storyId": "bear",
+      "language": "en",
+      "paragraph": 4
+    },
+    "b280ad0dddd261c7c4f780412a314c9328eaeab29c85fa5679237fa48129adbe": {
+      "file": "b280ad0dddd261c7c4f780412a314c9328eaeab29c85fa5679237fa48129adbe.wav",
+      "size": 867884,
+      "sha256": "df6822f75407f4b1f75a145fa83fe32533b2005173b1e4e6e3072570579a1e28",
+      "mobile": {
+        "file": "b280ad0dddd261c7c4f780412a314c9328eaeab29c85fa5679237fa48129adbe.mp3",
+        "size": 109101,
+        "sha256": "d7b05dcaf9e0c8e2cd7f929e753900914cd609c862a2dbfea8d7c8ededc7d8c0"
+      },
+      "storyId": "moon",
+      "language": "en",
+      "paragraph": 0
+    },
+    "0a2c66d99f9db218c0ef776b85a57fe6e76829a84de7dc3348df8193acf179a2": {
+      "file": "0a2c66d99f9db218c0ef776b85a57fe6e76829a84de7dc3348df8193acf179a2.wav",
+      "size": 553004,
+      "sha256": "d7bb35ec1fc87036a9b7c96bfdd0c746ee396ce0661db4f37a9a32c2b457478d",
+      "mobile": {
+        "file": "0a2c66d99f9db218c0ef776b85a57fe6e76829a84de7dc3348df8193acf179a2.mp3",
+        "size": 69645,
+        "sha256": "5784c2efe278bd86b548963387a8b72a86c3f9f762d6ed8236de469c59575e92"
+      },
+      "storyId": "pocket",
+      "language": "en",
+      "paragraph": 2
+    },
+    "4fa439d585aadfed579c650761b5b04359d55bfc84953cbf5342076d1e67f1db": {
+      "file": "4fa439d585aadfed579c650761b5b04359d55bfc84953cbf5342076d1e67f1db.wav",
+      "size": 595244,
+      "sha256": "a8dfd30842e7e0684ca2bbae1aabd7492e72b571768bb55ab8f116f28eec640b",
+      "mobile": {
+        "file": "4fa439d585aadfed579c650761b5b04359d55bfc84953cbf5342076d1e67f1db.mp3",
+        "size": 74973,
+        "sha256": "ca01e1d4eb51121221e336b63907dc86d7341df32cedcf807cfb6691fb3cf2b2"
+      },
+      "storyId": "hedgehog",
+      "language": "en",
+      "paragraph": 0
+    },
+    "d0ee40507009da25e8c6452af259ec0f3bdffdb0c0654302460ee8b1f0475ac2": {
+      "file": "d0ee40507009da25e8c6452af259ec0f3bdffdb0c0654302460ee8b1f0475ac2.wav",
+      "size": 595244,
+      "sha256": "4084ce73786cc4193ed5e0a9bfb4c1abf73a1ecdd072fa4db0714ecf03217d43",
+      "mobile": {
+        "file": "d0ee40507009da25e8c6452af259ec0f3bdffdb0c0654302460ee8b1f0475ac2.mp3",
+        "size": 74973,
+        "sha256": "e6d7e1be93f7a41328dfb345e2a917de577f20f6477415332a4f9e567a9429d1"
+      },
+      "storyId": "moon-science",
+      "language": "en",
+      "paragraph": 3
+    },
+    "2a506310ee0c45a508d41b0dbbcf465acef01f1a22b03088cf03deac631b1313": {
+      "file": "2a506310ee0c45a508d41b0dbbcf465acef01f1a22b03088cf03deac631b1313.wav",
+      "size": 645164,
+      "sha256": "ecbf5acab48cdaf329af7a0134a411de0738548f2ebfc068f2a1b8948df21bbc",
+      "mobile": {
+        "file": "2a506310ee0c45a508d41b0dbbcf465acef01f1a22b03088cf03deac631b1313.mp3",
+        "size": 81165,
+        "sha256": "77b6aa246ba0830df563b467f8dd2dfb9d475195573aa6da68bbdddf84158edc"
+      },
+      "storyId": "pocket",
+      "language": "en",
+      "paragraph": 3
+    },
+    "41e535675c4da4659ecdc68b2ab4662f59dd11da36aa49b489ded82d79d8a629": {
+      "file": "41e535675c4da4659ecdc68b2ab4662f59dd11da36aa49b489ded82d79d8a629.wav",
+      "size": 652844,
+      "sha256": "2a42e62dbbb6e83acffaa886355be23f1ed47ad58b0fe62f98d02d7fb3f87149",
+      "mobile": {
+        "file": "41e535675c4da4659ecdc68b2ab4662f59dd11da36aa49b489ded82d79d8a629.mp3",
+        "size": 82173,
+        "sha256": "d03e0110fb1343ba95fee4a6f206df0319d29ff8e201f7ecee9e7cb8559411dd"
+      },
+      "storyId": "cloud",
+      "language": "en",
+      "paragraph": 1
+    },
+    "ddf356ff1d1f3b8f34c64f57ce0d92cad8ebb28ad6a5f7b16f49c07b1d803c16": {
+      "file": "ddf356ff1d1f3b8f34c64f57ce0d92cad8ebb28ad6a5f7b16f49c07b1d803c16.wav",
+      "size": 672044,
+      "sha256": "9031e3cc48342d0b77ea286900bb7608a1773488906942bb22bfffa87615941f",
+      "mobile": {
+        "file": "ddf356ff1d1f3b8f34c64f57ce0d92cad8ebb28ad6a5f7b16f49c07b1d803c16.mp3",
+        "size": 84621,
+        "sha256": "90b3148e52a2905dc630fbfc85daf879d0fe4f7838b2d10506353461a0e3f39a"
+      },
+      "storyId": "fox",
+      "language": "en",
+      "paragraph": 4
+    },
+    "3ba55c01f2360dfbef84f9890f3daf6974815bfab007dd2921ef9686015ed8aa": {
+      "file": "3ba55c01f2360dfbef84f9890f3daf6974815bfab007dd2921ef9686015ed8aa.wav",
+      "size": 733484,
+      "sha256": "2eda8d2b7009f221b2952aa8946f54ac8532b90426c135157b87b26a121ec2dd",
+      "mobile": {
+        "file": "3ba55c01f2360dfbef84f9890f3daf6974815bfab007dd2921ef9686015ed8aa.mp3",
+        "size": 92253,
+        "sha256": "9bad8ad3a412199e214266ba59426a2295d7d01e9cc8b5ad3e08ac41887c0646"
+      },
+      "storyId": "cloud",
+      "language": "en",
+      "paragraph": 0
+    },
+    "98fa2fcc41ae2a9b56ea0a5a2f8e1f09528e0d5400912b5383934b5d15d3b096": {
+      "file": "98fa2fcc41ae2a9b56ea0a5a2f8e1f09528e0d5400912b5383934b5d15d3b096.wav",
+      "size": 733484,
+      "sha256": "54c07d23db6cb77029724441d396eeffbbb8159651f97ba722c1672c94954aea",
+      "mobile": {
+        "file": "98fa2fcc41ae2a9b56ea0a5a2f8e1f09528e0d5400912b5383934b5d15d3b096.mp3",
+        "size": 92253,
+        "sha256": "c6d7707c8c98aa5b84444f3df3d064c6528a4a78a47feb3ae2292fe1ab97c66c"
+      },
+      "storyId": "pocket",
+      "language": "en",
+      "paragraph": 0
+    },
+    "6a37b403bc54523434f86e8b1fd943a84dd785c234c118785cb98fdc101247fc": {
+      "file": "6a37b403bc54523434f86e8b1fd943a84dd785c234c118785cb98fdc101247fc.wav",
+      "size": 595244,
+      "sha256": "c258dfd293e3ee0b7a14afd6e189daef811040316baaf302ae7591b1c6164815",
+      "mobile": {
+        "file": "6a37b403bc54523434f86e8b1fd943a84dd785c234c118785cb98fdc101247fc.mp3",
+        "size": 74973,
+        "sha256": "56ed1fed537a7f2e30dfe2e17161d330929ccb1058ff16ea4f73d01d74b3139c"
+      },
+      "storyId": "bear",
+      "language": "en",
+      "paragraph": 0
+    },
+    "90641bb66437d8f3a7e20d142b0ea0d3b9281c6ea4a5e6cc28e0d656bfa6382a": {
+      "file": "90641bb66437d8f3a7e20d142b0ea0d3b9281c6ea4a5e6cc28e0d656bfa6382a.wav",
+      "size": 683564,
+      "sha256": "7f133bf689209005b2a5a13cf7e0e91e26a24475da75f3ccbc1cadf75fe9f9b9",
+      "mobile": {
+        "file": "90641bb66437d8f3a7e20d142b0ea0d3b9281c6ea4a5e6cc28e0d656bfa6382a.mp3",
+        "size": 86061,
+        "sha256": "899d8d8c92718ce03ba89bbf696b4a4c56395f8e24b820eb95580bdb554b1f4f"
+      },
+      "storyId": "fox",
+      "language": "en",
+      "paragraph": 3
+    },
+    "665662d6a0f980b442f3d5578d421d93fc62f2422d674036c38abeb4b14be57b": {
+      "file": "665662d6a0f980b442f3d5578d421d93fc62f2422d674036c38abeb4b14be57b.wav",
+      "size": 683564,
+      "sha256": "af47bddb7e676e47af95ed77556800feff4d9fd3c3157959e7c6ef49dc7ee37a",
+      "mobile": {
+        "file": "665662d6a0f980b442f3d5578d421d93fc62f2422d674036c38abeb4b14be57b.mp3",
+        "size": 86061,
+        "sha256": "882b7b25f6bcb080dbd3e27399032a99084e8f61a9c53aa374f91de1f4423a3f"
+      },
+      "storyId": "whale",
+      "language": "en",
+      "paragraph": 3
+    },
+    "f4f9093815fde484b07054a0a86ca38903d416fd845c50d641729ffb96e9f913": {
+      "file": "f4f9093815fde484b07054a0a86ca38903d416fd845c50d641729ffb96e9f913.wav",
+      "size": 702764,
+      "sha256": "6390b07bd7df5f52321a96d3f21884048a6ee1ca4832380dd6bea1e8286809a4",
+      "mobile": {
+        "file": "f4f9093815fde484b07054a0a86ca38903d416fd845c50d641729ffb96e9f913.mp3",
+        "size": 88365,
+        "sha256": "7db7201e3b9961c3bd0d03934f57e60e31eaa9eb6e527404dde7a3634d5066e0"
+      },
+      "storyId": "seed",
+      "language": "en",
+      "paragraph": 3
+    },
+    "b2acb8f4e271446ab611b4a52b6c03f340e382089505f94def069a2f0e92d2a4": {
+      "file": "b2acb8f4e271446ab611b4a52b6c03f340e382089505f94def069a2f0e92d2a4.wav",
+      "size": 745004,
+      "sha256": "539695ecddf543fb7dc2428add02f5729cdc0f81fbde91857d38e439ceca89a9",
+      "mobile": {
+        "file": "b2acb8f4e271446ab611b4a52b6c03f340e382089505f94def069a2f0e92d2a4.mp3",
+        "size": 93693,
+        "sha256": "da31abb42ebfa77a3910b1f7d00f0b00ba4acf62735ebf10bb53a9cf2f32ccb8"
+      },
+      "storyId": "hedgehog",
+      "language": "en",
+      "paragraph": 1
+    },
+    "60f3bfe25aa97b1c3405f5ee33a440e2499346881f883971aaf5d75fb343d5e1": {
+      "file": "60f3bfe25aa97b1c3405f5ee33a440e2499346881f883971aaf5d75fb343d5e1.wav",
+      "size": 745004,
+      "sha256": "824882330f4ae8ac798a74b4833fb9c4c0def8a78d1b030ba6335ce2455a962a",
+      "mobile": {
+        "file": "60f3bfe25aa97b1c3405f5ee33a440e2499346881f883971aaf5d75fb343d5e1.mp3",
+        "size": 93693,
+        "sha256": "c7328dff7e6be72eeb546caaa907c1f4cb4b884fbff201a850827e13b068dd6f"
+      },
+      "storyId": "cloud",
+      "language": "en",
+      "paragraph": 4
+    },
+    "455d9e37450f8e201f7bd1e8a6c6427d46876941758edef7576e3f0c89d00893": {
+      "file": "455d9e37450f8e201f7bd1e8a6c6427d46876941758edef7576e3f0c89d00893.wav",
+      "size": 817964,
+      "sha256": "2d0eef1d42d139b4b4363823831fe76262489f0d9fee67c46bb64aa75fe700b9",
+      "mobile": {
+        "file": "455d9e37450f8e201f7bd1e8a6c6427d46876941758edef7576e3f0c89d00893.mp3",
+        "size": 102765,
+        "sha256": "dc3e7f14cf5e1a52c3092796c88d04781842865d64a1b19c48eb2ad0f5f1ccb0"
+      },
+      "storyId": "hedgehog",
+      "language": "en",
+      "paragraph": 2
+    },
+    "7133c42f9fc1cde9315e6cc19d7cf489e9acceb5a9ba93afe9cd569a6f6d2370": {
+      "file": "7133c42f9fc1cde9315e6cc19d7cf489e9acceb5a9ba93afe9cd569a6f6d2370.wav",
+      "size": 921644,
+      "sha256": "8812ae5b9b0852e7b12eddbaf5dfd247f3c147a99fef278bdb66d7a94321c544",
+      "mobile": {
+        "file": "7133c42f9fc1cde9315e6cc19d7cf489e9acceb5a9ba93afe9cd569a6f6d2370.mp3",
+        "size": 115725,
+        "sha256": "5b2740db8bb9e2440809534d2a1a3845b56e58ae9b0326bd34cad85429090b9d"
+      },
+      "storyId": "hedgehog",
+      "language": "en",
+      "paragraph": 3
+    },
+    "75245ef5559ab0fd45ffee2d16cbf982e4f3867bf948d4c4ed115f24b6f5dbe7": {
+      "file": "75245ef5559ab0fd45ffee2d16cbf982e4f3867bf948d4c4ed115f24b6f5dbe7.wav",
+      "size": 679724,
+      "sha256": "380f1fee5913be30274e23950754667444c16416418355762d13e2e8fd96ac93",
+      "mobile": {
+        "file": "75245ef5559ab0fd45ffee2d16cbf982e4f3867bf948d4c4ed115f24b6f5dbe7.mp3",
+        "size": 85485,
+        "sha256": "77c2b69c753e7d14a0a9b42708e0ab0f17289ed4d11f89058b4c8c1e7893c3b5"
+      },
+      "storyId": "moon",
+      "language": "en",
+      "paragraph": 1
+    },
+    "d9e76267c22443bdb34fcbe3503282eeb8cf1207fe683848fd5fda1283d80af7": {
+      "file": "d9e76267c22443bdb34fcbe3503282eeb8cf1207fe683848fd5fda1283d80af7.wav",
+      "size": 718124,
+      "sha256": "3ca4304643bf4f2b0f61be2b95ef25d49250e49912e261fef0ff7c299b44d787",
+      "mobile": {
+        "file": "d9e76267c22443bdb34fcbe3503282eeb8cf1207fe683848fd5fda1283d80af7.mp3",
+        "size": 90381,
+        "sha256": "90df22f146a9e33141fe114075428666b22038fbe25de5d836aa828c3a026760"
+      },
+      "storyId": "hello-world",
+      "language": "en",
+      "paragraph": 0
+    },
+    "9c60f1b5378a203133d8eef6315a2a9c45e49bd48269df71dc1318ecdba7cb07": {
+      "file": "9c60f1b5378a203133d8eef6315a2a9c45e49bd48269df71dc1318ecdba7cb07.wav",
+      "size": 752684,
+      "sha256": "eb53295b29e1342de682b1a0e34a7d728e36f7a7f69da543de082e7977098285",
+      "mobile": {
+        "file": "9c60f1b5378a203133d8eef6315a2a9c45e49bd48269df71dc1318ecdba7cb07.mp3",
+        "size": 94701,
+        "sha256": "beafacdf50d4722bfc625aa4c797cafde4565c8d50b41b4109278b56dd8d0410"
+      },
+      "storyId": "pocket",
+      "language": "en",
+      "paragraph": 4
+    },
+    "f22d655791b27f8dd181f01458817d556ebed6398fbcc2fc856e87cc58a4978a": {
+      "file": "f22d655791b27f8dd181f01458817d556ebed6398fbcc2fc856e87cc58a4978a.wav",
+      "size": 756524,
+      "sha256": "55cf89f11c54f1fabc803ec6ac8a4f3543db032551369c79fc31af90259fb0cd",
+      "mobile": {
+        "file": "f22d655791b27f8dd181f01458817d556ebed6398fbcc2fc856e87cc58a4978a.mp3",
+        "size": 95133,
+        "sha256": "db070a02bcc7ae44f1985406f76f498aa3d42b4c89f239ead42adacd09611afe"
+      },
+      "storyId": "moon",
+      "language": "en",
+      "paragraph": 4
+    },
+    "d2d903189e90a6fe634f76c6272dda938da9e8d5cd89c667b06d58a9bfd91b36": {
+      "file": "d2d903189e90a6fe634f76c6272dda938da9e8d5cd89c667b06d58a9bfd91b36.wav",
+      "size": 787244,
+      "sha256": "d64defa2e9436a1ca35f32b938953293cb8cb6e846e0e92ec4b8eaa29eecb21c",
+      "mobile": {
+        "file": "d2d903189e90a6fe634f76c6272dda938da9e8d5cd89c667b06d58a9bfd91b36.mp3",
+        "size": 99021,
+        "sha256": "1daa32761948efc33c6e57ae3c8705dc0d7b5612ad5f511cb211bc96c6a3778b"
+      },
+      "storyId": "moon",
+      "language": "en",
+      "paragraph": 2
+    },
+    "3e54a562b16a816d080573a2bf90550a0d0b15cfe0fcbd7375f7609c8fc1ecf3": {
+      "file": "3e54a562b16a816d080573a2bf90550a0d0b15cfe0fcbd7375f7609c8fc1ecf3.wav",
+      "size": 913964,
+      "sha256": "24b2067fd949db74c7835c2326b26d87ad577488632e4ea6194865136f2514a6",
+      "mobile": {
+        "file": "3e54a562b16a816d080573a2bf90550a0d0b15cfe0fcbd7375f7609c8fc1ecf3.mp3",
+        "size": 114861,
+        "sha256": "ef49279bb87a503776b154110e7935a50de9abe48f37f7b2ce88f8393533ea8f"
+      },
+      "storyId": "seed",
+      "language": "en",
+      "paragraph": 4
+    },
+    "8aa1953e241db13ff7958e3eb5447bffce272cc22657024e7b80ba10772f0878": {
+      "file": "8aa1953e241db13ff7958e3eb5447bffce272cc22657024e7b80ba10772f0878.wav",
+      "size": 917804,
+      "sha256": "37f194991d5d4eb3dd1eb4ee98917bff1a6cad654cbd7822481d6e44874bd395",
+      "mobile": {
+        "file": "8aa1953e241db13ff7958e3eb5447bffce272cc22657024e7b80ba10772f0878.mp3",
+        "size": 115293,
+        "sha256": "53915f21fb9bf764f8df7be6e5bef8ca2a875e4a9031e171cb223abe6f09b223"
+      },
+      "storyId": "bear",
+      "language": "en",
+      "paragraph": 2
+    },
+    "c9771aa4df3589d865fe483d0cc6b20aea7d4e26f57e286d2b20d87bef1f3591": {
+      "file": "c9771aa4df3589d865fe483d0cc6b20aea7d4e26f57e286d2b20d87bef1f3591.wav",
+      "size": 948524,
+      "sha256": "b9f7f1adf274de7fde829c802620508919e872796ec791318e213c7a2c679c4f",
+      "mobile": {
+        "file": "c9771aa4df3589d865fe483d0cc6b20aea7d4e26f57e286d2b20d87bef1f3591.mp3",
+        "size": 119181,
+        "sha256": "de5f3295e275ae15fd9b0335343030a91ae5692217cbac9dba7074487dcb37ac"
+      },
+      "storyId": "paper",
+      "language": "en",
+      "paragraph": 3
+    },
+    "303ea4f76e1fa9593445d39a2b4f408a74db536b0c8b2f3cf8f96989446e8352": {
+      "file": "303ea4f76e1fa9593445d39a2b4f408a74db536b0c8b2f3cf8f96989446e8352.wav",
+      "size": 625964,
+      "sha256": "fffa339676b80f481ec22760ec201e70db4b69e25a1bc9339ba9b5ddd9b3c4a1",
+      "mobile": {
+        "file": "303ea4f76e1fa9593445d39a2b4f408a74db536b0c8b2f3cf8f96989446e8352.mp3",
+        "size": 78861,
+        "sha256": "ca2cde3c6e398391ea31725f5d36b32baefc481556a6d8acd18ee312baddb4b3"
+      },
+      "storyId": "moon-science",
+      "language": "en",
+      "paragraph": 1
+    },
+    "6d17a6b055fbe1aecea14113e8ef5ce197eb4d6644bf9c94609912f315538f01": {
+      "file": "6d17a6b055fbe1aecea14113e8ef5ce197eb4d6644bf9c94609912f315538f01.wav",
+      "size": 668204,
+      "sha256": "944b75be2f69ddbc07fe7190f9a5d5b9415069591292bf6ca65a9f66ebf65d03",
+      "mobile": {
+        "file": "6d17a6b055fbe1aecea14113e8ef5ce197eb4d6644bf9c94609912f315538f01.mp3",
+        "size": 84045,
+        "sha256": "463206f1fa656484db5ba841957cab2bf5b4083200c3bb0d07167488636b0b1f"
+      },
+      "storyId": "moon-science",
+      "language": "en",
+      "paragraph": 0
+    },
+    "2499896d407e75f0777961ff7d37b1184ef407d81613998644265d507f4d72b7": {
+      "file": "2499896d407e75f0777961ff7d37b1184ef407d81613998644265d507f4d72b7.wav",
+      "size": 668204,
+      "sha256": "3beb698f82ac11592545f4654ea1090461c25c51e2e8caf8ea38f744c316bbe7",
+      "mobile": {
+        "file": "2499896d407e75f0777961ff7d37b1184ef407d81613998644265d507f4d72b7.mp3",
+        "size": 84045,
+        "sha256": "def2b28483f0e20156ac9f623deefaec990273777016d2f1d97d202645f86366"
+      },
+      "storyId": "paper",
+      "language": "en",
+      "paragraph": 0
+    },
+    "b65bdb275931f02f302d77bea234e2e9b8d077c066b3174d43538781f625cc33": {
+      "file": "b65bdb275931f02f302d77bea234e2e9b8d077c066b3174d43538781f625cc33.wav",
+      "size": 687404,
+      "sha256": "191443c88acfc65a0df5cf8468ad17f8682c866aff5b6c2d18869795a36add52",
+      "mobile": {
+        "file": "b65bdb275931f02f302d77bea234e2e9b8d077c066b3174d43538781f625cc33.mp3",
+        "size": 86493,
+        "sha256": "9d6a6493a2d9530dc20e1c2e1210a403e8ea7475c0d760dddf6e36a5a3e8915c"
+      },
+      "storyId": "fable-empty-chair",
+      "language": "en",
+      "paragraph": 2
+    },
+    "bab8ab323a38c0e0a4f3740e8553d06bdae560393e804ab5bd9f3093feb1e379": {
+      "file": "bab8ab323a38c0e0a4f3740e8553d06bdae560393e804ab5bd9f3093feb1e379.wav",
+      "size": 741164,
+      "sha256": "4883ac89964a990f1c28ab2cd31b7bd771e4c1b20092505a6c4a7accfb4baa61",
+      "mobile": {
+        "file": "bab8ab323a38c0e0a4f3740e8553d06bdae560393e804ab5bd9f3093feb1e379.mp3",
+        "size": 93261,
+        "sha256": "914bb7a9c8c1e9c04508a9aa6e87e5ded4ea64cf3cbfa1ce804463aca171286d"
+      },
+      "storyId": "fox",
+      "language": "en",
+      "paragraph": 1
+    },
+    "e3b1a1fe75ff557323b3ba4e138cda6cd0c1b7ba653860158e2d611226c9ac3b": {
+      "file": "e3b1a1fe75ff557323b3ba4e138cda6cd0c1b7ba653860158e2d611226c9ac3b.wav",
+      "size": 745004,
+      "sha256": "8700e5cc34e39735d6626ea48a9d27d8cf5bc4057a07d306cdc7e74c57e9d46e",
+      "mobile": {
+        "file": "e3b1a1fe75ff557323b3ba4e138cda6cd0c1b7ba653860158e2d611226c9ac3b.mp3",
+        "size": 93693,
+        "sha256": "2895db57e0b0954cf0d596f27a829f202e598b7bb1c1b8774dcd30720bc8e7cd"
+      },
+      "storyId": "hello-world",
+      "language": "en",
+      "paragraph": 2
+    },
+    "51e15370c4e4803426c9456529b6e17ea8fa88714def80d969fd4ae4a1c2b0d1": {
+      "file": "51e15370c4e4803426c9456529b6e17ea8fa88714def80d969fd4ae4a1c2b0d1.wav",
+      "size": 760364,
+      "sha256": "d44c06fe3812083e097a10538b43ffcbbd601391c952366378a9087faee5f11c",
+      "mobile": {
+        "file": "51e15370c4e4803426c9456529b6e17ea8fa88714def80d969fd4ae4a1c2b0d1.mp3",
+        "size": 95565,
+        "sha256": "f7fd1034a0c729c7efa9d866910eb3034507be9181a3fac77deaa9378a6513e7"
+      },
+      "storyId": "fable-floating-egg",
+      "language": "en",
+      "paragraph": 2
+    },
+    "5fe4752c872954f8aaa6fff363132cdc1a1aa3fad9ad892441793308217e993b": {
+      "file": "5fe4752c872954f8aaa6fff363132cdc1a1aa3fad9ad892441793308217e993b.wav",
+      "size": 913964,
+      "sha256": "05a4d25378cab518dbeb55eb18ea5df2012abc674a69423df49f059132cd7e81",
+      "mobile": {
+        "file": "5fe4752c872954f8aaa6fff363132cdc1a1aa3fad9ad892441793308217e993b.mp3",
+        "size": 114861,
+        "sha256": "a6389082ab6bacba08a79b57c8e7a0cb459d2a011d6b784b69e4c791c5b473bb"
+      },
+      "storyId": "silk-road",
+      "language": "en",
+      "paragraph": 0
+    },
+    "6faf3c9a105584faffb945e21f9cf91c4862c90503b475e737601193e4ed2e6a": {
+      "file": "6faf3c9a105584faffb945e21f9cf91c4862c90503b475e737601193e4ed2e6a.wav",
+      "size": 633644,
+      "sha256": "dc79b37bf0ad1099db75a77a9e825b5811ed063683146cc9e463d7e02d66b758",
+      "mobile": {
+        "file": "6faf3c9a105584faffb945e21f9cf91c4862c90503b475e737601193e4ed2e6a.mp3",
+        "size": 79725,
+        "sha256": "0362575098188b758dbaa28e664c3054c8508e44104058f7db09c8028d64c8ab"
+      },
+      "storyId": "silk-road",
+      "language": "en",
+      "paragraph": 3
+    },
+    "222bbf3d1b6aa97ca7ecd9d2070b24fd45fff9af8312527182fd8766aa18bf08": {
+      "file": "222bbf3d1b6aa97ca7ecd9d2070b24fd45fff9af8312527182fd8766aa18bf08.wav",
+      "size": 687404,
+      "sha256": "b8aef1ce49ea003f9145b8e1bdad1e37bed9967956ab4b7e1eb83f8e5cb7a0ec",
+      "mobile": {
+        "file": "222bbf3d1b6aa97ca7ecd9d2070b24fd45fff9af8312527182fd8766aa18bf08.mp3",
+        "size": 86493,
+        "sha256": "595990043e562d3b7f5eaa463c756384ec73f0ba349b68c2aefdb34d8ced33e8"
+      },
+      "storyId": "fable-three-names",
+      "language": "en",
+      "paragraph": 0
+    },
+    "6224c9f9dbbe23b9001fa342fb5db71ed384196ea0c008692533de94b08f57e5": {
+      "file": "6224c9f9dbbe23b9001fa342fb5db71ed384196ea0c008692533de94b08f57e5.wav",
+      "size": 710444,
+      "sha256": "35c40835c62bae68567ebebafdfad60a27a76128aa0eac156c824ac0ea6308e1",
+      "mobile": {
+        "file": "6224c9f9dbbe23b9001fa342fb5db71ed384196ea0c008692533de94b08f57e5.mp3",
+        "size": 89373,
+        "sha256": "f99c76b410726a6373811bee5c75eeccc9e118b676552b0fb2fcc6e491a47ca7"
+      },
+      "storyId": "fox",
+      "language": "en",
+      "paragraph": 0
+    },
+    "8121bb6914fb90ea43ac12458acebd3e864b90a7aa7ff2e5cb7c4f43d4174699": {
+      "file": "8121bb6914fb90ea43ac12458acebd3e864b90a7aa7ff2e5cb7c4f43d4174699.wav",
+      "size": 764204,
+      "sha256": "092796ec3415754a4b02531a224145365eef2a8e2f909ed9255f0f9c0fe757eb",
+      "mobile": {
+        "file": "8121bb6914fb90ea43ac12458acebd3e864b90a7aa7ff2e5cb7c4f43d4174699.mp3",
+        "size": 96141,
+        "sha256": "a03e310b202dd56d4f7ffd4b421eafdc86f9a315e1f56ba925f036d18a796959"
+      },
+      "storyId": "fable-repair-boat",
+      "language": "en",
+      "paragraph": 1
+    },
+    "f8e2311c29d6e6b792f2f9965f0ca61fa65c3fb8d35c0e25c110f27162cf61f1": {
+      "file": "f8e2311c29d6e6b792f2f9965f0ca61fa65c3fb8d35c0e25c110f27162cf61f1.wav",
+      "size": 771884,
+      "sha256": "745691e5f64e2b3c58b698eb6cb6c1fbaea0fd22ced5505b0e08707d7f981e44",
+      "mobile": {
+        "file": "f8e2311c29d6e6b792f2f9965f0ca61fa65c3fb8d35c0e25c110f27162cf61f1.mp3",
+        "size": 97005,
+        "sha256": "e188b98bb79cb19c6292f2042328b9f799c6192af50233151635b0e128a1c8ab"
+      },
+      "storyId": "fable-paper-drum",
+      "language": "en",
+      "paragraph": 2
+    },
+    "1391557731c24f3874df574038b97fbc4e143324d406b12747f8412b2580439f": {
+      "file": "1391557731c24f3874df574038b97fbc4e143324d406b12747f8412b2580439f.wav",
+      "size": 798764,
+      "sha256": "e72e13360d2c87a8771d2be2ea7901936ade3544883f48ab238012ef8ff1df6b",
+      "mobile": {
+        "file": "1391557731c24f3874df574038b97fbc4e143324d406b12747f8412b2580439f.mp3",
+        "size": 100461,
+        "sha256": "6c1acda0b63d593544b10dc353fd09d6e042678045f276f4bc12a43a3cbfddab"
+      },
+      "storyId": "whale",
+      "language": "en",
+      "paragraph": 4
+    },
+    "e0cfa72986f374ccbace33166fa7c88a168cc50b532139d48729979be5f11790": {
+      "file": "e0cfa72986f374ccbace33166fa7c88a168cc50b532139d48729979be5f11790.wav",
+      "size": 814124,
+      "sha256": "cb00139c8d8aff59bf6561552ab5db66466e7d66f9ffcdd164d94f944f771d06",
+      "mobile": {
+        "file": "e0cfa72986f374ccbace33166fa7c88a168cc50b532139d48729979be5f11790.mp3",
+        "size": 102333,
+        "sha256": "aa988140ce752814a2c7f276bfa30c7219a4f8d72ab4424a712f6978be296754"
+      },
+      "storyId": "fable-repair-boat",
+      "language": "en",
+      "paragraph": 2
+    },
+    "3ca3fbb526a5d9010cbe7b70ae6fa162efe1083b8338253bcfb2e6b9d3462c79": {
+      "file": "3ca3fbb526a5d9010cbe7b70ae6fa162efe1083b8338253bcfb2e6b9d3462c79.wav",
+      "size": 833324,
+      "sha256": "82a86bca1b9468553658c362d96293a885b94bccf7ac55c0394d3e8a208b0e21",
+      "mobile": {
+        "file": "3ca3fbb526a5d9010cbe7b70ae6fa162efe1083b8338253bcfb2e6b9d3462c79.mp3",
+        "size": 104781,
+        "sha256": "971e765f5fa1b9523380a69338db2215097736fc36f05ece90c6a088c531d2af"
+      },
+      "storyId": "fable-blue-seat",
+      "language": "en",
+      "paragraph": 1
+    },
+    "e92aff392498e75c13d592953d49a9139dd37d045be1f28cae6699fc74566cee": {
+      "file": "e92aff392498e75c13d592953d49a9139dd37d045be1f28cae6699fc74566cee.wav",
+      "size": 652844,
+      "sha256": "b2b9895913a95b7409ce9dfb7d8c6dd964e5be0f83f3d3b69671e16b11f0c1ad",
+      "mobile": {
+        "file": "e92aff392498e75c13d592953d49a9139dd37d045be1f28cae6699fc74566cee.mp3",
+        "size": 82173,
+        "sha256": "4a7fafc89f26f706a75287ef539d7560c9c7b7e5d969856d4e18392d2ee78e76"
+      },
+      "storyId": "paper",
+      "language": "en",
+      "paragraph": 1
+    },
+    "36594c9e15cf598954b02c68c80b78d804716aeb19817cfaf1e8e1a3ac9a8ef9": {
+      "file": "36594c9e15cf598954b02c68c80b78d804716aeb19817cfaf1e8e1a3ac9a8ef9.wav",
+      "size": 695084,
+      "sha256": "6c0721c1e2788dda6923d90fe2437a1edd2a51c9742c494fa1e7275096e81d71",
+      "mobile": {
+        "file": "36594c9e15cf598954b02c68c80b78d804716aeb19817cfaf1e8e1a3ac9a8ef9.mp3",
+        "size": 87501,
+        "sha256": "855ba3aecd90f4ef8e530d15ed8bdc7da77d7739ec4d58d5b975bd2c2cef539f"
+      },
+      "storyId": "fable-floating-egg",
+      "language": "en",
+      "paragraph": 1
+    },
+    "a05d884a52477e0cafd77d6f192565fef1661fbef1d07b6bc9925cf74e076462": {
+      "file": "a05d884a52477e0cafd77d6f192565fef1661fbef1d07b6bc9925cf74e076462.wav",
+      "size": 733484,
+      "sha256": "b64cdd0f87634cf05c8e237e5419e69760c0c267d1cfed4bda40cb12b73e23bc",
+      "mobile": {
+        "file": "a05d884a52477e0cafd77d6f192565fef1661fbef1d07b6bc9925cf74e076462.mp3",
+        "size": 92253,
+        "sha256": "5e7bc01eac0fa70de55685266b9a53ea3f0c04272aa3e7978ee2e4418f066789"
+      },
+      "storyId": "fable-unsigned-tile",
+      "language": "en",
+      "paragraph": 1
+    },
+    "aef3d1251a9514ff89b3e4c24a1b8d5176b7d808ee3469d0c610ecebaee2d495": {
+      "file": "aef3d1251a9514ff89b3e4c24a1b8d5176b7d808ee3469d0c610ecebaee2d495.wav",
+      "size": 833324,
+      "sha256": "e8cf85964346a280386b56f8f4bea1ec8337f79104cd2672a3d3d912ee830451",
+      "mobile": {
+        "file": "aef3d1251a9514ff89b3e4c24a1b8d5176b7d808ee3469d0c610ecebaee2d495.mp3",
+        "size": 104781,
+        "sha256": "3b96b9af0d456c1c4a7c02163a5272acdc8d78016623dc96173c5be5d678ac9f"
+      },
+      "storyId": "fable-fallen-tree",
+      "language": "en",
+      "paragraph": 1
+    },
+    "971d34cef28bfa6ca7d012db32bd5ca7e32d7bf03cc9dd537a822d1fb05aea1a": {
+      "file": "971d34cef28bfa6ca7d012db32bd5ca7e32d7bf03cc9dd537a822d1fb05aea1a.wav",
+      "size": 841004,
+      "sha256": "2ad6cfb625c5955e41ed32d6651521cb88c08e0f7813cf1224d7ae9d8e50169d",
+      "mobile": {
+        "file": "971d34cef28bfa6ca7d012db32bd5ca7e32d7bf03cc9dd537a822d1fb05aea1a.mp3",
+        "size": 105645,
+        "sha256": "d98ff9679fa8b5845824198495ac3be11e8e7a7ecf19dbaf71a8d612b9b2e284"
+      },
+      "storyId": "fable-blue-seat",
+      "language": "en",
+      "paragraph": 0
+    },
+    "842d0c30a0bf47a0a983b2c8b642d22754ee60916644aa14d5e13f7568044163": {
+      "file": "842d0c30a0bf47a0a983b2c8b642d22754ee60916644aa14d5e13f7568044163.wav",
+      "size": 883244,
+      "sha256": "8948d739316cd32e4bb0ee91b845b029d985f8f495df3c518c000fb0a5cf2a1f",
+      "mobile": {
+        "file": "842d0c30a0bf47a0a983b2c8b642d22754ee60916644aa14d5e13f7568044163.mp3",
+        "size": 110973,
+        "sha256": "53ad6c8891d5a16827b5786439e36740b9c922f9ee7a3e9b8770ae1dab5df60b"
+      },
+      "storyId": "silk-road",
+      "language": "en",
+      "paragraph": 2
+    },
+    "6d3674fe5b3c576a2343ecf7931199224c64a267790b0505c3bd61e5ef2a9599": {
+      "file": "6d3674fe5b3c576a2343ecf7931199224c64a267790b0505c3bd61e5ef2a9599.wav",
+      "size": 917804,
+      "sha256": "f5325541fe8e7d277813ad39ea11f1e71753f2431f1fde19d55984660b4387e0",
+      "mobile": {
+        "file": "6d3674fe5b3c576a2343ecf7931199224c64a267790b0505c3bd61e5ef2a9599.mp3",
+        "size": 115293,
+        "sha256": "7adeaabf6f56e24c77dca2566482b7a1ba6221bff6962fae5f90d8b14d1a0674"
+      },
+      "storyId": "fable-pine-cones",
+      "language": "en",
+      "paragraph": 1
+    },
+    "4e78a0662e431a2836409803800c4e7cec9215d52fc9fefa9a76ad400187bb54": {
+      "file": "4e78a0662e431a2836409803800c4e7cec9215d52fc9fefa9a76ad400187bb54.wav",
+      "size": 1059884,
+      "sha256": "e398efb7eb83484e0e4afd8933b35950d3d9c82d3d6e6670d52a8fb7192e12e1",
+      "mobile": {
+        "file": "4e78a0662e431a2836409803800c4e7cec9215d52fc9fefa9a76ad400187bb54.mp3",
+        "size": 133005,
+        "sha256": "269ef43a9bfe334271bce8688b7ce376c76bb344fb53df1ba28508600d2981e2"
+      },
+      "storyId": "silk-road",
+      "language": "en",
+      "paragraph": 4
+    },
+    "387633f38d456eca33e07994f49a6b8763f661eeec79f646973bada92b375d35": {
+      "file": "387633f38d456eca33e07994f49a6b8763f661eeec79f646973bada92b375d35.wav",
+      "size": 737324,
+      "sha256": "3299831934734cddcf22d0861f453396f80a27eaf43ec3f106f83799432b0da7",
+      "mobile": {
+        "file": "387633f38d456eca33e07994f49a6b8763f661eeec79f646973bada92b375d35.mp3",
+        "size": 92685,
+        "sha256": "018d121d2b3c339dd8cb9694b8dcdc125c1960252ef9e9f8829602003ab43df6"
+      },
+      "storyId": "fable-three-names",
+      "language": "en",
+      "paragraph": 2
+    },
+    "7174afed250a7e85fab27fe612af077d4711320c9d3023ac5d434ea436463275": {
+      "file": "7174afed250a7e85fab27fe612af077d4711320c9d3023ac5d434ea436463275.wav",
+      "size": 756524,
+      "sha256": "20d0b3008795f881f049e8d729809ae58aaecdd698b45ae9f7241cb84934269f",
+      "mobile": {
+        "file": "7174afed250a7e85fab27fe612af077d4711320c9d3023ac5d434ea436463275.mp3",
+        "size": 95133,
+        "sha256": "ac5a6a2ea7b93c5a6c872313498a1aa3904438b08dd142e784872fe28011ad92"
+      },
+      "storyId": "fable-blue-seat",
+      "language": "en",
+      "paragraph": 2
+    },
+    "42a15f9e41fe39761220f1cbf0c83f7bfad78983fef72722bb600474441dcbde": {
+      "file": "42a15f9e41fe39761220f1cbf0c83f7bfad78983fef72722bb600474441dcbde.wav",
+      "size": 764204,
+      "sha256": "97979ed8dff0e1409966069f6ff114fd2a85b0f343638c4987899b26a82f335f",
+      "mobile": {
+        "file": "42a15f9e41fe39761220f1cbf0c83f7bfad78983fef72722bb600474441dcbde.mp3",
+        "size": 96141,
+        "sha256": "4020edb8dc279cdbff01137eead349d0b276d11e3cf408fa1dfb458a5cd2752a"
+      },
+      "storyId": "fable-turning-bridge",
+      "language": "en",
+      "paragraph": 1
+    },
+    "1fec86e04a97dafee5c6aee2c80c9dce88413e95c9bc9edbdc250cf168d1f272": {
+      "file": "1fec86e04a97dafee5c6aee2c80c9dce88413e95c9bc9edbdc250cf168d1f272.wav",
+      "size": 768044,
+      "sha256": "b0f7043f5b70da747c95529c778caec7f1e58d9fe37f20dd89832b4255262de9",
+      "mobile": {
+        "file": "1fec86e04a97dafee5c6aee2c80c9dce88413e95c9bc9edbdc250cf168d1f272.mp3",
+        "size": 96573,
+        "sha256": "0976e03d4b451e7f0cecbc59c13622509362faef19451dd3150cf4058f16d176"
+      },
+      "storyId": "fable-two-soups",
+      "language": "en",
+      "paragraph": 2
+    },
+    "2721b41c0b248badf9e1bc216263ffa369437d6b56492e48b84914f8ec0e32d6": {
+      "file": "2721b41c0b248badf9e1bc216263ffa369437d6b56492e48b84914f8ec0e32d6.wav",
+      "size": 814124,
+      "sha256": "c64d3bc98ac28d08c5b02c96219424570c2b92cd8a2aff7110fd7553b0290672",
+      "mobile": {
+        "file": "2721b41c0b248badf9e1bc216263ffa369437d6b56492e48b84914f8ec0e32d6.mp3",
+        "size": 102333,
+        "sha256": "97540f40cf56e63565609574895103e1e0290be940f6dd210d9ef5956be56490"
+      },
+      "storyId": "fable-three-names",
+      "language": "en",
+      "paragraph": 1
+    },
+    "8caf54d0fdf23a12d13e4bc35fd54c4306985ea0f45c9d0baf7b955d36f88237": {
+      "file": "8caf54d0fdf23a12d13e4bc35fd54c4306985ea0f45c9d0baf7b955d36f88237.wav",
+      "size": 883244,
+      "sha256": "ecbd9295241911956e4640ad5b2362f3d232b67a2743fc3b6f440800f2cc91ad",
+      "mobile": {
+        "file": "8caf54d0fdf23a12d13e4bc35fd54c4306985ea0f45c9d0baf7b955d36f88237.mp3",
+        "size": 110973,
+        "sha256": "1f46db88c1c0d018856e7421fc5b19dcbab652f3cbf78d29a2088a2fdf4e6365"
+      },
+      "storyId": "fable-floating-egg",
+      "language": "en",
+      "paragraph": 0
+    },
+    "9cddb529bc16214d0d0c6fb5ccfb33cb1f49008ba34391c55959cefda59c5410": {
+      "file": "9cddb529bc16214d0d0c6fb5ccfb33cb1f49008ba34391c55959cefda59c5410.wav",
+      "size": 933164,
+      "sha256": "362bff8f5eb8930645326aac323905133af1be640d985a5c5ca294b0bd007a60",
+      "mobile": {
+        "file": "9cddb529bc16214d0d0c6fb5ccfb33cb1f49008ba34391c55959cefda59c5410.mp3",
+        "size": 117165,
+        "sha256": "e59d42dbacedf40cfa978e3fddd86a3f73736a8698cd118b9600ae892494b93a"
+      },
+      "storyId": "paper",
+      "language": "en",
+      "paragraph": 4
+    },
+    "0d3f309b787fbd3207e7cb7e3338221266fbbe4ea06eaac43c139c7dab5c89cf": {
+      "file": "0d3f309b787fbd3207e7cb7e3338221266fbbe4ea06eaac43c139c7dab5c89cf.wav",
+      "size": 1194284,
+      "sha256": "61416cb1e2a6d5c6eaa73d1b4eb2bf90a99812829bb2889a47f9c966b84e1b82",
+      "mobile": {
+        "file": "0d3f309b787fbd3207e7cb7e3338221266fbbe4ea06eaac43c139c7dab5c89cf.mp3",
+        "size": 149853,
+        "sha256": "ff8a89975eca88b6e70d9b2791c49ed870c1d3e8ad03faff8cfda37c8d0274e2"
+      },
+      "storyId": "fable-hello-table",
+      "language": "en",
+      "paragraph": 1
+    },
+    "932ed02eaa404d2ac763af5ebf62b90afa14d30e0549be3bf976c18284803e3d": {
+      "file": "932ed02eaa404d2ac763af5ebf62b90afa14d30e0549be3bf976c18284803e3d.wav",
+      "size": 679724,
+      "sha256": "db1913818f8062d1c14038c7d7dc89b9ce8adf23522d44171a728b42a9750eba",
+      "mobile": {
+        "file": "932ed02eaa404d2ac763af5ebf62b90afa14d30e0549be3bf976c18284803e3d.mp3",
+        "size": 85485,
+        "sha256": "2c736585459efbe3fc3a6fb20ba993629e37fe1c7418830d41771da1e9c84d0b"
+      },
+      "storyId": "fable-pine-cones",
+      "language": "en",
+      "paragraph": 2
+    },
+    "e416b6b1e24bbeb4bfc9ddc7a01190714dadccf70d38cd6ea057c59a8a387450": {
+      "file": "e416b6b1e24bbeb4bfc9ddc7a01190714dadccf70d38cd6ea057c59a8a387450.wav",
+      "size": 729644,
+      "sha256": "7f6f1bcef672a3bbcdff226ed0fb2a4ee17555b0643480850929b7af6d8265aa",
+      "mobile": {
+        "file": "e416b6b1e24bbeb4bfc9ddc7a01190714dadccf70d38cd6ea057c59a8a387450.mp3",
+        "size": 91821,
+        "sha256": "b44e02c5eb7b2f8840fcdfd6899d585b7b8f63be457def155151b4a58a01df65"
+      },
+      "storyId": "fable-turning-bridge",
+      "language": "en",
+      "paragraph": 0
+    },
+    "64548becfcb03ec957f729a513be39cbe515a8c5d5381231e24999d86ebe44f2": {
+      "file": "64548becfcb03ec957f729a513be39cbe515a8c5d5381231e24999d86ebe44f2.wav",
+      "size": 783404,
+      "sha256": "93f6787a7931333411f5b154a9cbbb842961873b9ce6edd0f05ebd91179e4028",
+      "mobile": {
+        "file": "64548becfcb03ec957f729a513be39cbe515a8c5d5381231e24999d86ebe44f2.mp3",
+        "size": 98445,
+        "sha256": "eea2411b3de73af494339afa7f4c1394f80528446b43dc85d0b92bd856144669"
+      },
+      "storyId": "fable-turning-bridge",
+      "language": "en",
+      "paragraph": 2
+    },
+    "4338018a8b5ce7889e8df0e9e899fd1aa9f5037d89b3287a5672b70982eaa415": {
+      "file": "4338018a8b5ce7889e8df0e9e899fd1aa9f5037d89b3287a5672b70982eaa415.wav",
+      "size": 864044,
+      "sha256": "30e59fcc73890ed58aafc4123da687acd2326d49c046e4dd8f4f13062a02ba65",
+      "mobile": {
+        "file": "4338018a8b5ce7889e8df0e9e899fd1aa9f5037d89b3287a5672b70982eaa415.mp3",
+        "size": 108525,
+        "sha256": "3d62465e9162a4da81e6e34c21026fbcac1a4225ce2cab6a2dd74b872fdbfb2c"
+      },
+      "storyId": "fable-new-window-print",
+      "language": "en",
+      "paragraph": 1
+    },
+    "1997ac8ebcb3f5b0cc6079f967732fbad1fb3237d587ebb68705186ff4e0a277": {
+      "file": "1997ac8ebcb3f5b0cc6079f967732fbad1fb3237d587ebb68705186ff4e0a277.wav",
+      "size": 956204,
+      "sha256": "82e49335b34bc214708de443d6b25ff9241925869496e89461672a5a69311003",
+      "mobile": {
+        "file": "1997ac8ebcb3f5b0cc6079f967732fbad1fb3237d587ebb68705186ff4e0a277.mp3",
+        "size": 120045,
+        "sha256": "5f28d9c9036738a239c38bf1e6d10d24b56e97c4c82787c4a167bfc991fa5405"
+      },
+      "storyId": "hello-world",
+      "language": "en",
+      "paragraph": 3
+    },
+    "569788dfa0223f765ce9ca3c6004298b118e5d3b9eee60c7d8b39dfab8a0436b": {
+      "file": "569788dfa0223f765ce9ca3c6004298b118e5d3b9eee60c7d8b39dfab8a0436b.wav",
+      "size": 998444,
+      "sha256": "0c1949e12356b6121e858235254e40d19127a2f51a8fafdb68832cca8ed6d19a",
+      "mobile": {
+        "file": "569788dfa0223f765ce9ca3c6004298b118e5d3b9eee60c7d8b39dfab8a0436b.mp3",
+        "size": 125373,
+        "sha256": "aa17b1415d35e5306bc347bf0311515e0f29f503deb27732573ba3de46dbf335"
+      },
+      "storyId": "paper",
+      "language": "en",
+      "paragraph": 2
+    },
+    "2334c25921e3baeb851fe59b4f91c40692c1bb7df85612798244275279b0bf44": {
+      "file": "2334c25921e3baeb851fe59b4f91c40692c1bb7df85612798244275279b0bf44.wav",
+      "size": 1025324,
+      "sha256": "09d353a864c60e9437e0750bc94a79a05e28d327bed67d3c1516b52cdcfd5011",
+      "mobile": {
+        "file": "2334c25921e3baeb851fe59b4f91c40692c1bb7df85612798244275279b0bf44.mp3",
+        "size": 128685,
+        "sha256": "ca5ec002a876a409bddeacc550368afff15f040fed93da2fa3aa56d17b4a5c6d"
+      },
+      "storyId": "hello-world",
+      "language": "en",
+      "paragraph": 1
+    },
+    "d9f746dd9500a9c4c60fa6e9e7bd7cf909ccba040b86588b39967f6d0b745c0f": {
+      "file": "d9f746dd9500a9c4c60fa6e9e7bd7cf909ccba040b86588b39967f6d0b745c0f.wav",
+      "size": 1044524,
+      "sha256": "97ce81153fb64937cf9b3fd1ec43664f6050d15e8ddf689281dc7ea238c965dc",
+      "mobile": {
+        "file": "d9f746dd9500a9c4c60fa6e9e7bd7cf909ccba040b86588b39967f6d0b745c0f.mp3",
+        "size": 131133,
+        "sha256": "f26facfc3baf313d5057640724d761de36200238dcf05fe02f3e390e616ddb5a"
+      },
+      "storyId": "fable-pine-cones",
+      "language": "en",
+      "paragraph": 0
+    },
+    "366db7c44721da470aade3a461a5ba3e7f63e6c59772df60ac81f751a2fac9f3": {
+      "file": "366db7c44721da470aade3a461a5ba3e7f63e6c59772df60ac81f751a2fac9f3.wav",
+      "size": 775724,
+      "sha256": "65600f1c236adee5f2043883d8631ebf31086fa426c0d60bf53ad8ea99bce3ee",
+      "mobile": {
+        "file": "366db7c44721da470aade3a461a5ba3e7f63e6c59772df60ac81f751a2fac9f3.mp3",
+        "size": 97581,
+        "sha256": "28937f2ef783820f8ddc99aed422d6453e1bfb25e730451bb7306456fa50af49"
+      },
+      "storyId": "fable-paper-drum",
+      "language": "en",
+      "paragraph": 0
+    },
+    "92bbf235691cdeee66c57de72d10e3ac3027c201934c8776b0072f47dbc254e1": {
+      "file": "92bbf235691cdeee66c57de72d10e3ac3027c201934c8776b0072f47dbc254e1.wav",
+      "size": 833324,
+      "sha256": "b8a59f3a0c4b9d3125760b5d6609b4542d56acb0ea955cd1614284e42b1d1d4f",
+      "mobile": {
+        "file": "92bbf235691cdeee66c57de72d10e3ac3027c201934c8776b0072f47dbc254e1.mp3",
+        "size": 104781,
+        "sha256": "c7ea3169ca4e6c579b42ef38fc420c920ad5dafe00cb56f3e96f4ebff51c3559"
+      },
+      "storyId": "fable-two-soups",
+      "language": "en",
+      "paragraph": 1
+    },
+    "137d2b33b3866349ef9f04a2a4b5283408658e51be842bab941d34fbe9eed8aa": {
+      "file": "137d2b33b3866349ef9f04a2a4b5283408658e51be842bab941d34fbe9eed8aa.wav",
+      "size": 864044,
+      "sha256": "cc00e3945288e8fd699f55cb0d4927c524a5d5246ff94977f0319859b7ab3fa5",
+      "mobile": {
+        "file": "137d2b33b3866349ef9f04a2a4b5283408658e51be842bab941d34fbe9eed8aa.mp3",
+        "size": 108525,
+        "sha256": "8e4d37d1bdb0866aadcc3265d580d39123d6311643ce6fc706cc1611a9d08e82"
+      },
+      "storyId": "fable-empty-chair",
+      "language": "en",
+      "paragraph": 1
+    },
+    "bf34472c8d30569ff72882e631ef8a8f3615f14887829316bf76e447dd03f93a": {
+      "file": "bf34472c8d30569ff72882e631ef8a8f3615f14887829316bf76e447dd03f93a.wav",
+      "size": 913964,
+      "sha256": "2b6e0d02faeb3af098f196e64976ef6af04005775b8b1389f9d97c6a4efbd4e3",
+      "mobile": {
+        "file": "bf34472c8d30569ff72882e631ef8a8f3615f14887829316bf76e447dd03f93a.mp3",
+        "size": 114861,
+        "sha256": "81fdeb0e904b6d9152d4fb4f856f04e3547a7b8934e07c5e118d3e86422dfb69"
+      },
+      "storyId": "fable-fallen-tree",
+      "language": "en",
+      "paragraph": 2
+    },
+    "87365dcf5305b07a4ee066e8cf181a5abd4182e1c31bc227e2f376c7d06399e2": {
+      "file": "87365dcf5305b07a4ee066e8cf181a5abd4182e1c31bc227e2f376c7d06399e2.wav",
+      "size": 925484,
+      "sha256": "5732f6ac1aed9ea386cfb15a23ab54f99d88ba1af46bc4032675aedecc9f7e1f",
+      "mobile": {
+        "file": "87365dcf5305b07a4ee066e8cf181a5abd4182e1c31bc227e2f376c7d06399e2.mp3",
+        "size": 116301,
+        "sha256": "d7eb0e0a4380607832361a17ad08bf527974fb48f934b0bbdff8cded83729686"
+      },
+      "storyId": "moon-science",
+      "language": "en",
+      "paragraph": 2
+    },
+    "ade64c2d6ebbe447d6ac2bba4318144983ca8d46477266a037443eea51730df1": {
+      "file": "ade64c2d6ebbe447d6ac2bba4318144983ca8d46477266a037443eea51730df1.wav",
+      "size": 1006124,
+      "sha256": "c3b7cfff123d30c461321167f2c9227f7d946190d99a1646fcd0457e124b3d7d",
+      "mobile": {
+        "file": "ade64c2d6ebbe447d6ac2bba4318144983ca8d46477266a037443eea51730df1.mp3",
+        "size": 126381,
+        "sha256": "0fe25001b3b115873639d8c28dbe9748502ca998fe8e4f5e13699ec3c939c61d"
+      },
+      "storyId": "fable-unsigned-tile",
+      "language": "en",
+      "paragraph": 0
+    },
+    "33def26b0a53da8db66bdde46fc80b603efafae98d3ac930dc17bb610a92e33a": {
+      "file": "33def26b0a53da8db66bdde46fc80b603efafae98d3ac930dc17bb610a92e33a.wav",
+      "size": 1009964,
+      "sha256": "45fe27c47a8f445bb594fb7a4a6a6c2fc7969fc571e3fcf1b3d4f17ebc92893f",
+      "mobile": {
+        "file": "33def26b0a53da8db66bdde46fc80b603efafae98d3ac930dc17bb610a92e33a.mp3",
+        "size": 126813,
+        "sha256": "d54aaa77c587e5bbab411b2329481c55e237479f90a45bc1c2e4972066a4e966"
+      },
+      "storyId": "fable-shadow-flag",
+      "language": "en",
+      "paragraph": 1
+    },
+    "b05883f3530f3e626a75857b0aca23f08cc4cbd011a03e1678ca3d0c47cb0b37": {
+      "file": "b05883f3530f3e626a75857b0aca23f08cc4cbd011a03e1678ca3d0c47cb0b37.wav",
+      "size": 1159724,
+      "sha256": "ee9f5769ae36567848f44c494fa043a90cd26845ba31605e2366897fd7562553",
+      "mobile": {
+        "file": "b05883f3530f3e626a75857b0aca23f08cc4cbd011a03e1678ca3d0c47cb0b37.mp3",
+        "size": 145533,
+        "sha256": "faf2b9a6a549b81db078201eb4db2d64d9324f948625d5b682f495f8c859cb61"
+      },
+      "storyId": "fable-paper-drum",
+      "language": "en",
+      "paragraph": 1
+    },
+    "216266be2eb5356373fb2ca8de60d96db6c81db8438ee80fdf1930f418a2955d": {
+      "file": "216266be2eb5356373fb2ca8de60d96db6c81db8438ee80fdf1930f418a2955d.wav",
+      "size": 745004,
+      "sha256": "759df83cbcb0b7d88dad65815c03998a5ebe9e62e1bf54457cd3bd4014498ddf",
+      "mobile": {
+        "file": "216266be2eb5356373fb2ca8de60d96db6c81db8438ee80fdf1930f418a2955d.mp3",
+        "size": 93693,
+        "sha256": "e43e2ad1946d6cc34c4433ca678dc2e0917365d04a539a4a7fabc91e2978f5e0"
+      },
+      "storyId": "fable-repair-boat",
+      "language": "en",
+      "paragraph": 0
+    },
+    "9bce186745954f8aa68b5833ab7a2ee42740dee50ca72854324e04e7243a183e": {
+      "file": "9bce186745954f8aa68b5833ab7a2ee42740dee50ca72854324e04e7243a183e.wav",
+      "size": 833324,
+      "sha256": "6a244bad02ec2622e4ef07e3a79d2f69db7f0f9c98fb80b88ffdecb6cf43217d",
+      "mobile": {
+        "file": "9bce186745954f8aa68b5833ab7a2ee42740dee50ca72854324e04e7243a183e.mp3",
+        "size": 104781,
+        "sha256": "ddffe3de1d51d7ec1f487592fe59d957df3a97c384bd0dd6a9d901a2a3a27bc6"
+      },
+      "storyId": "fable-new-window-print",
+      "language": "en",
+      "paragraph": 2
+    },
+    "fa55f7eac3629d6836afe46bf0a4b1226b90940c1971b63426be2dcd811a7b6b": {
+      "file": "fa55f7eac3629d6836afe46bf0a4b1226b90940c1971b63426be2dcd811a7b6b.wav",
+      "size": 867884,
+      "sha256": "9c5d5d3a14aa994ad3715afa3a6b10f9011567d5003748f85b50c9be1d1aa9ea",
+      "mobile": {
+        "file": "fa55f7eac3629d6836afe46bf0a4b1226b90940c1971b63426be2dcd811a7b6b.mp3",
+        "size": 109101,
+        "sha256": "e7e0eceb4d4f96ac28d58784ffcc332c83785d5622849129769dc0a6963ebd2d"
+      },
+      "storyId": "fable-fallen-tree",
+      "language": "en",
+      "paragraph": 0
+    },
+    "70a0267920cdc4830343b29b07abdee0be5d38801727e7d2ab5843f598f2d992": {
+      "file": "70a0267920cdc4830343b29b07abdee0be5d38801727e7d2ab5843f598f2d992.wav",
+      "size": 921644,
+      "sha256": "f10a7277f8a728dd7bdf0e6d956588ff157e98b3fa889aa89c639d48b697399a",
+      "mobile": {
+        "file": "70a0267920cdc4830343b29b07abdee0be5d38801727e7d2ab5843f598f2d992.mp3",
+        "size": 115725,
+        "sha256": "1055eaeb1dd1369c09e390ac8df293fa3ff40b7f8f9e118cde52c77a0646bd9a"
+      },
+      "storyId": "fable-two-soups",
+      "language": "en",
+      "paragraph": 0
+    },
+    "345f1235ce4b033a9517e6482904f4e079ffa612df781cf3fd48cecdf4be6e84": {
+      "file": "345f1235ce4b033a9517e6482904f4e079ffa612df781cf3fd48cecdf4be6e84.wav",
+      "size": 940844,
+      "sha256": "6a1d4ca7f87c03eef3a636140c0ca15137f9343e4d99348eafe43aac82d7b9d5",
+      "mobile": {
+        "file": "345f1235ce4b033a9517e6482904f4e079ffa612df781cf3fd48cecdf4be6e84.mp3",
+        "size": 118173,
+        "sha256": "020629c0841661c1354679dd821f9504bdff24cb391f1f6f56c3ad3ac1bf1a4e"
+      },
+      "storyId": "fable-new-window-print",
+      "language": "en",
+      "paragraph": 0
+    },
+    "d35a1ffc0e3602f018c362ae9ad3776d30b4d4b787c3405c8f10ed46fb548b48": {
+      "file": "d35a1ffc0e3602f018c362ae9ad3776d30b4d4b787c3405c8f10ed46fb548b48.wav",
+      "size": 983084,
+      "sha256": "de372c910e11d08a48ec3d433115c7449c1b62b6261a03a24d9e65bfbe5e4479",
+      "mobile": {
+        "file": "d35a1ffc0e3602f018c362ae9ad3776d30b4d4b787c3405c8f10ed46fb548b48.mp3",
+        "size": 123501,
+        "sha256": "0418259e8ba7729a80b0d921ad7a23416bd7c83f76dd072b7d998c5ef8997926"
+      },
+      "storyId": "fable-unsigned-tile",
+      "language": "en",
+      "paragraph": 2
+    },
+    "7b26a43cdfe9824cdc77b3252f8136cde909d133b363203f3b3583266194d68b": {
+      "file": "7b26a43cdfe9824cdc77b3252f8136cde909d133b363203f3b3583266194d68b.wav",
+      "size": 1033004,
+      "sha256": "dcec50ba75ad46b85d93004b38a68b61ee052e913c7966db9e18486cc6574807",
+      "mobile": {
+        "file": "7b26a43cdfe9824cdc77b3252f8136cde909d133b363203f3b3583266194d68b.mp3",
+        "size": 129693,
+        "sha256": "c65e623c01ae599f5525500a459ddd1e0975fed2ad06327bf72c015bd67b7773"
+      },
+      "storyId": "fable-shadow-flag",
+      "language": "en",
+      "paragraph": 2
+    },
+    "ab2939d0f77e33f08115e23fca3a6755adfde072cff296c318a579c50dfd3e30": {
+      "file": "ab2939d0f77e33f08115e23fca3a6755adfde072cff296c318a579c50dfd3e30.wav",
+      "size": 1040684,
+      "sha256": "f1f4975ab7e9b62105aee618b4100ad6cacbcf00eb46dcc6389f29907408b0af",
+      "mobile": {
+        "file": "ab2939d0f77e33f08115e23fca3a6755adfde072cff296c318a579c50dfd3e30.mp3",
+        "size": 130701,
+        "sha256": "3b2dd5fd29a0b293738eb276e68e692ae1bc87b24f9830e63af0d5b80398bbbc"
+      },
+      "storyId": "silk-road",
+      "language": "en",
+      "paragraph": 1
+    },
+    "5a6895605ee15f4832cedb2be78060b6a041b2982140df1151d69c7e82800afc": {
+      "file": "5a6895605ee15f4832cedb2be78060b6a041b2982140df1151d69c7e82800afc.wav",
+      "size": 837164,
+      "sha256": "2f61f4519a187d39cf96cadd8ef531d559aa36e1c12faf6aa39299760dc07e27",
+      "mobile": {
+        "file": "5a6895605ee15f4832cedb2be78060b6a041b2982140df1151d69c7e82800afc.mp3",
+        "size": 105213,
+        "sha256": "33310d3419c3d9c2320004462d4751683b693c80221511900f2f98bdc6f4587e"
+      },
+      "storyId": "fable-empty-chair",
+      "language": "en",
+      "paragraph": 0
+    },
+    "afac2569f544f121d790c21f7cba662f529a2c6b2afc8890213ae76867ae2159": {
+      "file": "afac2569f544f121d790c21f7cba662f529a2c6b2afc8890213ae76867ae2159.wav",
+      "size": 837164,
+      "sha256": "68b321313960b0cd8081e7868ea567c55667995a89eb630d44222f8f80709389",
+      "mobile": {
+        "file": "afac2569f544f121d790c21f7cba662f529a2c6b2afc8890213ae76867ae2159.mp3",
+        "size": 105213,
+        "sha256": "f719c2a2863d21993c67cf753ded8f469b2a0a9e2177e48b874f93dff8369a0a"
+      },
+      "storyId": "fable-hello-table",
+      "language": "en",
+      "paragraph": 3
+    },
+    "a91d13c7bfe1ca4e0b9d39ba55d19014f11248cb67c631021a861b0e6af269f0": {
+      "file": "a91d13c7bfe1ca4e0b9d39ba55d19014f11248cb67c631021a861b0e6af269f0.wav",
+      "size": 856364,
+      "sha256": "6d236665ef4f1b62cb03a35388bbc161fe2e460df1788db802d1ca6105af2a5f",
+      "mobile": {
+        "file": "a91d13c7bfe1ca4e0b9d39ba55d19014f11248cb67c631021a861b0e6af269f0.mp3",
+        "size": 107661,
+        "sha256": "9ffc594aeb28ae14cb284337ca7bb305e76c6bbf83f048f859b30aa3a22258f9"
+      },
+      "storyId": "fable-hello-table",
+      "language": "en",
+      "paragraph": 0
+    },
+    "a7bbd8420f9f1c266b15b87b98801495167517c12e039a57feda580aaa342b5b": {
+      "file": "a7bbd8420f9f1c266b15b87b98801495167517c12e039a57feda580aaa342b5b.wav",
+      "size": 1002284,
+      "sha256": "9d8f8a85068a82b4b326cf7d98c5576718970f7cdbfeeefe2460405433b6493e",
+      "mobile": {
+        "file": "a7bbd8420f9f1c266b15b87b98801495167517c12e039a57feda580aaa342b5b.mp3",
+        "size": 125805,
+        "sha256": "727e9a2c3a531bd7e285cb343e0bcaf4377709e240b42500200da7347e39f2f5"
+      },
+      "storyId": "fable-wooden-tally",
+      "language": "en",
+      "paragraph": 3
+    },
+    "1bf3a526e7e3ed2bb477652c2b1f521854bf834effad1a1d6bd876d6f12189af": {
+      "file": "1bf3a526e7e3ed2bb477652c2b1f521854bf834effad1a1d6bd876d6f12189af.wav",
+      "size": 1006124,
+      "sha256": "4959004305cf6fcf1b08c24af3137e55b554d6d4a0425f7f575735878ccc7f8d",
+      "mobile": {
+        "file": "1bf3a526e7e3ed2bb477652c2b1f521854bf834effad1a1d6bd876d6f12189af.mp3",
+        "size": 126381,
+        "sha256": "8b23a044b9e8b88e307d72ccf4dd87245414db76d7624abce26f4e322b167965"
+      },
+      "storyId": "fable-shadow-flag",
+      "language": "en",
+      "paragraph": 0
+    },
+    "a7c02021f028ce59a0543c71dae0eec953a49b5fad5294f4acd58640585ae684": {
+      "file": "a7c02021f028ce59a0543c71dae0eec953a49b5fad5294f4acd58640585ae684.wav",
+      "size": 1048364,
+      "sha256": "bcd8523f329e4ade8fdf776e9811c71d3f793eecfb276ff6670d467880394473",
+      "mobile": {
+        "file": "a7c02021f028ce59a0543c71dae0eec953a49b5fad5294f4acd58640585ae684.mp3",
+        "size": 131565,
+        "sha256": "0014b408df540fa468caa2ed22dcd52bcdb22b31316a47aadb7b7305adf6ba2f"
+      },
+      "storyId": "fable-hello-table",
+      "language": "en",
+      "paragraph": 2
+    },
+    "f2c4fb9980443808d57b4c872060960c6625073970cc16cd6344a75241374726": {
+      "file": "f2c4fb9980443808d57b4c872060960c6625073970cc16cd6344a75241374726.wav",
+      "size": 1048364,
+      "sha256": "a6be7221bcecffb3f13ff573103792d9d9e5be6bc09a2fa15322969ba9fcae50",
+      "mobile": {
+        "file": "f2c4fb9980443808d57b4c872060960c6625073970cc16cd6344a75241374726.mp3",
+        "size": 131565,
+        "sha256": "3132467a0e8058567e108ff4efd5b5ff8ea6b73f74b6b6470d5bbf64ca5eafb2"
+      },
+      "storyId": "fable-unfinished-quilt",
+      "language": "en",
+      "paragraph": 3
+    },
+    "cb23b12c288b484618aaa543d366b2bf91aaa4fad4221fcaecdc6de1db9239ee": {
+      "file": "cb23b12c288b484618aaa543d366b2bf91aaa4fad4221fcaecdc6de1db9239ee.wav",
+      "size": 1217324,
+      "sha256": "4884c0f085a37a9e025469a56f08fa3902e3946958b365134f9e738f0ddac3c8",
+      "mobile": {
+        "file": "cb23b12c288b484618aaa543d366b2bf91aaa4fad4221fcaecdc6de1db9239ee.mp3",
+        "size": 152733,
+        "sha256": "b082e77aea9927d8541c1c0eec0923ce56a544d156084a44225c01da5878d143"
+      },
+      "storyId": "fable-shadow-flag",
+      "language": "en",
+      "paragraph": 3
+    },
+    "64dea094d04d40516362c335dd82eacf60d80915fa78752526b9339c7f366841": {
+      "file": "64dea094d04d40516362c335dd82eacf60d80915fa78752526b9339c7f366841.wav",
+      "size": 913964,
+      "sha256": "ac85c98e3d90a2d073b1e687dfd5c48771887124acd18395c336485b6e73f2be",
+      "mobile": {
+        "file": "64dea094d04d40516362c335dd82eacf60d80915fa78752526b9339c7f366841.mp3",
+        "size": 114861,
+        "sha256": "de9a01aaf38a140eb0ad9f7c55c1935f6c1c12bf858eb5f8c46a211a54e50552"
+      },
+      "storyId": "fable-wooden-tally",
+      "language": "en",
+      "paragraph": 2
+    },
+    "dae75d2f08056e7491676ddf37d55efc1d6104be0052367a20af5722814fb8bb": {
+      "file": "dae75d2f08056e7491676ddf37d55efc1d6104be0052367a20af5722814fb8bb.wav",
+      "size": 998444,
+      "sha256": "3bd2c7d0811e177379faae1f68c7bc55dcd958c7dd53e6355328f69be3915f94",
+      "mobile": {
+        "file": "dae75d2f08056e7491676ddf37d55efc1d6104be0052367a20af5722814fb8bb.mp3",
+        "size": 125373,
+        "sha256": "6fa09e33cda095cc41af647317b2410afb0a8619fb00989661af4cf730d7d040"
+      },
+      "storyId": "fable-wooden-tally",
+      "language": "en",
+      "paragraph": 1
+    },
+    "c69ec8975394bb74303bc040aad9d73e4fb2f8ced2ef69eea159860a1b440ebf": {
+      "file": "c69ec8975394bb74303bc040aad9d73e4fb2f8ced2ef69eea159860a1b440ebf.wav",
+      "size": 1044524,
+      "sha256": "3a2c2ca73d8c8b56025eb583bd01dbe1c00722618e67b2018181f83ff97bb471",
+      "mobile": {
+        "file": "c69ec8975394bb74303bc040aad9d73e4fb2f8ced2ef69eea159860a1b440ebf.mp3",
+        "size": 131133,
+        "sha256": "b3dea3f38146a220228796ebe71af92a3aa1a59761bb1f19655cf92454b422cc"
+      },
+      "storyId": "fable-unfinished-quilt",
+      "language": "en",
+      "paragraph": 0
+    },
+    "294a4cb85b24e07f880cd83306ec46f94c2b7ff56826817a1a4a3229d3ed5d92": {
+      "file": "294a4cb85b24e07f880cd83306ec46f94c2b7ff56826817a1a4a3229d3ed5d92.wav",
+      "size": 1132844,
+      "sha256": "490da266399d5fbbd1e795abdd587e64fdcc0e31c0bc3eaaa856b1ca20cab149",
+      "mobile": {
+        "file": "294a4cb85b24e07f880cd83306ec46f94c2b7ff56826817a1a4a3229d3ed5d92.mp3",
+        "size": 142221,
+        "sha256": "fb4530f542c679b7510bf129eb5af7f1addec337b5b6d300c1fcf9cada5a276e"
+      },
+      "storyId": "fable-wooden-tally",
+      "language": "en",
+      "paragraph": 0
+    },
+    "e9a97790296f6020b10e0f0afcb6167adcbccacf37f51cb51d7fdbf4d15af8f0": {
+      "file": "e9a97790296f6020b10e0f0afcb6167adcbccacf37f51cb51d7fdbf4d15af8f0.wav",
+      "size": 1190444,
+      "sha256": "a17cb4823f563855ec7f03f9715c44565b27557e7e8a1d9e075f57f7a1b190c2",
+      "mobile": {
+        "file": "e9a97790296f6020b10e0f0afcb6167adcbccacf37f51cb51d7fdbf4d15af8f0.mp3",
+        "size": 149421,
+        "sha256": "8f235d126e3e40bea00dbbb13288e315aded1e95f124b4a3567177c9925f7cac"
+      },
+      "storyId": "fable-unfinished-quilt",
+      "language": "en",
+      "paragraph": 1
+    },
+    "d348c66043e958e7207f784b123cb0c92b01365dae409a5f0de34979044597e1": {
+      "file": "d348c66043e958e7207f784b123cb0c92b01365dae409a5f0de34979044597e1.wav",
+      "size": 1228844,
+      "sha256": "5e80ccdc7eb53604982512dbff5159b11d00bbb7302e75fa377c9aeefe7c3f49",
+      "mobile": {
+        "file": "d348c66043e958e7207f784b123cb0c92b01365dae409a5f0de34979044597e1.mp3",
+        "size": 154173,
+        "sha256": "01fd754b9b39e706c9a8168b9ea81cd5049acdbc391ea524d463106a101f0e84"
+      },
+      "storyId": "fable-unfinished-quilt",
+      "language": "en",
+      "paragraph": 2
+    }
+  }
+}

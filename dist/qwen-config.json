@@ -1,0 +1,9 @@
+{
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+  "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+  "voices": {"zh": "Vivian", "en": "Vivian"},
+  "instructions": {
+    "zh": "用温暖、自然、轻柔的语气讲儿童故事。保持清晰的发音和自然的句间停顿，不要夸张表演，也不要耳语。",
+    "en": "Tell this children's story in a warm, gentle and natural voice. Speak clearly with natural pauses. Avoid exaggerated acting or whispering."
+  }
+}

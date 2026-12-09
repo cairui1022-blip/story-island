@@ -1,0 +1,44 @@
+{
+  "schema": 2,
+  "id": "vosk-cn-0.22-browser-v2",
+  "name": "vosk-model-small-cn-0.22",
+  "language": "zh-CN",
+  "archiveFormat": "tar.gz",
+  "directoryMode": "0755",
+  "size": 43846654,
+  "sha256": "b59a7a7228c60464ef92a750cebc8e45b3c93f794d7aa8adb97a083ee0875ad3",
+  "source": "https://alphacephei.com/vosk/models/vosk-model-small-cn-0.22.zip",
+  "sourceSha256": "3af8b0e7e0f835ae9d414ce5df580237a3cfb08d586c9fbbb0f7ff29ad5b14ba",
+  "files": [
+    {
+      "name": "cn-0.22-v2-0.bin",
+      "size": 8388608,
+      "sha256": "14463c3bb3d4f6c1e2750b1ad5d9966f863a0b6365b2d8bbaac15e51e318eeab"
+    },
+    {
+      "name": "cn-0.22-v2-1.bin",
+      "size": 8388608,
+      "sha256": "21eabfda5b8631f60ffba460218533a31b011e8f28bc6356808ff44db180efd0"
+    },
+    {
+      "name": "cn-0.22-v2-2.bin",
+      "size": 8388608,
+      "sha256": "0248c188564132898b051799fa04bcce34b83fab4b7be8c21f671722bac8b8d3"
+    },
+    {
+      "name": "cn-0.22-v2-3.bin",
+      "size": 8388608,
+      "sha256": "d8fd3860de5834bf12cad827fd356be09cd02f8be630cd816bc87c3e8fc21458"
+    },
+    {
+      "name": "cn-0.22-v2-4.bin",
+      "size": 8388608,
+      "sha256": "d41460a976442cc6181469b3102cda8895115936471077a8a4fb5283071eefa4"
+    },
+    {
+      "name": "cn-0.22-v2-5.bin",
+      "size": 1903614,
+      "sha256": "f0192e93c3e75a3550134b5f5ee30246787842aac5bc9ff2c9a1202d1b9ecf2a"
+    }
+  ]
+}

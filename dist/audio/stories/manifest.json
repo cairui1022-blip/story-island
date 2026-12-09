@@ -1,0 +1,1096 @@
+{
+  "model": "hexgrad/Kokoro-82M-v1.1-zh",
+  "revision": "kokoro-v1.1-zh-int8-r1",
+  "voices": {
+    "zh": "zf_001",
+    "en": "af_maple"
+  },
+  "instructions": {
+    "zh": "sid=3 speed=0.93",
+    "en": "sid=0 speed=0.95"
+  },
+  "schema": 1,
+  "status": "ready",
+  "entries": {
+    "f57746932a85947f9bc63c551551cf75e4d58e4baaa721199856999d04b2a814": {
+      "file": "f57746932a85947f9bc63c551551cf75e4d58e4baaa721199856999d04b2a814.mp3",
+      "size": 109532,
+      "sha256": "d99e4ee072ffccf621ba18ad734280763b815c4704a8ae8cbb789bba36713105",
+      "storyId": "fable-clay-bell",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 18.16
+    },
+    "187c648f2506effdf0611a71e380559e8cebebd8777f8ef17cfad6630e6aacad": {
+      "file": "187c648f2506effdf0611a71e380559e8cebebd8777f8ef17cfad6630e6aacad.mp3",
+      "size": 102476,
+      "sha256": "6e40bb31f3160069c2ce7b864d07ccf0bfa59856151ea115d563f4bd1e072f96",
+      "storyId": "fable-clay-bell",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 16.98
+    },
+    "202a724580121165345cc6075459128f70f498fb2067202b4b8b97fa4ec623e1": {
+      "file": "202a724580121165345cc6075459128f70f498fb2067202b4b8b97fa4ec623e1.mp3",
+      "size": 120188,
+      "sha256": "6618145f646c8060c55657304845226b88316f673b4f4a2c211e08dc6fb94151",
+      "storyId": "fable-clay-bell",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 19.93
+    },
+    "527d4703c210542e9a2c7b9893cd90c76db1ecdfbd6a208fbaea10227df5a39c": {
+      "file": "527d4703c210542e9a2c7b9893cd90c76db1ecdfbd6a208fbaea10227df5a39c.mp3",
+      "size": 116588,
+      "sha256": "25a38a1fab86fc8f1817d4b09e14d72928cd4589ac323d7c4f2e6f091ead1c8e",
+      "storyId": "fable-clay-bell",
+      "language": "zh",
+      "paragraph": 4,
+      "duration": 19.33
+    },
+    "9bdcc0e550bc588d96bdc66bbed88ca217d191e55f3ca665c98b1b227fd50055": {
+      "file": "9bdcc0e550bc588d96bdc66bbed88ca217d191e55f3ca665c98b1b227fd50055.mp3",
+      "size": 70220,
+      "sha256": "8a5715300465189ce6104cd654a4fa8ce30c5273687cab9c8174f796256fd970",
+      "storyId": "fable-clay-bell",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 11.6
+    },
+    "88a364eedf1a8df5b07d448f815b76611dfe1a6ec54cfcfc36245c455bfaccf9": {
+      "file": "88a364eedf1a8df5b07d448f815b76611dfe1a6ec54cfcfc36245c455bfaccf9.mp3",
+      "size": 70220,
+      "sha256": "c45af824b438a57d6387faf3974b20c6db18d184f62bc1b3d7e9dd8f7bca8c3a",
+      "storyId": "fable-clay-bell",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 11.61
+    },
+    "587407d2c58131f6ba286999b2c6f617fd977de8c0aa2b12e6c80850a92da09c": {
+      "file": "587407d2c58131f6ba286999b2c6f617fd977de8c0aa2b12e6c80850a92da09c.mp3",
+      "size": 76556,
+      "sha256": "7277a5e64a9027a19480ecf82fbdbe5ad086233e19dec8789937d5ecd9fba89e",
+      "storyId": "fable-clay-bell",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 12.67
+    },
+    "14ae29592b2156759de7f3f75fc2f3ff8035b578702d01714d7f143b565ffba1": {
+      "file": "14ae29592b2156759de7f3f75fc2f3ff8035b578702d01714d7f143b565ffba1.mp3",
+      "size": 77564,
+      "sha256": "4c3e00587d7e41ebe0ae2c9a1aaf0d69340ab84b2312f80f4c2a85543819484d",
+      "storyId": "fable-clay-bell",
+      "language": "en",
+      "paragraph": 4,
+      "duration": 12.83
+    },
+    "2ac1e61258b345497ab0bb501f1a4e2ce0518e95da4c5c49eab01b9812e3571d": {
+      "file": "2ac1e61258b345497ab0bb501f1a4e2ce0518e95da4c5c49eab01b9812e3571d.mp3",
+      "size": 92108,
+      "sha256": "19a0f096c15d449d6368ae85ed577c9ff01db4a498f99a577595414ddf26ac8e",
+      "storyId": "fable-firefly-door",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 15.26
+    },
+    "82091b26ce0c28b13e5232dc01c0c2ab778fc269ae0bfe7e99e58762ebd744ef": {
+      "file": "82091b26ce0c28b13e5232dc01c0c2ab778fc269ae0bfe7e99e58762ebd744ef.mp3",
+      "size": 93260,
+      "sha256": "e2b63efd42e092d933c7190be51e1203a70d1bb73fbc638038c64c1a288c9f81",
+      "storyId": "fable-firefly-door",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 15.44
+    },
+    "75dce44ed6b483ae00493b49ba14ccfb5f313532dbcdeef4efbd5cc190677bd3": {
+      "file": "75dce44ed6b483ae00493b49ba14ccfb5f313532dbcdeef4efbd5cc190677bd3.mp3",
+      "size": 93692,
+      "sha256": "522106ccb1faa217a996119421ac723687f5edbd6681abb75632324b428bc4bb",
+      "storyId": "fable-firefly-door",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 15.51
+    },
+    "000b91ba3413f609694c10b714f6212fd1531b3ae1b0304e3eab0e136db59ea9": {
+      "file": "000b91ba3413f609694c10b714f6212fd1531b3ae1b0304e3eab0e136db59ea9.mp3",
+      "size": 94412,
+      "sha256": "151a99209b2d4f24c83df690d1f61c7e234bf474b83f3b715eec1663148cfecd",
+      "storyId": "fable-firefly-door",
+      "language": "zh",
+      "paragraph": 4,
+      "duration": 15.64
+    },
+    "0a917423de68bef2a6a4fe17b8aad906405a0464e981a92c9933dfa666d627c6": {
+      "file": "0a917423de68bef2a6a4fe17b8aad906405a0464e981a92c9933dfa666d627c6.mp3",
+      "size": 79004,
+      "sha256": "47615cbd8274b34f51050e7ce81a6a3d473392717f5d948e47996368fa5db701",
+      "storyId": "fable-firefly-door",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 13.06
+    },
+    "54c9cbdd9c65156e58f486b612bd5c064e162a861482a42448ede5015649fb9f": {
+      "file": "54c9cbdd9c65156e58f486b612bd5c064e162a861482a42448ede5015649fb9f.mp3",
+      "size": 71660,
+      "sha256": "02feeb8e62f5859bd6f3deec9b73eb365e970225c622873f4c1734e5a54aae96",
+      "storyId": "fable-firefly-door",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 11.85
+    },
+    "de64a4453c5f7d058ea99b23c090795ee4433f7837a0bfce3a8e3c6546755087": {
+      "file": "de64a4453c5f7d058ea99b23c090795ee4433f7837a0bfce3a8e3c6546755087.mp3",
+      "size": 68636,
+      "sha256": "9a6d0b2c140f84bad2edd6cf4fb66848e76435260d7246144cad3d91a2e9ddba",
+      "storyId": "fable-firefly-door",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 11.35
+    },
+    "de926f24bd46fda31c8c048c56066847421d52bedbbe3b992fec6ab3ab39f066": {
+      "file": "de926f24bd46fda31c8c048c56066847421d52bedbbe3b992fec6ab3ab39f066.mp3",
+      "size": 75548,
+      "sha256": "1fa1c6e3b044630a61324a507615cf4fdb6d2baebcaed982937d1871676da65f",
+      "storyId": "fable-firefly-door",
+      "language": "en",
+      "paragraph": 4,
+      "duration": 12.48
+    },
+    "1a227e58b816bdbce24297bd1f103a0a825ba5b998ac357e37ba4c5e9cc04f24": {
+      "file": "1a227e58b816bdbce24297bd1f103a0a825ba5b998ac357e37ba4c5e9cc04f24.mp3",
+      "size": 106364,
+      "sha256": "02b80552accbf179a403581ba7f8aded5ba542f11fc3429b2ff8d5f655083a7c",
+      "storyId": "fable-shadow-flag",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 17.63
+    },
+    "ee532491d341814d56aa718175824abc9d749cdc86bc8ea10dc18a5986821c49": {
+      "file": "ee532491d341814d56aa718175824abc9d749cdc86bc8ea10dc18a5986821c49.mp3",
+      "size": 93116,
+      "sha256": "c8d4744ce0d74eb7ec0d38286e234c6309fe4af5a0c5fd176a5ed8644037ab1b",
+      "storyId": "fable-shadow-flag",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 15.43
+    },
+    "6563690cf40c4a4b78c42c3a26558b7dfd5a39bed5d9f9857b52e8adbf005934": {
+      "file": "6563690cf40c4a4b78c42c3a26558b7dfd5a39bed5d9f9857b52e8adbf005934.mp3",
+      "size": 100172,
+      "sha256": "3b7abf65db4221b0502861fec6e6538370d0be8acc105600d00abdd0151da40b",
+      "storyId": "fable-shadow-flag",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 16.61
+    },
+    "5acc4bc847fa8a994ab38809634a922f6e25bfea8777fccbf77609300078d1b7": {
+      "file": "5acc4bc847fa8a994ab38809634a922f6e25bfea8777fccbf77609300078d1b7.mp3",
+      "size": 110396,
+      "sha256": "9a7d111e7ba370091b3a8b0ade3edbf684a1b60c1fdff0fecde7d87bb74f0df0",
+      "storyId": "fable-shadow-flag",
+      "language": "zh",
+      "paragraph": 4,
+      "duration": 18.29
+    },
+    "fb8d325fa212832a42b02cee415be4e4c6a98b8cc11cc5da195a3ff7434d8d6d": {
+      "file": "fb8d325fa212832a42b02cee415be4e4c6a98b8cc11cc5da195a3ff7434d8d6d.mp3",
+      "size": 73964,
+      "sha256": "d1512f265ecb497dbc56946619fc4095dc1c492fe4fe314bf887df3c0238de7e",
+      "storyId": "fable-shadow-flag",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 12.22
+    },
+    "e59f464a4f9a0c87d8abf72725bdc6b68de7fe23ac506ca0c012b134e8f40563": {
+      "file": "e59f464a4f9a0c87d8abf72725bdc6b68de7fe23ac506ca0c012b134e8f40563.mp3",
+      "size": 70652,
+      "sha256": "b5523dd2c24ec38398aad873b6e808cf67993b1335e6a2c5b708efe6ac998b75",
+      "storyId": "fable-shadow-flag",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 11.68
+    },
+    "c1ca1019b59c30ce7ca2e06c49196ab66278f3a90ea03c34c9532af205f742b9": {
+      "file": "c1ca1019b59c30ce7ca2e06c49196ab66278f3a90ea03c34c9532af205f742b9.mp3",
+      "size": 66476,
+      "sha256": "c6bd4bcd58c7b56955060a475067bc90da0251aa15a3ae09c453f4dacc23733d",
+      "storyId": "fable-shadow-flag",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 10.97
+    },
+    "1d572e6fc6a908050b00253d6a874d69d0cdf52e7fbed34c672a7dea59681672": {
+      "file": "1d572e6fc6a908050b00253d6a874d69d0cdf52e7fbed34c672a7dea59681672.mp3",
+      "size": 81452,
+      "sha256": "4ad70dd4d0d70e20e9eabcb4ecabb6c0f43127469b817f91cefb4182b2e3a3bc",
+      "storyId": "fable-shadow-flag",
+      "language": "en",
+      "paragraph": 4,
+      "duration": 13.48
+    },
+    "58c4a6256db32f1d9dc10e67f7d14c2af9a016967848901181f6e4663b0a35ae": {
+      "file": "58c4a6256db32f1d9dc10e67f7d14c2af9a016967848901181f6e4663b0a35ae.mp3",
+      "size": 98300,
+      "sha256": "3d7a9451cb2f14169d726361c2b1e81e567a9ebc3fe5505cff2d7739eba2f9ba",
+      "storyId": "fable-hello-table",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 16.28
+    },
+    "16b3b43aaabd67fd5241bb5518ba3c840c94218ac5508e2f443cf92e825493d5": {
+      "file": "16b3b43aaabd67fd5241bb5518ba3c840c94218ac5508e2f443cf92e825493d5.mp3",
+      "size": 93116,
+      "sha256": "d8a64a29ab8ea2096d3f8c7c8b2ac8c667953fca86ddfe7790eb245ecb46ff06",
+      "storyId": "fable-hello-table",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 15.42
+    },
+    "5b25cd83e57a4f3d25edb885481c814cdffda58f522993e301dbef2fc616ff40": {
+      "file": "5b25cd83e57a4f3d25edb885481c814cdffda58f522993e301dbef2fc616ff40.mp3",
+      "size": 111692,
+      "sha256": "69cb6ddfc0d5c4a14d9e48106d4054f80850492cab6e7365663ca9356ebb1d62",
+      "storyId": "fable-hello-table",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 18.51
+    },
+    "ea71298d3d9ece2cc39b12986c460deca9fe42d971bb7a7208ea2dd6ba87a597": {
+      "file": "ea71298d3d9ece2cc39b12986c460deca9fe42d971bb7a7208ea2dd6ba87a597.mp3",
+      "size": 110252,
+      "sha256": "8526394cdcecec10a2eb6aa74d658cec365b93d4eb8923d88a99072b4f3f35b8",
+      "storyId": "fable-hello-table",
+      "language": "zh",
+      "paragraph": 4,
+      "duration": 18.28
+    },
+    "cbac6d0a56635f0b69d7ee82ed4c64141891d217c852dc4920d7eb5812c42020": {
+      "file": "cbac6d0a56635f0b69d7ee82ed4c64141891d217c852dc4920d7eb5812c42020.mp3",
+      "size": 73100,
+      "sha256": "53967d32fe07a44698d12d9a0a97960623f763529adeedd610e85b017e306928",
+      "storyId": "fable-hello-table",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 12.09
+    },
+    "8971d13d2de5a79b2e5cf0316ceefb008bf81494c57b34c00e872e7cdad6a42a": {
+      "file": "8971d13d2de5a79b2e5cf0316ceefb008bf81494c57b34c00e872e7cdad6a42a.mp3",
+      "size": 62876,
+      "sha256": "02b44838775c39c0da33c4229b268ddd5a33fc6efba99813d4e2336d77170406",
+      "storyId": "fable-hello-table",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 10.39
+    },
+    "657681c87f872260b33986379aa4e7bf826418f88889e804f7a558d88e6a4f0d": {
+      "file": "657681c87f872260b33986379aa4e7bf826418f88889e804f7a558d88e6a4f0d.mp3",
+      "size": 74108,
+      "sha256": "8dc3813c2760d8e93f51a8ec3131423f24bb43b715a50b7792919efe37ba40b3",
+      "storyId": "fable-hello-table",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 12.25
+    },
+    "eb5c5f15aaf3827f0cab01a0cbe938cf66f3572c3ce25efb8dc811999ed88e7b": {
+      "file": "eb5c5f15aaf3827f0cab01a0cbe938cf66f3572c3ce25efb8dc811999ed88e7b.mp3",
+      "size": 75692,
+      "sha256": "c168a25edb4ebf41eb9cbcf1feb8f6500f46101316aaaf747ec25bfc2fb57904",
+      "storyId": "fable-hello-table",
+      "language": "en",
+      "paragraph": 4,
+      "duration": 12.5
+    },
+    "53f46a61aba3a154af1b3752d306ee7b35bf06341c6abcfd1aedbd0da9728752": {
+      "file": "53f46a61aba3a154af1b3752d306ee7b35bf06341c6abcfd1aedbd0da9728752.mp3",
+      "size": 114572,
+      "sha256": "18e156d4be9a6e08088063b14c71b8033d31895a430d4a3f6b8a2c7c9d416240",
+      "storyId": "fable-wooden-tally",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 18.99
+    },
+    "24bf534a099d94d17b90336ba35d247459fe70485d05e79d98dd020d1f82c548": {
+      "file": "24bf534a099d94d17b90336ba35d247459fe70485d05e79d98dd020d1f82c548.mp3",
+      "size": 107948,
+      "sha256": "f1be08c84a33923b8e527984266edb7501eb5af8e536bea1ee177aab25fa23a9",
+      "storyId": "fable-wooden-tally",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 17.89
+    },
+    "181989aa6d51f86d856f3fd3b129fb8ab3dc29720351a1196a95082f49bcf8cd": {
+      "file": "181989aa6d51f86d856f3fd3b129fb8ab3dc29720351a1196a95082f49bcf8cd.mp3",
+      "size": 105644,
+      "sha256": "f864769d245fcd5375e77362fffc2a176d4fc6b07621a78991fe5c1ca9c07be7",
+      "storyId": "fable-wooden-tally",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 17.5
+    },
+    "61e5f5dc7508014262154e811816ff13da7ab6e0449c250e5e4d7308bf9a8233": {
+      "file": "61e5f5dc7508014262154e811816ff13da7ab6e0449c250e5e4d7308bf9a8233.mp3",
+      "size": 112124,
+      "sha256": "92b40480fb436b5c0607a6c81392381f9f67e256706cfc82dd9fe50bd4b98e9c",
+      "storyId": "fable-wooden-tally",
+      "language": "zh",
+      "paragraph": 4,
+      "duration": 18.6
+    },
+    "c33940ab9bd129ede99e0ef8fb5af5ec35c56bac22d15086357f2978f2126593": {
+      "file": "c33940ab9bd129ede99e0ef8fb5af5ec35c56bac22d15086357f2978f2126593.mp3",
+      "size": 79868,
+      "sha256": "01f75745190139b90f33540dc214ba89424f4d6914b7df90c9a3df16af63a048",
+      "storyId": "fable-wooden-tally",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 13.21
+    },
+    "a5e254a9f0606cbd750820f3c26eda03a95f19c4e5b7b92b87444385f4f27556": {
+      "file": "a5e254a9f0606cbd750820f3c26eda03a95f19c4e5b7b92b87444385f4f27556.mp3",
+      "size": 79724,
+      "sha256": "47e42819c52f092d26e9692772d253e8845340d9eb04142c754a80a4c2dd0d00",
+      "storyId": "fable-wooden-tally",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 13.2
+    },
+    "f5854c114b773d4d8093880deb5c5499a19b5e5a6d5a5025982062c24ee464ac": {
+      "file": "f5854c114b773d4d8093880deb5c5499a19b5e5a6d5a5025982062c24ee464ac.mp3",
+      "size": 76700,
+      "sha256": "391b00c56d276c293fb6712b93c6c36e4dd090b68f4d0be04a1943043915858a",
+      "storyId": "fable-wooden-tally",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 12.69
+    },
+    "844d2423f9beed4e985a37495487b29a60aaa5157b4819c4ff3c15c634f55f8e": {
+      "file": "844d2423f9beed4e985a37495487b29a60aaa5157b4819c4ff3c15c634f55f8e.mp3",
+      "size": 76988,
+      "sha256": "2a4ac1b2c0fda0a7b5b0f37ba29431309bad356f6c8b5c5cd0c7c0b92756d690",
+      "storyId": "fable-wooden-tally",
+      "language": "en",
+      "paragraph": 4,
+      "duration": 12.73
+    },
+    "86661b5481dfa56cabf50b286a374b3506420568adb303b091513b26cc4c8b15": {
+      "file": "86661b5481dfa56cabf50b286a374b3506420568adb303b091513b26cc4c8b15.mp3",
+      "size": 102620,
+      "sha256": "21f6384ab35a3a50debd478d0b67eccd698c19cd532872a67530d910ae78b317",
+      "storyId": "fable-unfinished-quilt",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 17.0
+    },
+    "25eba930b59782b130313f6a9a73266cd17136cc710bc7a9db829cc6cfb33657": {
+      "file": "25eba930b59782b130313f6a9a73266cd17136cc710bc7a9db829cc6cfb33657.mp3",
+      "size": 103772,
+      "sha256": "539c02a1bb30244c45463dc880552bf3a35ed6aca64413f07017f77a8058cde6",
+      "storyId": "fable-unfinished-quilt",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 17.2
+    },
+    "86f2d6bb2b7289c0b42a389bc659426d5cbef8f105f36569cd944eb08ba06d9c": {
+      "file": "86f2d6bb2b7289c0b42a389bc659426d5cbef8f105f36569cd944eb08ba06d9c.mp3",
+      "size": 100604,
+      "sha256": "0dc6bb23da65cac875703f74c0afb66b9139d16487cacba886ebb7cb22063ab0",
+      "storyId": "fable-unfinished-quilt",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 16.68
+    },
+    "0f5f47188456fc6ae15fa402b6ec51b7979f611b22c9a5d27addcb41617d8745": {
+      "file": "0f5f47188456fc6ae15fa402b6ec51b7979f611b22c9a5d27addcb41617d8745.mp3",
+      "size": 100748,
+      "sha256": "442a88cefc1906ecd8cfb70139236ba06a7d39144bd1de9d17a8c7a9337e4a40",
+      "storyId": "fable-unfinished-quilt",
+      "language": "zh",
+      "paragraph": 4,
+      "duration": 16.7
+    },
+    "0bb3b0896fd2370ad5986c7cc1b046522590d09bee402ccad08ea3370467cb5a": {
+      "file": "0bb3b0896fd2370ad5986c7cc1b046522590d09bee402ccad08ea3370467cb5a.mp3",
+      "size": 84188,
+      "sha256": "976661d5e548d81b1d4743b1d05b1917f7329937e1375dc9fdd5a22b11cbcf70",
+      "storyId": "fable-unfinished-quilt",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 13.93
+    },
+    "b6d98a51001b40e9b83fa1ce273583765abafcf2f0c205973ccacd1eb0b26bae": {
+      "file": "b6d98a51001b40e9b83fa1ce273583765abafcf2f0c205973ccacd1eb0b26bae.mp3",
+      "size": 76988,
+      "sha256": "5cd1b82f9d7748eb873ade5df4bdd04b650244b05c617dfc4c99bf2ad252cba6",
+      "storyId": "fable-unfinished-quilt",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 12.72
+    },
+    "7548efd6c80abcdfec19998ccfe7e578cdf4c3fd52b636ebe2e436233a456e4f": {
+      "file": "7548efd6c80abcdfec19998ccfe7e578cdf4c3fd52b636ebe2e436233a456e4f.mp3",
+      "size": 74540,
+      "sha256": "ce4304a389fb7d9d80ff939470d4502c228974321478ebad34b599599a1d8896",
+      "storyId": "fable-unfinished-quilt",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 12.32
+    },
+    "9424a4e4b9cb5faacd62207d692a07af894a565558145816b0353fa1b50b04d8": {
+      "file": "9424a4e4b9cb5faacd62207d692a07af894a565558145816b0353fa1b50b04d8.mp3",
+      "size": 74252,
+      "sha256": "899bac1a4fe2ea1c6c80daac893bc8b5203f4b5b53cc5dbe6eb428dddc21bb20",
+      "storyId": "fable-unfinished-quilt",
+      "language": "en",
+      "paragraph": 4,
+      "duration": 12.27
+    },
+    "adb2b73140215e76360e408f4920b2247f2450ad306d6907b2cacc1f2aa1a3fb": {
+      "file": "adb2b73140215e76360e408f4920b2247f2450ad306d6907b2cacc1f2aa1a3fb.mp3",
+      "size": 83900,
+      "sha256": "7a831bc84d47963c168699c97398684cb2873b2b79d6757ff9a5d0d61c8f5f23",
+      "storyId": "fable-blue-seat",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 13.89
+    },
+    "0eb2e3debeb6456a692c4cb166e3feb61d83f865bee2a43612ace21200691a58": {
+      "file": "0eb2e3debeb6456a692c4cb166e3feb61d83f865bee2a43612ace21200691a58.mp3",
+      "size": 85052,
+      "sha256": "e5e6e01ded11c06f61b867e3d9801938188e067a2c5986221e7b25fc5b49a2b6",
+      "storyId": "fable-blue-seat",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 14.08
+    },
+    "04daddd05d071864b415d9b407acffde51c7e12390ef514fb297776790e67304": {
+      "file": "04daddd05d071864b415d9b407acffde51c7e12390ef514fb297776790e67304.mp3",
+      "size": 82604,
+      "sha256": "3d7f34eefbd16fe755144caf31a105567da6406752e909c087e3ad88d7d7908d",
+      "storyId": "fable-blue-seat",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 13.67
+    },
+    "c9c0cd969b3a8f913a7662afe2e3c299b7124d9ea9252c3b648c18e5e4f95b4f": {
+      "file": "c9c0cd969b3a8f913a7662afe2e3c299b7124d9ea9252c3b648c18e5e4f95b4f.mp3",
+      "size": 62588,
+      "sha256": "1b750373c2921f988db53e79bded7981a92bb44928c9869322122dc93376844b",
+      "storyId": "fable-blue-seat",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 10.32
+    },
+    "ad868bd633adfa0bf10db2ee7a407bf211f3e67ac01048b9a1f812ffde5d26ef": {
+      "file": "ad868bd633adfa0bf10db2ee7a407bf211f3e67ac01048b9a1f812ffde5d26ef.mp3",
+      "size": 61580,
+      "sha256": "d9794a84ebe725ffd558ed749fe1bd09a0a67b768e0f104445d789843dc3141a",
+      "storyId": "fable-blue-seat",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 10.17
+    },
+    "b77cb3fe8e3f266832669ecd3432db14b17d3d8705bd6ec083a904868324540f": {
+      "file": "b77cb3fe8e3f266832669ecd3432db14b17d3d8705bd6ec083a904868324540f.mp3",
+      "size": 60572,
+      "sha256": "fdd76a2df3be1cac82e912095caf7e738a2b9abc2f963bae162407af14fd3f06",
+      "storyId": "fable-blue-seat",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 10.0
+    },
+    "42fbbad73d5e98ef61b18818adb2c5dcb01e4e29ec9df3e6979ac506abf5cd5e": {
+      "file": "42fbbad73d5e98ef61b18818adb2c5dcb01e4e29ec9df3e6979ac506abf5cd5e.mp3",
+      "size": 86780,
+      "sha256": "fd35ff6daee52dfd9552f6a661e85e78cf29e7dd16a577dd2b4b14c7e128d0f6",
+      "storyId": "fable-repair-boat",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 14.37
+    },
+    "cadfda6e51ea52986bfee9a6975b9cf863df698efea98c758707ddb6da9c0231": {
+      "file": "cadfda6e51ea52986bfee9a6975b9cf863df698efea98c758707ddb6da9c0231.mp3",
+      "size": 83612,
+      "sha256": "ff3b84b1e69cb1d0db3b0eefd3b3bc58610ae51b62160d8431aa63a607f7839c",
+      "storyId": "fable-repair-boat",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 13.84
+    },
+    "e02e4a5f15e1969bc84c1bbe2c346e092a7b8817d5de725c1c1c47bf0245eea0": {
+      "file": "e02e4a5f15e1969bc84c1bbe2c346e092a7b8817d5de725c1c1c47bf0245eea0.mp3",
+      "size": 94124,
+      "sha256": "54028d374f9ce27f3168cb15c9ece7bae5e45d800b28fff859a91af200f51c9e",
+      "storyId": "fable-repair-boat",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 15.59
+    },
+    "8ca0216999172a32827e1e1d86d2718ee138b1c854d149364189de90369a9cbd": {
+      "file": "8ca0216999172a32827e1e1d86d2718ee138b1c854d149364189de90369a9cbd.mp3",
+      "size": 69788,
+      "sha256": "154a5ff99bc0614b75cd4883d31ca0875c71f2d98980df0da48d0900cb299cfd",
+      "storyId": "fable-repair-boat",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 11.52
+    },
+    "4f1a8b247d72c3051087d907d7252803e5c88070cc1d40d048d1604d7c8ebf06": {
+      "file": "4f1a8b247d72c3051087d907d7252803e5c88070cc1d40d048d1604d7c8ebf06.mp3",
+      "size": 62876,
+      "sha256": "c906fe3e80ccf0be2cad9e6db06819be100e2d7a6f38919916f52e4e69c7302f",
+      "storyId": "fable-repair-boat",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 10.39
+    },
+    "f4484fcd44efdee5da19258160b153f0b4ef4a216029096677a05bfa37ac3296": {
+      "file": "f4484fcd44efdee5da19258160b153f0b4ef4a216029096677a05bfa37ac3296.mp3",
+      "size": 60140,
+      "sha256": "9f2e046c4e24973023c8cb9b681467bec6027d919f5b1d018ab27f03dbd010c3",
+      "storyId": "fable-repair-boat",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 9.92
+    },
+    "6468124974f616f44673f1694eaa1bda2384e5320cf18774a68c44441c7b8160": {
+      "file": "6468124974f616f44673f1694eaa1bda2384e5320cf18774a68c44441c7b8160.mp3",
+      "size": 84044,
+      "sha256": "782b5b7937ab6171f5cde1188ddb1d6d5d16df7ff88c081b1c9c990000cf494d",
+      "storyId": "fable-pine-cones",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 13.9
+    },
+    "cd2fde2bf37599bdcffe124c9a5384203658913d414ae248f8e5f012d8577a2f": {
+      "file": "cd2fde2bf37599bdcffe124c9a5384203658913d414ae248f8e5f012d8577a2f.mp3",
+      "size": 90668,
+      "sha256": "6f13bcb45a470bc5d194e0ab433c950f89ab6fdfc344881c5698e794864514b1",
+      "storyId": "fable-pine-cones",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 15.01
+    },
+    "b2e3820b814c1616640f93588888a18bbfe214e533adbcdbde45174de3dac6fe": {
+      "file": "b2e3820b814c1616640f93588888a18bbfe214e533adbcdbde45174de3dac6fe.mp3",
+      "size": 83612,
+      "sha256": "0b434e0f3ee831d5e616344499a61cbd2c69f712b8a6cc7653425c66576a02df",
+      "storyId": "fable-pine-cones",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 13.85
+    },
+    "ebc7f70a0d744ed2797bfa28e0c378eb428aedd732555561bf10b7d7913320d5": {
+      "file": "ebc7f70a0d744ed2797bfa28e0c378eb428aedd732555561bf10b7d7913320d5.mp3",
+      "size": 68492,
+      "sha256": "c5435b1cdef0cacd4c0334c83bdd70972a3177364c9b09041a2e8bdf53f2980e",
+      "storyId": "fable-pine-cones",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 11.32
+    },
+    "41d209f2cbfaf52ca3311aa0f3ab37dac52731163365b6176cf382f8d86019b8": {
+      "file": "41d209f2cbfaf52ca3311aa0f3ab37dac52731163365b6176cf382f8d86019b8.mp3",
+      "size": 62732,
+      "sha256": "7035f7472998a447ff022d175b35edcf8545642046a5cbd022118e7505efc0ab",
+      "storyId": "fable-pine-cones",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 10.36
+    },
+    "e275504b00ea5edc8f7e9114c89aaa00b6c592e68a18c626abe470ac1e40a5b2": {
+      "file": "e275504b00ea5edc8f7e9114c89aaa00b6c592e68a18c626abe470ac1e40a5b2.mp3",
+      "size": 62012,
+      "sha256": "f5c4f33c2a5e841d090f9633f543c9feb5a8c05a7c08fd51b194d991fcd6eb42",
+      "storyId": "fable-pine-cones",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 10.24
+    },
+    "624eed7a6cc42d74adda947da293dc9c4b8ee4c5380f5e16e12a57ae46ba5d75": {
+      "file": "624eed7a6cc42d74adda947da293dc9c4b8ee4c5380f5e16e12a57ae46ba5d75.mp3",
+      "size": 89228,
+      "sha256": "c7c59ee1673b0a642f0ce0c7db9a482735e7a3a08e73e7bceba45387d7ca8a06",
+      "storyId": "fable-fallen-tree",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 14.78
+    },
+    "81fd56b3bc0c191d1582f3709d704e567bfb4f4c2f493bd3bc8306aa9670ec12": {
+      "file": "81fd56b3bc0c191d1582f3709d704e567bfb4f4c2f493bd3bc8306aa9670ec12.mp3",
+      "size": 88220,
+      "sha256": "0a282e74f186502d5c54ab32ab1ddac8840c13236a41dd22a2426ee163e50efd",
+      "storyId": "fable-fallen-tree",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 14.6
+    },
+    "20cfb916b322802b6e53d48be493d950c0c5769cc197d55387af4d3bed1cc57a": {
+      "file": "20cfb916b322802b6e53d48be493d950c0c5769cc197d55387af4d3bed1cc57a.mp3",
+      "size": 90524,
+      "sha256": "7a810ab896bc6c1c0c121d3d23678d02128df6812969bbf8bffc01c4f3b34fa1",
+      "storyId": "fable-fallen-tree",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 14.99
+    },
+    "4a56598357089f775bba0e8595061934924ad046a919fcd7efd9f6854992cb74": {
+      "file": "4a56598357089f775bba0e8595061934924ad046a919fcd7efd9f6854992cb74.mp3",
+      "size": 67772,
+      "sha256": "764f8a35f60e8e8910fe6c02d8dd938915a57405fef5db901debd8ccdcd6443b",
+      "storyId": "fable-fallen-tree",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 11.2
+    },
+    "fb974d2ea165f80e8836dc0a9e5fbf909b5d86e4043c487fd52544a0915ccd4f": {
+      "file": "fb974d2ea165f80e8836dc0a9e5fbf909b5d86e4043c487fd52544a0915ccd4f.mp3",
+      "size": 60860,
+      "sha256": "6fa2f2d081034a43b65e7eaf83ebae70c261bf09424dd5b6a615d25f9cf033a7",
+      "storyId": "fable-fallen-tree",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 10.04
+    },
+    "7f04acd121caf6c8cf28d456aef5d2abf140444331ce9f3d5512981cb7b4516a": {
+      "file": "7f04acd121caf6c8cf28d456aef5d2abf140444331ce9f3d5512981cb7b4516a.mp3",
+      "size": 65036,
+      "sha256": "3ef7e7853da7b87d1d3d667b4f6d146edc11db20d0c7e0d3b8d139aa67e006a2",
+      "storyId": "fable-fallen-tree",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 10.73
+    },
+    "ac41018faec4693f33823902103300074ef41c8f2919f1f15ec7e806b54bd631": {
+      "file": "ac41018faec4693f33823902103300074ef41c8f2919f1f15ec7e806b54bd631.mp3",
+      "size": 93692,
+      "sha256": "02c6d01336d6cf1ee45b286d571177a497d9d25bbd36cd64d139ea3374b11077",
+      "storyId": "fable-floating-egg",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 15.51
+    },
+    "5055a209d48fc7a9c8bd82201c77b554e36984cd156d015b7f1f5d5153e560c2": {
+      "file": "5055a209d48fc7a9c8bd82201c77b554e36984cd156d015b7f1f5d5153e560c2.mp3",
+      "size": 82316,
+      "sha256": "52be81918687acc3ffafa41247335c92d47fbd848a0eb64e4a78e4b300979d63",
+      "storyId": "fable-floating-egg",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 13.63
+    },
+    "15648b216d462068961aadaccec24821882e890d3eb3011b46bae6fb362d1ce7": {
+      "file": "15648b216d462068961aadaccec24821882e890d3eb3011b46bae6fb362d1ce7.mp3",
+      "size": 94412,
+      "sha256": "8decf6e8d109120ea482205ad87f9505e50db23f84bffb44bb4da425886fdf52",
+      "storyId": "fable-floating-egg",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 15.64
+    },
+    "f7a3c880b3fe0a16e65cd11de81057d68d708b7c465f9295eb74eb7d0cafff6b": {
+      "file": "f7a3c880b3fe0a16e65cd11de81057d68d708b7c465f9295eb74eb7d0cafff6b.mp3",
+      "size": 65324,
+      "sha256": "0a79c56a376e6a6bc90e7d1ce33efbfa08cb57e50dcf2b41bdeb10804ce1cde1",
+      "storyId": "fable-floating-egg",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 10.78
+    },
+    "9d5f98888f9dace0dd5633fdce1f2365733616b78b224309c49e704508d96a9b": {
+      "file": "9d5f98888f9dace0dd5633fdce1f2365733616b78b224309c49e704508d96a9b.mp3",
+      "size": 61868,
+      "sha256": "0b4fddd189f0fd3450303ef5d817e31b308b620be5931ed0c69544762b3c4ea5",
+      "storyId": "fable-floating-egg",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 10.21
+    },
+    "216c3ff67b0bd33b29fa5a18122660a5af36af4782c97b04078e6cb1bed79fef": {
+      "file": "216c3ff67b0bd33b29fa5a18122660a5af36af4782c97b04078e6cb1bed79fef.mp3",
+      "size": 63740,
+      "sha256": "9f33946b5f1ee261aa6352d272aaae0065ce9d6527558582b5c2e3b69474aeec",
+      "storyId": "fable-floating-egg",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 10.52
+    },
+    "71a7f3fd2ce8472eae85e77d6b3136a008aa406f1897d9bbf5d78b94fc351d44": {
+      "file": "71a7f3fd2ce8472eae85e77d6b3136a008aa406f1897d9bbf5d78b94fc351d44.mp3",
+      "size": 87356,
+      "sha256": "2e7c2e57081e798fa5f0cf321357eda547d7d52f7cf7ba169326e3d26be806ad",
+      "storyId": "fable-paper-drum",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 14.45
+    },
+    "e5f7330cb1ad6115023d082ce8da2296b51ffb062c7b5f3c6d00fc37b5c1b947": {
+      "file": "e5f7330cb1ad6115023d082ce8da2296b51ffb062c7b5f3c6d00fc37b5c1b947.mp3",
+      "size": 85916,
+      "sha256": "eb8fe7b417831249ad87b91e9675538acd3fdfa8af115c7929341a7966eef632",
+      "storyId": "fable-paper-drum",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 14.23
+    },
+    "3b1d6eb3c542bd9dd28273d000e9d64d5b88cd21d342268caead04462e227b99": {
+      "file": "3b1d6eb3c542bd9dd28273d000e9d64d5b88cd21d342268caead04462e227b99.mp3",
+      "size": 83468,
+      "sha256": "10432c501d13f7d93a395547bceffc41bf3fb55371ffa1c7b4d584f06d7d8597",
+      "storyId": "fable-paper-drum",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 13.82
+    },
+    "2edc14bf42cb2543dcd953b9f02d4f175e107806b265aaf2066419234dd94ed0": {
+      "file": "2edc14bf42cb2543dcd953b9f02d4f175e107806b265aaf2066419234dd94ed0.mp3",
+      "size": 63740,
+      "sha256": "dfd4e35262d0749992d84da160d37397ae48e934ecbc5f0ecee6d0f1a168c6f1",
+      "storyId": "fable-paper-drum",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 10.51
+    },
+    "e18959461da00725c6636ada3070c963ba50a8c2cdf7d073859302ad41ac69ab": {
+      "file": "e18959461da00725c6636ada3070c963ba50a8c2cdf7d073859302ad41ac69ab.mp3",
+      "size": 71084,
+      "sha256": "733c7193c4111b9c2b9baed8f32f9e446a87d977b2873e77d95690e5af4e3fc7",
+      "storyId": "fable-paper-drum",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 11.76
+    },
+    "0015c81020fb032eb8d3c6deb78472f6a9b6af86ba4e513fc4ef7d5f8ac24022": {
+      "file": "0015c81020fb032eb8d3c6deb78472f6a9b6af86ba4e513fc4ef7d5f8ac24022.mp3",
+      "size": 60860,
+      "sha256": "0182b737d4311234f6a2505012646de95f38f0b6e79020db1ee718367721d7d4",
+      "storyId": "fable-paper-drum",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 10.04
+    },
+    "be3d2e1dc57f09aab4a5e5a9e56d519bcad47b7f18ef56becd242f62724601c6": {
+      "file": "be3d2e1dc57f09aab4a5e5a9e56d519bcad47b7f18ef56becd242f62724601c6.mp3",
+      "size": 89516,
+      "sha256": "5e93238ab3d0c57b5994cb4dc5149ccd3c48d9b43cee164aa54596fc1ff6367d",
+      "storyId": "fable-turning-bridge",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 14.82
+    },
+    "cc8887c8a913ed21f57c84bc7fce7888d3536244ba0da85f6c10b716eaa22d4e": {
+      "file": "cc8887c8a913ed21f57c84bc7fce7888d3536244ba0da85f6c10b716eaa22d4e.mp3",
+      "size": 90956,
+      "sha256": "37a3f01da9bc0bf641ba89e6944cdb32a7dd5032abc40f3e9566949d6d0d7b25",
+      "storyId": "fable-turning-bridge",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 15.06
+    },
+    "7c6b5ffc50d7a0a9e39da44dccaa676e963de6bc9c348ba9be56b733f86c2ca4": {
+      "file": "7c6b5ffc50d7a0a9e39da44dccaa676e963de6bc9c348ba9be56b733f86c2ca4.mp3",
+      "size": 94988,
+      "sha256": "848fc440b4297e6f6776c41b4aa648631e6afe5def49380b34689f5209ee0bc1",
+      "storyId": "fable-turning-bridge",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 15.73
+    },
+    "8eb3dc5ffb3529a382ce3ff34d2c9430c91c2683afccf9adea4ec28416858e1c": {
+      "file": "8eb3dc5ffb3529a382ce3ff34d2c9430c91c2683afccf9adea4ec28416858e1c.mp3",
+      "size": 66620,
+      "sha256": "8b81606599acaef92d18d886badb64acd817d743cb7b8d56b06f6c7aa4a4f19e",
+      "storyId": "fable-turning-bridge",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 10.99
+    },
+    "6ac8deaa3e85fdc240741602d85c404ec72183dba5c861df9d3f608e11b2c159": {
+      "file": "6ac8deaa3e85fdc240741602d85c404ec72183dba5c861df9d3f608e11b2c159.mp3",
+      "size": 63020,
+      "sha256": "16b4d4fc14bb5708c68120866e62d25eef5e41be931e1b02e082cf4a32ec2577",
+      "storyId": "fable-turning-bridge",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 10.41
+    },
+    "5633018b81c599df8ae9cec02efbd27deced619c1c1a76e24225ffb17d7298bc": {
+      "file": "5633018b81c599df8ae9cec02efbd27deced619c1c1a76e24225ffb17d7298bc.mp3",
+      "size": 60572,
+      "sha256": "9cd55d487e510d7ae0723e735f4c2a3863523f22cd4ac2f0cd52d9d3aaf0700b",
+      "storyId": "fable-turning-bridge",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 9.99
+    },
+    "23fc630a76199b24a4bc33552f42a4cee1ae9e661cb0aa460fa8b6ba5dc753a2": {
+      "file": "23fc630a76199b24a4bc33552f42a4cee1ae9e661cb0aa460fa8b6ba5dc753a2.mp3",
+      "size": 84188,
+      "sha256": "5f284a2842fbfcdf27abb9cb87fa55cb09c831b8aea715e4fa56defd449d9d8c",
+      "storyId": "fable-three-names",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 13.94
+    },
+    "a187d251569585f0b2e6b826339d242b807f81c4c45698097798ad1997306de6": {
+      "file": "a187d251569585f0b2e6b826339d242b807f81c4c45698097798ad1997306de6.mp3",
+      "size": 93980,
+      "sha256": "facc33833d41a7fe6a268e14eade578eae92b9d34091e188063d415071b67956",
+      "storyId": "fable-three-names",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 15.56
+    },
+    "7e92ad92f279db494759166d410ed56122d4a950c4270c2db41351eb554b3c13": {
+      "file": "7e92ad92f279db494759166d410ed56122d4a950c4270c2db41351eb554b3c13.mp3",
+      "size": 90956,
+      "sha256": "bddc03d673afad11bad8cf00362b42b492628341a602aa933082835864f37bd1",
+      "storyId": "fable-three-names",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 15.05
+    },
+    "ccc00fbac3abc00ffaf432fa0351bd0cfe0b5eca043ad846d71af5190b4cc257": {
+      "file": "ccc00fbac3abc00ffaf432fa0351bd0cfe0b5eca043ad846d71af5190b4cc257.mp3",
+      "size": 54668,
+      "sha256": "b67c1b0cee213dab3708781abbb6b776dd0957086ae58200267e549b0d199654",
+      "storyId": "fable-three-names",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 9.01
+    },
+    "b66aa96e63fd6b60bf138e39f95d87cb9ee6670ff1ed08784b0d4c2a4ffc6231": {
+      "file": "b66aa96e63fd6b60bf138e39f95d87cb9ee6670ff1ed08784b0d4c2a4ffc6231.mp3",
+      "size": 60716,
+      "sha256": "6b5820da3625bd1c0a80104c42205f783a7e0f99b1ef5484a827514941c373a4",
+      "storyId": "fable-three-names",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 10.02
+    },
+    "079a81a5de48dd3cfecd9a6e1cd20ae6baa4f6e55ec9cd81f79120b1fea3af9b": {
+      "file": "079a81a5de48dd3cfecd9a6e1cd20ae6baa4f6e55ec9cd81f79120b1fea3af9b.mp3",
+      "size": 61580,
+      "sha256": "6229861f3e64fabeab8746ab6b857ea932f0d8f6c23fd4a245c3d39b9ead63c1",
+      "storyId": "fable-three-names",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 10.15
+    },
+    "5a16bf4a1d927927111314169521abb9c59fca145ad4da1b1491b9e7586f38c4": {
+      "file": "5a16bf4a1d927927111314169521abb9c59fca145ad4da1b1491b9e7586f38c4.mp3",
+      "size": 87212,
+      "sha256": "60ee099568139a2c1488006ed710308b4651f42b46cc54f7c01aa8c8a8e3ec11",
+      "storyId": "fable-unsigned-tile",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 14.44
+    },
+    "ccc107f81799f3234a36e980276f358796bde49d9bff128f973c1265aa205b21": {
+      "file": "ccc107f81799f3234a36e980276f358796bde49d9bff128f973c1265aa205b21.mp3",
+      "size": 96140,
+      "sha256": "2a050a837ea7eb98fa3863d587411494f35db9175fa4e0a58501b1d9b30ca381",
+      "storyId": "fable-unsigned-tile",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 15.91
+    },
+    "c0aaa8cad59b21d296a48748a874e292a30ee79201555130fac4b07274773f51": {
+      "file": "c0aaa8cad59b21d296a48748a874e292a30ee79201555130fac4b07274773f51.mp3",
+      "size": 90668,
+      "sha256": "c0258fadcd521125b7ca3383aababfc99454f797bb331726a58971902fa20313",
+      "storyId": "fable-unsigned-tile",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 15.01
+    },
+    "ad2d8dc2ca82aaadfef8c828368b104c9d1c50dbc23c5aefc20c5cb308f4529e": {
+      "file": "ad2d8dc2ca82aaadfef8c828368b104c9d1c50dbc23c5aefc20c5cb308f4529e.mp3",
+      "size": 67628,
+      "sha256": "f3cf3d016f0f2b192ab7737c8f1d6e6fcd3263d91e3ad3081d1b7b24a060cee8",
+      "storyId": "fable-unsigned-tile",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 11.18
+    },
+    "80adbc720dc91ddcde46c95893a77ac345bcb4185413632a9fe9441f3cc10814": {
+      "file": "80adbc720dc91ddcde46c95893a77ac345bcb4185413632a9fe9441f3cc10814.mp3",
+      "size": 61724,
+      "sha256": "716c278bb51d42c8db0ce39dbc829ae979718a6fab218f800e5c9764b66c8e7b",
+      "storyId": "fable-unsigned-tile",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 10.18
+    },
+    "1245da0580aa0878f5a9581c2309ed0704df81a16a19bf952ad043a14d7b0bef": {
+      "file": "1245da0580aa0878f5a9581c2309ed0704df81a16a19bf952ad043a14d7b0bef.mp3",
+      "size": 69356,
+      "sha256": "e7addaa3b05328ffa379d67a066542fbb9791bda0dda7b868006c6a7e54c69c9",
+      "storyId": "fable-unsigned-tile",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 11.46
+    },
+    "7f8c6770f7243019e55940eb8f54580ea6eb7b87571bd20845586f73babaec9f": {
+      "file": "7f8c6770f7243019e55940eb8f54580ea6eb7b87571bd20845586f73babaec9f.mp3",
+      "size": 85052,
+      "sha256": "05882f9aeb105362e28449da4e3b0103dbf59fbd37865efe076dd3a7e9692d4a",
+      "storyId": "fable-new-window-print",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 14.07
+    },
+    "dd23b948c8806263e32282a5a16c5ac3baff16ed3c9a1fe6e208ab37a3b6ed91": {
+      "file": "dd23b948c8806263e32282a5a16c5ac3baff16ed3c9a1fe6e208ab37a3b6ed91.mp3",
+      "size": 85484,
+      "sha256": "ebbb58b2f041c4d9ebbcc0106ebc0b5150875bd964bdaf9c85b56a6ef54e1361",
+      "storyId": "fable-new-window-print",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 14.15
+    },
+    "5adf7c6c2970ef81051a74796db74bd40ca1b28504d7c01c1e40948aa0d4e08b": {
+      "file": "5adf7c6c2970ef81051a74796db74bd40ca1b28504d7c01c1e40948aa0d4e08b.mp3",
+      "size": 86204,
+      "sha256": "54b2ab7ffb578ac3394eb3934b48a8a103d430ebc56d3ed8f26b21a5e8099838",
+      "storyId": "fable-new-window-print",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 14.27
+    },
+    "438d4a124682aefc66b969f34fed2e0efef00c97b516546703a102b70c3d0832": {
+      "file": "438d4a124682aefc66b969f34fed2e0efef00c97b516546703a102b70c3d0832.mp3",
+      "size": 65324,
+      "sha256": "41021fd359651d920ebc81a83511dee951ac3b5c66abab0e7baf03dd4d17b437",
+      "storyId": "fable-new-window-print",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 10.79
+    },
+    "5427c666518a178eebda9e2c99855c743c9606a782cff2a90bbe68799cc71e44": {
+      "file": "5427c666518a178eebda9e2c99855c743c9606a782cff2a90bbe68799cc71e44.mp3",
+      "size": 63308,
+      "sha256": "45456a55a7e8c598bd9cb1a1e81635a52e2b5730c5b062f702f46e43a37feeb7",
+      "storyId": "fable-new-window-print",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 10.45
+    },
+    "31134d71a20d42a1b80d128f75e4d9e9828bb2bf4d552c792634adddbcf9267a": {
+      "file": "31134d71a20d42a1b80d128f75e4d9e9828bb2bf4d552c792634adddbcf9267a.mp3",
+      "size": 64892,
+      "sha256": "7017c3484c69bd81e379c1de7528eaa99955a734c497c1f5dff5026028ea472f",
+      "storyId": "fable-new-window-print",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 10.71
+    },
+    "c2e53938f45ecb85eb778d21dbb23eff41fea22a02c92166b62397fd933c0d90": {
+      "file": "c2e53938f45ecb85eb778d21dbb23eff41fea22a02c92166b62397fd933c0d90.mp3",
+      "size": 91100,
+      "sha256": "ba8caeaa1945aa29264e83f29b3825a11743622cfc5b02d5a070ffbd7941613b",
+      "storyId": "fable-two-soups",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 15.09
+    },
+    "f762f88a22a9da775ee96551f1cd4041398fb74f556d7095228665d840341fc7": {
+      "file": "f762f88a22a9da775ee96551f1cd4041398fb74f556d7095228665d840341fc7.mp3",
+      "size": 84188,
+      "sha256": "7cceac26042e8c2ec241d04d9f99fbf045d5a62d4508919692ae93daecc2549c",
+      "storyId": "fable-two-soups",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 13.93
+    },
+    "56b4d8512e93d8d05e2dd9b5ee3a3bd42c6e028b362b24af66040fc8ef6462e6": {
+      "file": "56b4d8512e93d8d05e2dd9b5ee3a3bd42c6e028b362b24af66040fc8ef6462e6.mp3",
+      "size": 92540,
+      "sha256": "7863a08d1484f3b4fb3118a874ee782c763b800db09db305d4e1ed6bf087155b",
+      "storyId": "fable-two-soups",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 15.33
+    },
+    "907ab147cad958d07feaa66a32370d9c3f1205c8a27476ab66875b6099884b3a": {
+      "file": "907ab147cad958d07feaa66a32370d9c3f1205c8a27476ab66875b6099884b3a.mp3",
+      "size": 71948,
+      "sha256": "9184b2ab5134047db4f64918384aec3d28fd1a458eaed9ae069341d8a409f494",
+      "storyId": "fable-two-soups",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 11.89
+    },
+    "6ee2203ddf07dae4dcf64bb687b9bde9243879107bcbf15c21af747684c9f098": {
+      "file": "6ee2203ddf07dae4dcf64bb687b9bde9243879107bcbf15c21af747684c9f098.mp3",
+      "size": 74108,
+      "sha256": "3460327b5c2701b234ce853a5123d4711453f3de4ec8f1d9d4ba959f86cab96a",
+      "storyId": "fable-two-soups",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 12.26
+    },
+    "83c4105a9c65230e588e24d69ab6ecd7fbaaeb71e76666d964a9975c75bd00e1": {
+      "file": "83c4105a9c65230e588e24d69ab6ecd7fbaaeb71e76666d964a9975c75bd00e1.mp3",
+      "size": 54092,
+      "sha256": "96398f689c71245cfb165d6153bc5a1d832a1b7b9d79eef0566645b6a97f659d",
+      "storyId": "fable-two-soups",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 8.93
+    },
+    "d5ced608043f0adef5dabd7988cd1e92b85415cf545597365a53ccae5194e7e1": {
+      "file": "d5ced608043f0adef5dabd7988cd1e92b85415cf545597365a53ccae5194e7e1.mp3",
+      "size": 85052,
+      "sha256": "5f7754ed3a0663fffa520c2aa79e18408fa95920c0ee216fea5ed3f269167d36",
+      "storyId": "fable-empty-chair",
+      "language": "zh",
+      "paragraph": 1,
+      "duration": 14.08
+    },
+    "5bb13a48cc827aeaf4bdb8917e049414b88aeb2cad44c1f7888065db132b1c66": {
+      "file": "5bb13a48cc827aeaf4bdb8917e049414b88aeb2cad44c1f7888065db132b1c66.mp3",
+      "size": 91532,
+      "sha256": "6ad7fc02d915d21e3e6946160b4645c3405dff609b82dfb260b2075d3ed9bb39",
+      "storyId": "fable-empty-chair",
+      "language": "zh",
+      "paragraph": 2,
+      "duration": 15.16
+    },
+    "9a8dab075a10d6c2f961e64aaad8b548e65fa243e04049f59c6568fbb949ad30": {
+      "file": "9a8dab075a10d6c2f961e64aaad8b548e65fa243e04049f59c6568fbb949ad30.mp3",
+      "size": 81596,
+      "sha256": "52151abb5375ed5e7ce388eb3f00933ba06c4c240fadc5dbc3b6d23b071706d3",
+      "storyId": "fable-empty-chair",
+      "language": "zh",
+      "paragraph": 3,
+      "duration": 13.49
+    },
+    "d05467632f6fe0078a18465442c991a6e54e7e8d2d6d6813861d6e2f8e6db9ba": {
+      "file": "d05467632f6fe0078a18465442c991a6e54e7e8d2d6d6813861d6e2f8e6db9ba.mp3",
+      "size": 68204,
+      "sha256": "80b9e9a4d6d0d7f6ca7052df1e4725e3acfe1b99e150df91f3d4583de27b27c3",
+      "storyId": "fable-empty-chair",
+      "language": "en",
+      "paragraph": 1,
+      "duration": 11.26
+    },
+    "8e2537034d14ae2c76f4f6c9794a0ab2a421fbf6aafcb22e577d3dbcd54a1cdf": {
+      "file": "8e2537034d14ae2c76f4f6c9794a0ab2a421fbf6aafcb22e577d3dbcd54a1cdf.mp3",
+      "size": 69788,
+      "sha256": "150153792c169e7ed9137a619de8b7f6b0f1bb86c513b36b4bd5920f89da6190",
+      "storyId": "fable-empty-chair",
+      "language": "en",
+      "paragraph": 2,
+      "duration": 11.53
+    },
+    "3ab0873b443f4c7ac45717ebf2b5262e30e40cdb42db8af87b50e576c05000aa": {
+      "file": "3ab0873b443f4c7ac45717ebf2b5262e30e40cdb42db8af87b50e576c05000aa.mp3",
+      "size": 58556,
+      "sha256": "ed26345a257ab1d40d0c4dc31112283fcb15b2b494dfd3857865a18373ed0094",
+      "storyId": "fable-empty-chair",
+      "language": "en",
+      "paragraph": 3,
+      "duration": 9.67
+    }
+  }
+}

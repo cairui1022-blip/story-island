@@ -1,0 +1,6 @@
+{
+  "model": "hexgrad/Kokoro-82M-v1.1-zh",
+  "revision": "kokoro-v1.1-zh-int8-r1",
+  "voices": {"zh": "zf_001", "en": "af_maple"},
+  "instructions": {"zh": "sid=3 speed=0.93", "en": "sid=0 speed=0.95"}
+}
